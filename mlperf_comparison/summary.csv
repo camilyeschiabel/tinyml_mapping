@@ -1,0 +1,44 @@
+﻿Dimension,Item,Count,Total,Unit,Percent
+Data type and task,Pair in MLPerf Tiny,94,219,workloads,42.9
+Data type and task,Pair outside MLPerf Tiny,125,219,workloads,57.1
+Data type and task,Matches IC,43,219,workloads,19.6
+Data type and task,Matches VWW,24,219,workloads,11.0
+Data type and task,Matches KWS,15,219,workloads,6.8
+Data type and task,Matches AD,7,219,workloads,3.2
+Data type and task,Matches STRM,5,219,workloads,2.3
+Workload catalog,New code (outside the catalog),18,219,workloads,8.2
+Dataset,Uses at least one MLPerf Tiny dataset,19,133,studies,14.3
+Dataset,Uses only MLPerf Tiny datasets,5,133,studies,3.8
+Dataset,Uses at least one dataset outside the suite,123,133,studies,92.5
+Dataset,Uses CIFAR-10,12,133,studies,9.0
+Dataset,Uses Visual Wake Words,10,133,studies,7.5
+Dataset,Uses Google Speech Commands,9,133,studies,6.8
+Dataset,Uses ToyADMOS,2,133,studies,1.5
+Architecture,Only families used in the suite,71,133,studies,53.4
+Architecture,At least one family outside the suite,62,133,studies,46.6
+Architecture,Uses CNN,77,133,studies,57.9
+Architecture,Uses MLP_DNN,61,133,studies,45.9
+Architecture,Uses TREES_ENSEMBLE,20,133,studies,15.0
+Architecture,Uses RNN,15,133,studies,11.3
+Architecture,Uses CLASSIC_NON_TREE,12,133,studies,9.0
+Architecture,Uses TRANSFORMER_ATTENTION,8,133,studies,6.0
+Architecture,Uses AUTOENCODER,7,133,studies,5.3
+Architecture,Uses CLUSTERING,4,133,studies,3.0
+Architecture,Uses OTHER,4,133,studies,3.0
+Architecture,Uses TCN,3,133,studies,2.3
+Architecture,Uses KAN,3,133,studies,2.3
+Architecture,Uses HDC,2,133,studies,1.5
+Architecture,Uses BNN_TSETLIN,2,133,studies,1.5
+Architecture,Uses SNN,1,133,studies,0.8
+Architecture,Uses FUZZY,1,133,studies,0.8
+Paradigm,Only offline inference (or off-device techniques),114,133,studies,85.7
+Paradigm,At least one on-device paradigm outside the suite,19,133,studies,14.3
+Paradigm,Uses OFFLINE_INFERENCE,121,133,studies,91.0
+Paradigm,Uses TRANSFER_LEARNING,17,133,studies,12.8
+Paradigm,Uses NAS_AUTOML,16,133,studies,12.0
+Paradigm,Uses CONTINUAL_ON_DEVICE,14,133,studies,10.5
+Paradigm,Uses ONLINE_STREAMING,9,133,studies,6.8
+Paradigm,Uses FEDERATED,5,133,studies,3.8
+Paradigm,Uses META_LEARNING,2,133,studies,1.5
+Paradigm,Uses OTHER,1,133,studies,0.8
+Paradigm,Uses REINFORCEMENT,1,133,studies,0.8
