@@ -1,0 +1,131 @@
+﻿ID,Field,Excerpt,Status,Similarity
+6,B7_discard_evidence,An analog-to-digital converter based on a microcontroller (STM32) unit is used to convert the amplified analog pulse signals to digital signals,FOUND,1.00
+9,B7_discard_evidence,Future work includes [...] evaluating the impact on the performance of the TAC algorithm on an embedded IoT device.,FOUND,1.00
+13,B7_discard_evidence,The images are then analyzed by the machine learning algorithm running on the Raspberry pi board,FOUND,1.00
+14,B7_discard_evidence,"The accelerator is implemented to operate on two 3 × 3 windows with eight filters f0,...,f7 in parallel to simplify the controlling part",FOUND,1.00
+15,B7_discard_evidence,The multichannel PMAS was connected to a microcontroller unit (MCU; Raspberry Pi 3 Model B+) for the wireless transfer of input voice information.,FOUND,1.00
+16,B7_discard_evidence,The datasets have been obtained from the Kaggle website. The data set has 2200 instance or data that have taken from the past historic data.,FOUND,1.00
+19,B7_discard_evidence,"Since the cloud platform chosen is MATLAB ThingSpeak, MATLAB SVM functions were exploited for this purpose.",FOUND,1.00
+20,B7_discard_evidence,a machine learning based algorithm can be developed in future to make the system automated when the user is indoors,FOUND,1.00
+21,B7_discard_evidence,it will be programmed that certain velocity angle occurred by the user will consider that the user has fallen out the wheelchair,FOUND,1.00
+24,C1_evidence,"the ML performance (MLPerf) benchmarking organization has outlined a suite of benchmarks for TinyML called TinyMLPerf (Banbury et al., 2020)",FOUND,1.00
+24,C2_evidence,"MicroNets demonstrate state-of-the-art results for all three TinyMLperf industry-standard benchmark tasks: visual wake words, audio keyword spotting, and anomaly detection.",FOUND,1.00
+24,C2_evidence,TinyMLPerf Benchmark Tasks,FOUND,1.00
+25,C1_evidence,"we present MLPerf Tiny, the first industry-standard benchmark suite for ultra-low-power tiny machine learning systems.",FOUND,1.00
+25,C2_evidence,"The suite features four benchmarks: keyword spotting, visual wake words, image classification, and anomaly detection.",FOUND,1.00
+25,C2_evidence,Each reference implementation was run on the NUCLEO-L4R5ZI board,FOUND,1.00
+25,C3_evidence,"This will include new benchmarks that target new applications domains, such as wearables, medical devices, and environmental monitoring.",FOUND,1.00
+25,C3_evidence,limited bandwidth between the test runner (running on e.g. a PC) and the DUT makes it difficult to recreate a streaming scenario,FOUND,1.00
+25,C3_evidence,future benchmarks may include reference implementations using additional architectures e.g. RNNs.,FOUND,1.00
+26,B7_discard_evidence,"The designed sensor utilizes two analog multiplexers DG508ACJ, an Atmel Microcontroller with 13 digital inputs and counter, and a 555 timer.",FOUND,1.00
+26,B7_discard_evidence,Experimental setup showing sensors and acquisition device.,FOUND,1.00
+30,B7_discard_evidence,"""Tis article has been retracted by Hindawi, as publisher, following an investigation undertaken by the publisher""",NO_PDF,
+31,B7_discard_evidence,PyTorch and Keras helps in deploying the trained CNN model in the mobile application.,FOUND,1.00
+31,B7_discard_evidence,ReadFromCameraModule(CI)**; SendCloud(CI)**; ReadCloudtoMobileApp(CI)**,FOUND,1.00
+33,B7_discard_evidence,"Then this data is sent, using NB-IoT to a cloud server, where it is stored and analyzed, with machine learning techniques",FOUND,1.00
+34,C1_evidence,"The benchmarks we use are part of TinyMLPerf (Banbury et al., 2020) and also used by MCUNet (Lin et al., 2020).",FOUND,1.00
+34,C1_evidence,the tinyMLPerf benchmark suite imposes accuracy metrics for them,FOUND,1.00
+34,C2_evidence,"The benchmarks we use are part of TinyMLPerf (Banbury et al., 2020)",FOUND,1.00
+35,B7_discard_evidence,the researchers analyze the data collected from the experiment sets with R-based ML tool kits.,FOUND,1.00
+35,B7_discard_evidence,collect data from the microcontroller platform to the PC via PLX-DAQ,FOUND,1.00
+41,C1_evidence,"we start by introducing the concept of system-performance profiling through TinyMLPerf [51] and other open-source, industry-standard benchmarks.",FOUND,1.00
+43,B7_discard_evidence,"Upon receiving raw data from the sensors, Arduino Uno is programmed to calculate the performance parameters. This data is sent to be stored in the cloud",FOUND,1.00
+44,B7_discard_evidence,"Model is deployed on the Android mobile device, face images are captured from a device integrated camera",FOUND,1.00
+45,C1_evidence,The working group has presented the MLPerf Tiny for facilitation of benchmarking for TinyML domain,FOUND,1.00
+45,C3_evidence,It suffers from long-term stability issues at the moment... We also notice that the benchmark lacks in the streaming inputs and pre-processing capability,FOUND,1.00
+50,B7_discard_evidence,Optimized DCNN models are integrated into the edge device (Raspberry Pi 4) for real-time application,FOUND,1.00
+51,B7_discard_evidence,The classification of cow behaviors is performed on a computer. Classification results are updated to cloud data,FUZZY,0.97
+53,B7_discard_evidence,The electrical data is sent to the ESP8266 module for initial processing. This step is required for data preparation to be transferred to the server,FOUND,1.00
+56,C1_evidence,"Evaluating the proposed method using the common MLPerf Tiny benchmark, demonstrating a significant speedup compared to a pure software implementation.",FOUND,1.00
+56,C2_evidence,"The nine reference network models include the four NN models of the common MLPerf Tiny benchmark [5], [33]: (a) Keyword Spotting (KWS)",NOT_FOUND,0.89
+57,B7_discard_evidence,"The proposed model can also be implemented right inside an IoT device, using tinyML implementation, for a personal healthcare device.",FOUND,1.00
+63,B7_discard_evidence,We have run these classifiers on a laptop configured with an Intel Core i5 processor and 4 GB RAM.,FOUND,1.00
+64,B7_discard_evidence,The information is transmitted to a server through the Internet to store and process the acquired data.,FOUND,1.00
+65,C1_evidence,"Banbury et al. [9] proposed the widely used MLPerf Tiny Benchmark Suite, as illustrated in Table II.",FOUND,1.00
+70,B7_discard_evidence,"Five algorithms were chosen for comparison: popular hash functions CRC-32 and SHA-256, and three signal processing functions, FFT, IIR, and FIR.",FOUND,1.00
+71,B7_discard_evidence,IoT devices process the sensor data and transfer using wireless networks to Cloud portal systems running artificial intelligence and machine learning algorithms,FOUND,1.00
+72,C1_evidence,"Recently, the authors of [81] have introduced the MLPerf Tiny Benchmark Suite to meet the requirements of TinyML.",FOUND,1.00
+74,C1_evidence,Next is the MobileNet from the TinyML Perf Benchmark (perf-mobilenet) [2].,FOUND,1.00
+86,B7_discard_evidence,"We deploy the most accurate model to Google Cloud, where it can predict water quality values in real time.",FOUND,1.00
+87,B7_discard_evidence,"The ML model is assumed to run on the gateway. [...] In this case, a Raspberry Pi is utilized.",FOUND,1.00
+88,B7_discard_evidence,"in the subsequent research, a multi-sensor system will be developed to collect the dataset and directly embed the lightweight machine learning algorithms",FOUND,1.00
+91,B7_discard_evidence,The proposed VFFRLS method is designed based on a least square method with forgetting factors to determine the electrical parameters of a simple electrical model.,NOT_FOUND,0.85
+94,C1_evidence,CFU Playground comes packaged with the MLPerf Tiny [2] deep learning workloads for benchmarking purposes.,FOUND,1.00
+94,C2_evidence,accelerate the MLPerf Tiny KWS quantized (int8) model by 75× with model-specific optimizations and a custom CFU.,FOUND,1.00
+95,B7_discard_evidence,We configure Cheshire without DSA ports as we do not integrate any accelerator in this demonstrator.,FOUND,1.00
+97,B7_discard_evidence,The embedded system used in this research to implement the deep learning models is Raspberry Pi 4B with a Quad-core Cortex-A72 processor,FOUND,1.00
+98,C1_evidence,"These models were created to solve three tasks outlined in the MLPerf Tiny Benchmark (Banbury et al., 2021a)",FOUND,1.00
+98,C2_evidence,"These models were created to solve three tasks outlined in the MLPerf Tiny Benchmark [...]: keyword spotting (KWS), visual wake words (VWW), and image classification.",FOUND,1.00
+102,B7_discard_evidence,"MATLAB 2017b (MathWorks Incorporated, Massachusetts Natick, MN, USA) software was used to solve the machine learning models.",FOUND,1.00
+103,C1_evidence,"Banbury et al. defined the TinyMLPerf suite, consisting of four benchmarks, namely, Keyword spotting, Visual Wake Words, Image Classification, and Anomaly Detection.",FOUND,1.00
+104,B7_discard_evidence,The microcontroller uses IoT to securely communicate data to a cloud-based infrastructure for analysis. EMG signals are analyzed using [...] machine learning on the cloud.,FOUND,1.00
+107,B7_discard_evidence,we use the Raspberry Pi 4B for experimental analysis when testing the performance of MTID.,FOUND,1.00
+108,B7_discard_evidence,"These sensors collect data from the water, which is then stored as a CSV file in an IoT cloud platform called ThingSpeak through the Arduino microcontroller.",FOUND,1.00
+117,C1_evidence,"Recently, the ML performance (MLPerf) benchmarking organization outlined benchmarks for TinyML (TinyMLPerf), that could potentially enable fair comparison of such efforts",FOUND,1.00
+117,C3_evidence,"albeit for data sets other than vibration signals, that are most commonly employed as early warning indicators in predictive maintenance",FOUND,1.00
+119,C1_evidence,"For the experiments, we use the NNs introduced in the MLPerf Tiny benchmark [39] to ensure consistent and comparable results.",FOUND,1.00
+120,C1_evidence,ResNet-8 image classification on Canadian Institute For Advanced Research-10 (CIFAR-10) used in ML performance (MLPerf) tiny benchmark [46],FOUND,1.00
+120,C2_evidence,four real-time application benchmarks [...] 3) ResNet-8 image classification on [...] CIFAR-10 used in ML performance (MLPerf) tiny benchmark,FOUND,1.00
+125,C1_evidence,"The MLPerf Tiny benchmark, which, to our knowledge, is the only current PdM benchmark targeting TinyML, uses a subset of the ToyADMOS dataset",FOUND,1.00
+126,B7_discard_evidence,"Limited by the computational resources of the miniaturized device, the five neural networks of Actor and Critics could not be too large.",FOUND,1.00
+133,C1_evidence,"For this purpose, the Deep Autoencoder included in the TinyML Perf Benchmark [90] was used.",FOUND,1.00
+133,C2_evidence,the Deep Autoencoder included in the TinyML Perf Benchmark [90] was used. The ReLU activation functions were replaced with sigmoid activation functions,FOUND,1.00
+134,B7_discard_evidence,this paper proposes an interference hypergraph-based energy harvesting resource allocation (IH-EHRA) algorithm in UAV-assisted CEP-TML communication,FOUND,1.00
+137,B7_discard_evidence,"The hardware configuration included an AMD Ryzen 7 3700X CPU running at 3.6 GHz, coupled with an NVIDIA GTX 1080 Ti GPU.",FOUND,1.00
+139,B7_discard_evidence,"Furthermore, we are striving to optimize computation and memory usage to facilitate the deployment of small drones and nano quadrotors.",FOUND,1.00
+145,B7_discard_evidence,"Moreover, our model has few parameters and can be deployed on UAVs.",FOUND,1.00
+147,C1_evidence,"MicroNet achieves state-of-the-art results for all TinyMLperf industry-standard benchmark tasks, i.e., Visual Wake Words, Google Speech Commands, and Anomaly detection.",FOUND,1.00
+152,B7_discard_evidence,The board captures the sensor data and communicates with the fog and cloud layer.,FOUND,1.00
+156,B7_discard_evidence,"An external computer with Internet connectivity was utilized for the execution of an ML task, which downloads the sensor data from the cloud database",FOUND,1.00
+158,B7_discard_evidence,"Then, the Tiny MADRL algorithm is deployed on edge servers to determine an optimal solution to the Stackelberg game",NOT_FOUND,0.68
+160,C1_evidence,"Prior works such as [35], [36] or MLPerfTiny [37] focused on the production, performance and analysis of standard benchmark suites of representative TinyML tasks",FOUND,1.00
+161,B7_discard_evidence,Our experimental evaluation of the proposed techniques includes executing all the algorithms in various numbers of Raspberry Pi devices ranging from one to ten,FOUND,1.00
+164,C1_evidence,"The proposed technique demonstrates a parameter reduction of 93% on MLPerfTiny Visual Wakewords (VWW) task, and 28% on the Keyword Spotting (KWS) task",FOUND,1.00
+165,C1_evidence,We also validate the viability of TinyNS for generating performant microcontroller-class models on the industry-standard MLPerf Tiny v0.5 Inference Benchmark,FOUND,1.00
+165,C2_evidence,"The tasks include image classification (CIFAR10 dataset [91]), unsupervised anomaly detection (ToyADMOS dataset [88]), keyword spotting [...] We benchmark TinyNS on the first three tasks.",FOUND,1.00
+166,B7_discard_evidence,we validate the prototype system specially designed for our TinyPillarNet on Xilinx ZC706 platform [...] system only consumes 3.63W power,FOUND,1.00
+167,B7_discard_evidence,"A server module, responsible for the recording of data from a microcontroller in real time [...] Methods of processing initial data on the server were studied and implemented",FOUND,1.00
+171,B7_discard_evidence,it was deployed on a cloud platform with irrigation control integrated via an STM32F103 microcontroller,FOUND,1.00
+172,B7_discard_evidence,"we deploy our method ... on resource-constrained edge devices, such as Raspberry Pi 3B+, Raspberry Pi 4B, Raspberry Pi 5, TB-RK3399ProD, and NVIDIA Jetson TX2",FOUND,1.00
+173,B7_discard_evidence,50 milliseconds per gesture on the Raspberry Pi 3 Model B ... achieved using lightweight ML models optimized for the Raspberry Pi's processing capacity,FOUND,1.00
+176,C1_evidence,"person detection via Visual Wake Words (VWW), and acoustic anomaly detection (AD) in industrial settings (see, e.g., MLPerf Tiny benchmark tasks)",FOUND,1.00
+178,C1_evidence,"Initiatives like MLPerf Tiny, which focus on embedded inference, are steps in the right direction [32].",FOUND,1.00
+182,B7_discard_evidence,"Notably, except for GPT-4-turbo, the APIs of all other GLMs (e.g., Llama-2-70B-Chat) currently do not support image processing.",FOUND,1.00
+183,C1_evidence,"the most popular one is MLPerf Tiny developed by MLCommons [17], described in the following section.",FOUND,1.00
+183,C2_evidence,Performance evaluation was conducted on the four networks defined by MLPerf under two configurations: High Performance (H-Perf) and Low Performance (L-Perf).,FOUND,1.00
+183,C3_evidence,"Energy consumption and latency measurements are always attributed to the inference process; however, they also encompass contributions from pre- and post-inference phases",FOUND,1.00
+186,C1_evidence,"Benchmarks like MLPerf Tiny [6], which include person detection as one of the use cases, underscore the importance of efficient models for resource-constrained devices like MCUs.",FOUND,1.00
+190,C1_evidence,Two widely adopted benchmark suites in this space are MLPerf Tiny and EEMBC MLMark.,FOUND,1.00
+190,C3_evidence,MLPerf Tiny ... is limited in scope– focusing largely on image and audio tasks while overlooking domains such as natural language understanding and multimodal sensor fusion,FOUND,1.00
+193,B7_discard_evidence,The proposed method retrieves data from the ThingSpeak cloud via REST API in CSV format or MySQL employing PHP on a live server,FOUND,1.00
+194,B7_discard_evidence,"For model efficiency computation (inference times, FPS), we used a single NVIDIA 2080 SUPER GPU.",FOUND,1.00
+195,B7_discard_evidence,we present a low-cost driver monitoring system using a $15 Raspberry Pi Zero 2 W board and deep learning CNN,FOUND,1.00
+197,B7_discard_evidence,"transmitted to a monitoring system server, where healthcare staff can analyze the data. The analysis methods employed include machine learning algorithms",FOUND,1.00
+199,B7_discard_evidence,"Wi-Fi modules transmit data from the server to Firebase cloud for visualization, analysis and classification of dataset through Wi-Fi.",FOUND,1.00
+204,B7_discard_evidence,"Using a Jetson Xavier-equipped drone, the study focuses on achieving a balance between speed, accuracy, and efficient resource utilization in dynamic environments.",FOUND,1.00
+207,B7_discard_evidence,"The ECG signals are acquired through the AD8232 sensor, preprocessed by the Arduino Nano, and sent to the Raspberry Pi for inference.",FOUND,1.00
+208,C1_evidence,Prior work such as MLPerf Tiny [13] provides a standard benchmark suite (a fixed set of representative ML tasks),FOUND,1.00
+208,C2_evidence,These models originate from MLPerf Tiny benchmarks repository on https://github.com/mlcommons/tiny,FOUND,1.00
+208,C3_evidence,"(a fixed set of representative ML tasks) (...) In contrast, RIOT-ML offers a more powerful and more customizable toolkit",FOUND,1.00
+209,B7_discard_evidence,A series of simulations were performed on the benchmark dataset to ensure better detection outcomes of the DLTML-RTADPM model.,FOUND,1.00
+220,B7_discard_evidence,"this work demonstrates that deterministic algorithms can provide a practical, scalable alternative to machine learning approaches for privacy-critical sensing applications",FOUND,1.00
+225,B7_discard_evidence,"Sensor data are first collected by the microcontroller, transmitted to the mobile device via Bluetooth. And then uploaded to the web application for prediction.",FOUND,1.00
+227,B7_discard_evidence,"ESP32-S3 controls real-time data collection and wireless Wi-Fi transmission. Downstream processing (RR extraction, HRV computation, and ML inference) occurs off-device on a PC",FOUND,1.00
+229,B7_discard_evidence,Microcontroller: Arduino/ ESP-based controller; Processing Unit: Local edge device (PC/ SBC),FOUND,1.00
+230,B7_discard_evidence,The system applies the low-power ESP32 MCU to collect data in physical sensors and visual imagery and sends information to a cloud-based Flask API via MQTT.,FOUND,1.00
+231,B7_discard_evidence,"Within the server, an LSTM model is implemented to evaluate the elevator health status using the incoming EHMS data streams.",FOUND,1.00
+232,B7_discard_evidence,"This study focused on developing lightweight models optimized for both performance and prediction accuracy, ensuring potential future compatibility with low-cost embedded TinyML platforms.",FOUND,1.00
+233,B7_discard_evidence,"The sensor, attached to the abdominal model, detects kicking and converts it to electrical signals for computer display.",FOUND,1.00
+234,B7_discard_evidence,we optimize the proposed model using tinyML technologies and deploy it for real time inference on a Raspberry Pi 4 edge device.,FOUND,1.00
+235,B7_discard_evidence,We implemented only the ECG compression or CS encoder stage [...] While the subsequent machine learning-based classification is performed off-device.,FOUND,1.00
+236,B7_discard_evidence,"Although TinyML models are not yet deployed in the current prototype, the sensing architecture was intentionally designed to support future edge inference tasks.",FOUND,1.00
+238,B7_discard_evidence,The document is behind a paywall.,NO_PDF,
+243,C1_evidence,"While benchmarking efforts such as MLPerf Tiny have standardized latency and energy evaluation, other practical aspects of deployment remain less explored.",FOUND,1.00
+243,C3_evidence,"While benchmarking efforts such as MLPerf Tiny have standardized latency and energy evaluation, other practical aspects of deployment remain less explored.",FOUND,1.00
+245,B7_discard_evidence,we proposed an embedded spin transfer torque magnetic random access memory (STT-MRAM) macro design with a power-insensitive write driver,FOUND,1.00
+246,B7_discard_evidence,"The models were trained and evaluated offline. Future research should explore the real-time implementation of this pipeline, possibly on a dedicated co-processor",FOUND,1.00
+249,C1_evidence,"the framework in [103] introduces an advanced prototype with a CNN backbone and MLPerf Tiny Benchmark, supporting personalized adaptation",FOUND,1.00
+250,B7_discard_evidence,an optimized execution pipeline that runs over an embedded NVIDIA Jetson Nano board with 4GB Random Access Memory (RAM),FOUND,1.00
+251,B7_discard_evidence,"a more explainable, lightweight DGCNN model suitable for deployment on edge devices with limited memory capacity",FOUND,1.00
+255,B7_discard_evidence,an Arduino Nano ESP32 microcontroller interfaced with the sensor was employed to transmit real-time sensing data to the ThingSpeak (Mathworks) cloud platform,FOUND,1.00
+260,B7_discard_evidence,The document is behind a paywall.,NO_PDF,
