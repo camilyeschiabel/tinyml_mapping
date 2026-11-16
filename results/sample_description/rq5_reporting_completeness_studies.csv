@@ -1,0 +1,9 @@
+﻿Resource,Studies reporting,Total,Percent
+Tiny hardware,118,133,88.7
+Latency,115,133,86.5
+Model size,113,133,85.0
+Runtime,112,133,84.2
+Numeric format,83,133,62.4
+Peak RAM,71,133,53.4
+On-device preprocessing,67,133,50.4
+Energy,58,133,43.6

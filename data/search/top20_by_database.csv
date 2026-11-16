@@ -1,0 +1,361 @@
+﻿Database,Year,Title,Citations,Study ID
+Google Scholar,2021,Tensorflow lite micro: Embedded machine learning for tinyml systems,1135,34
+Google Scholar,2021,Micronets: Neural network architectures for deploying tinyml applications on commodity microcontrollers,457,24
+Google Scholar,2021,Tinyml meets iot: A comprehensive survey,420,38
+Google Scholar,2021,Ambulatory cardiovascular monitoring via a machine‐learning‐assisted textile triboelectric sensor,412,6
+Google Scholar,2021,Tinyol: Tinyml with online-learning on microcontrollers,303,39
+Google Scholar,2021,Memory-efficient patch-based inference for tiny deep learning,301,23
+Google Scholar,2021,The experimental application of popular machine learning algorithms on predictive maintenance and the design of IIoT based condition monitoring system,292,35
+Google Scholar,2021,Quantization and deployment of deep neural networks on microcontrollers,275,29
+Google Scholar,2021,An overview of machine learning within embedded and mobile devices – optimizations and applications,258,11
+Google Scholar,2021,Biomimetic and flexible piezoelectric mobile acoustic sensors with multiresonant ultrathin structures for machine learning biometrics,244,15
+Google Scholar,2021,Crop recommendation system using machine learning,203,16
+Google Scholar,2021,μnas: Constrained neural architecture search for microcontrollers,193,27
+Google Scholar,2021,A tinyml platform for on-device continual learning with quantized latent replays,141,5
+Google Scholar,2021,Multi-features capacitive hand gesture recognition sensor: A machine learning approach,123,26
+Google Scholar,2021,Widening access to applied machine learning with tinyml,109,41
+Google Scholar,2021,Machine Learning and IoT‐Based Waste Management Model,108,30
+Google Scholar,2021,A review of machine learning and tinyml in healthcare,102,3
+Google Scholar,2021,Sustainable irrigation system for farming supported by machine learning and real-time sensor data,102,33
+Google Scholar,2021,Application of IOT and machine learning in crop protection against animal intrusion,96,13
+Google Scholar,2021,An evolving tinyml compression algorithm for iot environments based on data eccentricity,93,9
+Google Scholar,2022,Machine learning for microcontroller-class hardware: A review,318,65
+Google Scholar,2022,TinyML: Enabling of inference deep learning models on ultra-low-power IoT edge devices for AI applications,274,76
+Google Scholar,2022,TinyML for ultra-low power AI and large scale IoT deployments: A systematic review,267,77
+Google Scholar,2022,Edge impulse: An mlops platform for tiny machine learning,237,98
+Google Scholar,2022,TinyML: A systematic review and synthesis of existing research,169,75
+Google Scholar,2022,Wifi sensing on the edge: Signal processing techniques and challenges for real-world systems,168,83
+Google Scholar,2022,Machine learning approach for a circular economy with waste recycling in smart cities,148,64
+Google Scholar,2022,Machine learning methods in smart lighting toward achieving user comfort: A survey,135,66
+Google Scholar,2022,Hardware-assisted machine learning in resource-constrained IoT environments for security: review and future prospective,125,62
+Google Scholar,2022,Unlocking edge intelligence through tiny machine learning (TinyML),123,81
+Google Scholar,2022,"Performance evaluation of c/c++, micropython, rust and tinygo programming languages on esp32 microcontroller",115,70
+Google Scholar,2022,Cloud computing and IoT based intelligent monitoring system for photovoltaic plants using machine learning techniques,113,53
+Google Scholar,2022,IoT enabled mushroom farm automation with Machine Learning to classify toxic mushrooms in Bangladesh,112,63
+Google Scholar,2022,Tiny machine learning for resource‐constrained microcontrollers,111,72
+Google Scholar,2022,Embedded machine learning using microcontrollers in wearable and ambulatory systems for health and care applications: A review,108,59
+Google Scholar,2022,Accelerometer-based elderly fall detection system using edge artificial intelligence architecture,106,49
+Google Scholar,2022,On-device training of machine learning models on microcontrollers with federated learning,86,69
+Google Scholar,2022,A tinyml soft-sensor approach for low-cost detection and monitoring of vehicular emissions,83,46
+Google Scholar,2022,Design and performance evaluation of an ultralow-power smart IoT device with embedded TinyML for asset activity monitoring,81,58
+Google Scholar,2022,A practical approach for predicting power in a small‐scale off‐grid photovoltaic system using machine learning algorithms,79,43
+Google Scholar,2023,A comprehensive survey on tinyml,426,85
+Google Scholar,2023,Tiny Machine Learning: Progress and Futures,261,114
+Google Scholar,2023,Intelligence at the extreme edge: A survey on reformable TinyML,168,103
+Google Scholar,2023,Energy consumption of on-device machine learning models for IoT intrusion detection,146,99
+Google Scholar,2023,Trends and challenges in AIoT/IIoT/IoT implementation,119,122
+Google Scholar,2023,An adaptable and unsupervised TinyML anomaly detection system for extreme industrial environments,108,89
+Google Scholar,2023,TinyML-based classification in an ECG monitoring embedded system,97,116
+Google Scholar,2023,Fight fire with fire: Detecting forest fires with embedded machine learning models dealing with audio and images on low power iot devices,93,101
+Google Scholar,2023,TinyML-enabled edge implementation of transfer learning framework for domain generalization in machine fault diagnosis,78,117
+Google Scholar,2023,Power efficient machine learning models deployment on edge IoT devices,72,109
+Google Scholar,2023,A new model of air quality prediction using lightweight machine learning,71,88
+Google Scholar,2023,Cfu playground: Full-stack open-source framework for tiny machine learning (tinyml) acceleration on fpgas,68,94
+Google Scholar,2023,"Tinyissimoyolo: A quantized, low-memory footprint, tinyml object detection network for low power microcontrollers",68,115
+Google Scholar,2023,TinyML-sensor for shelf life estimation of fresh date fruits,66,118
+Google Scholar,2023,Leveraging acoustic emission and machine learning for concrete materials damage classification on embedded devices,65,106
+Google Scholar,2023,A hybrid machine learning and embedded IoT-based water quality monitoring system,64,86
+Google Scholar,2023,Is tinyml sustainable?,61,105
+Google Scholar,2023,Monitoring water quality metrics of ponds with IoT sensors and machine learning to predict fish species survival,58,108
+Google Scholar,2023,An ultra-low power tinyml system for real-time visual processing at edge,57,92
+Google Scholar,2023,DDD TinyML: A TinyML-based driver drowsiness detection model using deep learning,57,96
+Google Scholar,2024,A machine learning-oriented survey on tiny machine learning,182,127
+Google Scholar,2024,"Advancements in TinyML: Applications, limitations, and impact on IoT devices",124,132
+Google Scholar,2024,Anomaly detection based on artificial intelligence of things: A systematic literature mapping,115,136
+Google Scholar,2024,A Review on the emerging technology of TinyML,108,129
+Google Scholar,2024,Tiny machine learning on the edge: A framework for transfer learning empowered unmanned aerial vehicle assisted smart farming,75,157
+Google Scholar,2024,TinyML algorithms for big data management in large-scale IoT systems,74,161
+Google Scholar,2024,Securing constrained IoT systems: A lightweight machine learning approach for anomaly detection and prevention,65,155
+Google Scholar,2024,On tinyml and cybersecurity: Electric vehicle charging infrastructure use case,60,151
+Google Scholar,2024,Wearable ECG device and machine learning for heart monitoring,59,167
+Google Scholar,2024,A novel embedded system for real-time fault diagnosis of photovoltaic modules,51,128
+Google Scholar,2024,Implementation of lightweight machine learning-based intrusion detection system on IoT devices of smart homes,47,141
+Google Scholar,2024,A TinyDL model for gesture-based air handwriting Arabic numbers and simple Arabic letters recognition,46,131
+Google Scholar,2024,Noninvasive diabetes detection through human breath using TinyML-Powered E-Nose,43,150
+Google Scholar,2024,TinyML empowered transfer learning on the edge,40,162
+Google Scholar,2024,Real-time myocardial infarction detection approaches with a microcontroller-based edge-AI device,38,154
+Google Scholar,2024,A holistic review of the TinyML stack for predictive maintenance,35,125
+Google Scholar,2024,Optimized tiny machine learning and explainable AI for trustable and energy-efficient fog-enabled healthcare decision support system,35,152
+Google Scholar,2024,TinyML for smart agriculture: Comparative analysis of TinyML platforms and practical deployment for maize leaf disease identification,31,163
+Google Scholar,2024,Tinychirp: Bird song recognition using tinyml models on low-power wireless acoustic sensors,30,160
+Google Scholar,2024,Tinyns: Platform-aware neurosymbolic auto tiny machine learning,30,165
+Google Scholar,2025,"Tiny machine learning and on-device inference: A survey of applications, challenges, and future directions",142,212
+Google Scholar,2025,A comprehensive survey on tiny machine learning for human behavior analysis,55,168
+Google Scholar,2025,Non-invasive blood glucose monitoring using PPG signals with various deep learning models and implementation using TinyML,54,198
+Google Scholar,2025,From tiny machine learning to tiny deep learning: A survey,46,190
+Google Scholar,2025,Safeguarding IoT consumer devices: Deep learning with TinyML driven real-time anomaly detection for predictive maintenance,39,209
+Google Scholar,2025,"A Literature Review on Model Conversion, Inference, and Learning Strategies in EdgeML with TinyML Deployment",27,170
+Google Scholar,2025,IoT device for detecting abnormal vibrations in motors using TinyML,22,192
+Google Scholar,2025,Benchmarking energy and latency in tinyml: A novel method for resource-constrained ai,21,183
+Google Scholar,2025,Real-time stress detection from raw noisy ppg signals using lstm model leveraging tinyml,21,206
+Google Scholar,2025,RIOT-ML: toolkit for over-the-air secure updates and performance evaluation of TinyML models,20,208
+Google Scholar,2025,High accuracy of epileptic seizure detection using tiny machine learning technology for implantable closed-loop neurostimulation systems,19,191
+Google Scholar,2025,Edge intelligence in urban landscapes: reviewing TinyML applications for connected and sustainable smart cities,17,187
+Google Scholar,2025,Deployment of TinyML-based stress classification using computational constrained health wearable,15,184
+Google Scholar,2025,"A systematic review of state-of-the-art TinyML applications in healthcare, education, and transportation",14,176
+Google Scholar,2025,An explainable tiny-fast Kolmogorov–Arnold network for gesture-based air handwriting recognition of tifinagh letters in resource-constrained IoT device,14,180
+Google Scholar,2025,Advancing TinyML in IoT: A Holistic System-Level Perspective for Resource-Constrained AI,13,178
+Google Scholar,2025,Embedded Sensor Data Fusion and TinyML for Real-Time Remaining Useful Life Estimation of UAV Li Polymer Batteries,13,189
+Google Scholar,2025,Application of machine learning for real-time water quality monitoring in developing countries: A review,12,181
+Google Scholar,2025,"Designing object detection models for TinyML: Foundations, comparative analysis, challenges, and emerging solutions",12,186
+Google Scholar,2025,Tiny ML based crop recommendation system for precision agriculture 5.0,11,213
+Google Scholar,2026,Efficient neural networks for tiny machine learning: A comprehensive review,44,243
+Google Scholar,2026,Intelligent fault detection in battery systems: a machine learning approach with transformer-enhanced multi-modal Sensing,6,250
+Google Scholar,2026,A Comprehensive Survey of TinyML-Based Biometric Recognition for IoT Edge Devices,5,218
+Google Scholar,2026,A Novel FastKAN with Few-Shot Learning for Real-Time Driver Distraction Detection on TinyML Microcontrollers,4,223
+Google Scholar,2026,Real-time on-device weed identification using a hardware-efficient lightweight CNN,4,256
+Google Scholar,2026,Tiny Machine Learning (TinyML): Research Trends and Future Application Opportunities,4,261
+Google Scholar,2026,Tiny Machine Learning Techniques for Constrained Devices,4,260
+Google Scholar,2026,TinyML pipeline for efficient crack classification in UAV-based structural health inspections: Y. Zhang et al.,4,262
+Google Scholar,2026,Embedded strategy for battery module states estimation using tiny machine learning models,3,244
+Google Scholar,2026,Low-Power Embedded Sensor Node for Real-Time Environmental Monitoring with On-Board Machine-Learning Inference,3,252
+Google Scholar,2026,Robust GNSS spoofing detector using optimized machine learning model on embedded platforms,3,257
+Google Scholar,2026,A Portable Intelligent System for Lung Disease Prediction Using Machine Learning Models,2,225
+Google Scholar,2026,Hardware accelerated embedded machine learning,2,248
+Google Scholar,2026,TinyML-Enabled IoT for Sustainable Precision Irrigation,2,264
+Google Scholar,2026,A Cloud-Aware Scalable Architecture for Distributed Edge-Enabled BCI Biosensor System,1,217
+Google Scholar,2026,A Novel IIoT-Enabled Power Supply With Multi-Model Embedded Machine Learning for Secure Real-Time Fault Detection in Oil and Gas Applications,1,224
+Google Scholar,2026,An Intelligent Smart Parking Framework Using Machine Learning–Based Automatic License Plate Recognition for Enhanced Security,1,229
+Google Scholar,2026,"An Intelligent, low-cost water quality monitoring system with on-device machine learning and cloud integration",1,228
+Google Scholar,2026,Cost-Effective TinyML-Ready Design and Field Deployment of a Solar-Powered Environmental Monitoring Data Collector Using LTE-M Communication,1,236
+Google Scholar,2026,DRL-TinyEdge: Energy-and Latency-Aware Deep Reinforcement Learning for Adaptive TinyML at the 6G Edge,1,241
+Scopus,2021,TinyML Meets IoT: A Comprehensive Survey,297,38
+Scopus,2021,Quantization and deployment of deep neural networks on microcontrollers,177,29
+Scopus,2021,An overview of machine learning within embedded and mobile devices-optimizations and applications,172,11
+Scopus,2021,TinyOL: TinyML with Online-Learning on Microcontrollers,149,39
+Scopus,2021,"TinyML: Current Progress, Research Challenges, and Future Roadmap",126,37
+Scopus,2021,"SCrop: A Novel Device for Sustainable Automatic Disease Prediction, Crop Selection, and Irrigation in Internet-of-Agro-Things for Smart Agriculture",123,31
+Scopus,2021,MCUNetV2: Memory-Efficient Patch-based Inference for Tiny Deep Learning,105,23
+Scopus,2021,μnAS: Constrained Neural Architecture Search for Microcontrollers,98,27
+Scopus,2021,Online Fall Detection Using Recurrent Neural Networks on Smart Wearable Devices,90,28
+Scopus,2021,A TinyML Platform for On-Device Continual Learning with Quantized Latent Replays,86,5
+Scopus,2021,MLPerf Tiny Benchmark,79,25
+Scopus,2021,A Review of Machine Learning and TinyML in Healthcare,75,3
+Scopus,2021,An evolving tinyml compression algorithm for iot environments based on data eccentricity,73,9
+Scopus,2021,Retraction:Machine Learning and IoT-Based Waste Management Model,73,30
+Scopus,2021,Arnold: An eFPGA-Augmented RISC-V SoC for Flexible and Low-Power IoT End Nodes,61,14
+Scopus,2021,A Lightweight Framework for Human Activity Recognition on Wearable Devices,58,1
+Scopus,2021,TinyML Benchmark: Executing Fully Connected Neural Networks on Commodity Microcontrollers,57,36
+Scopus,2021,An IoT-enabled portable sensing system with MWCNTs/PDMS sensor for nitrate detection in water,55,10
+Scopus,2021,A tiny cnn architecture for medical face mask detection for resource-constrained endpoints,53,4
+Scopus,2021,Leaky Nets: Recovering Embedded Neural Network Models and Inputs through Simple Power and Timing Side-Channels - Attacks and Defenses,53,22
+Scopus,2022,A review on TinyML: State-of-the-art and prospects,370,45
+Scopus,2022,Machine Learning for Microcontroller-Class Hardware: A Review,214,65
+Scopus,2022,TinyML: Enabling of Inference Deep Learning Models on Ultra-Low-Power IoT Edge Devices for AI Applications,191,76
+Scopus,2022,TinyML for Ultra-Low Power AI and Large Scale IoT Deployments: A Systematic Review,174,77
+Scopus,2022,"Enable Deep Learning on Mobile Devices: Methods, Systems, and Applications",128,60
+Scopus,2022,A YOLOv3-based computer vision system for identification of tea buds and the picking point,124,48
+Scopus,2022,TinyML: A Systematic Review and Synthesis of Existing Research,114,75
+Scopus,2022,Smart IoT and Machine Learning-based Framework for Water Quality Assessment and Device Component Monitoring,105,71
+Scopus,2022,An IoT-Based Design Using Accelerometers in Animal Behavior Recognition Systems,94,51
+Scopus,2022,Accelerometer-based elderly fall detection system using edge artificial intelligence architecture,91,49
+Scopus,2022,Deep ensemble learning approach for lower extremity activities recognition using wearable sensors,88,57
+Scopus,2022,Artificial Intelligence in the IoT Era: A Review of Edge AI Hardware and Software,87,52
+Scopus,2022,IoT enabled mushroom farm automation with Machine Learning to classify toxic mushrooms in Bangladesh,86,63
+Scopus,2022,Unlocking Edge Intelligence Through Tiny Machine Learning (TinyML),84,81
+Scopus,2022,Embedded Machine Learning Using Microcontrollers in Wearable and Ambulatory Systems for Health and Care Applications: A Review,79,59
+Scopus,2022,Enhancing Food Supply Chain Security through the Use of Blockchain and TinyML,71,61
+Scopus,2022,Tiny Machine Learning for Resource-Constrained Microcontrollers,71,72
+Scopus,2022,An embedded solution for fault detection and diagnosis of photovoltaic modules using thermographic images and deep convolutional neural networks,68,50
+Scopus,2022,Design and Performance Evaluation of an Ultralow-Power Smart IoT Device With Embedded TinyML for Asset Activity Monitoring,65,58
+Scopus,2022,A TinyML Soft-Sensor Approach for Low-Cost Detection and Monitoring of Vehicular Emissions,64,46
+Scopus,2023,A Comprehensive Survey on TinyML,284,85
+Scopus,2023,Tiny Machine Learning: Progress and Futures,161,114
+Scopus,2023,Energy consumption of on-device machine learning models for IoT intrusion detection,109,99
+Scopus,2023,WiFi Sensing on the Edge: Signal Processing Techniques and Challenges for Real-World Systems,109,83
+Scopus,2023,Intelligence at the Extreme Edge: A Survey on Reformable TinyML,104,103
+Scopus,2023,Trends and Challenges in AIoT/IIoT/IoT Implementation,86,122
+Scopus,2023,An overview on state-of-the-art electrocardiogram signal processing methods: Traditional to AI-based approaches,81,90
+Scopus,2023,An Adaptable and Unsupervised TinyML Anomaly Detection System for Extreme Industrial Environments †,78,89
+Scopus,2023,Utilization of mobile edge computing on the Internet of Medical Things: A survey,77,123
+Scopus,2023,Deep learning based object detection and surrounding environment description for visually impaired people,73,97
+Scopus,2023,A machine learning-based battery management system for state-of-charge prediction and state-of-health estimation for unmanned aerial vehicles,68,87
+Scopus,2023,7.6 A 70.85-86.27TOPS/W PVT-Insensitive 8b Word-Wise ACIM with Post-Processing Relaxation,66,84
+Scopus,2023,TinyML-enabled edge implementation of transfer learning framework for domain generalization in machine fault diagnosis,63,117
+Scopus,2023,Leveraging Acoustic Emission and Machine Learning for Concrete Materials Damage Classification on Embedded Devices,62,106
+Scopus,2023,TinyML-Based Classification in an ECG Monitoring Embedded System,61,116
+Scopus,2023,Wireless Sensor Networks for Water Quality Monitoring: A Comprehensive Review,61,124
+Scopus,2023,Technologies Driving the Shift to Smart Farming: A Review,60,112
+Scopus,2023,Towards energy-aware tinyML on battery-less IoT devices,59,121
+Scopus,2023,Towards energy-aware tinyML on battery-less IoT devices,59,121
+Scopus,2023,Improvement of non-destructive detection of lamb freshness based on dual-parameter flexible temperature-impedance sensor,57,102
+Scopus,2024,Lightweight Deep Learning for Resource-Constrained Environments: A Survey,203,147
+Scopus,2024,Analysis of Electromyography Signals for Control of Mechanical Prosthesis using Machine Learning Techniques,181,135
+Scopus,2024,"Internet of Intelligent Things: A convergence of embedded systems, edge computing and machine learning",163,143
+Scopus,2024,Federated learning for IoT devices: Enhancing TinyML with on-board training,126,140
+Scopus,2024,A Machine Learning-Oriented Survey on Tiny Machine Learning,114,127
+Scopus,2024,A Lightweight Reinforcement-Learning-Based Real-Time Path-Planning Method for Unmanned Aerial Vehicles,101,126
+Scopus,2024,"A Survey of Machine Learning in Edge Computing: Techniques, Frameworks, Applications, Issues, and Research Directions",94,130
+Scopus,2024,"TinyML: Tools, applications, challenges, and future research directions",88,164
+Scopus,2024,Anomaly detection based on Artificial Intelligence of Things: A Systematic Literature Mapping,80,136
+Scopus,2024,A Review on the emerging technology of TinyML,76,129
+Scopus,2024,"Advancements in TinyML: Applications, Limitations, and Impact on IoT Devices",73,132
+Scopus,2024,Joint Optimization Risk Factor and Energy Consumption in IoT Networks with TinyML-Enabled Internet of UAVs,59,146
+Scopus,2024,TinyML Algorithms for Big Data Management in Large-Scale IoT Systems,57,161
+Scopus,2024,Tiny machine learning on the edge: A framework for transfer learning empowered unmanned aerial vehicle assisted smart farming,50,157
+Scopus,2024,MI-BMInet: An Efficient Convolutional Neural Network for Motor Imagery Brain-Machine Interfaces With EEG Channel Selection,48,149
+Scopus,2024,Internet of Things (IoT) in digital agriculture: An overview,46,144
+Scopus,2024,An Energy Harvesting Algorithm for UAV-Assisted TinyML Consumer Electronic in Low-Power IoT Networks,45,134
+Scopus,2024,Energy Consumption Optimization of UAV-Assisted Traffic Monitoring Scheme with Tiny Reinforcement Learning,45,139
+Scopus,2024,MHCNLS-HAR: Multiheaded CNN-LSTM-Based Human Activity Recognition Leveraging a Novel Wearable Edge Device for Elderly Health Care,45,148
+Scopus,2024,Overview of AI-Models and Tools in Embedded IIoT Applications,45,153
+Scopus,2025,"Tiny Machine Learning and On-Device Inference: A Survey of Applications, Challenges, and Future Directions",73,212
+Scopus,2025,A Review and Comparative Analysis of Solar Tracking Systems,44,174
+Scopus,2025,Non-invasive blood glucose monitoring using PPG signals with various deep learning models and implementation using TinyML,43,198
+Scopus,2025,A Comprehensive Survey on Tiny Machine Learning for Human Behavior Analysis,41,168
+Scopus,2025,Efficient human activity recognition on edge devices using DeepConv LSTM architectures,40,188
+Scopus,2025,Safeguarding IoT consumer devices: Deep learning with TinyML driven real-time anomaly detection for predictive maintenance,36,209
+Scopus,2025,Performance evaluation of low-power and lightweight object detectors for real-time monitoring in resource-constrained drone systems,32,204
+Scopus,2025,A Tiny Transformer for Low-Power Arrhythmia Classification on Microcontrollers,31,177
+Scopus,2025,Optimising TinyML with quantization and distillation of transformer and mamba models for indoor localisation on edge devices,31,202
+Scopus,2025,A light-weight electrochemical impedance spectroscopy-based SOH estimation method for lithium-ion batteries using the distribution of relaxation times with Grad-CAM analysis,25,169
+Scopus,2025,Augmenting general-purpose large-language models with domain-specific multimodal knowledge graph for question-answering in construction project management,25,182
+Scopus,2025,Design and Implementation of ESP32-Based Edge Computing for Object Detection,25,185
+Scopus,2025,On-Device Fault Diagnosis With Augmented Acoustic Emission Data: A Case Study on Carbon Fiber Panels,24,201
+Scopus,2025,Reliable ECG Anomaly Detection on Edge Devices for Internet of Medical Things Applications,24,207
+Scopus,2025,MEMS and IoT in HAR: Effective Monitoring for the Health of Older People,23,197
+Scopus,2025,A NAS-Based TinyML for Secure Authentication Detection on SAGVN-Enabled Consumer Edge Devices,22,172
+Scopus,2025,Knowledge Generation and Distillation for Road Segmentation in Intelligent Transportation Systems,22,194
+Scopus,2025,TinyML models for SoH estimation of lithium-ion batteries based on Electrochemical Impedance Spectroscopy,21,214
+Scopus,2025,"A Literature Review on Model Conversion, Inference, and Learning Strategies in EdgeML with TinyML Deployment",19,170
+Scopus,2025,A machine learning-based irrigation prediction model for cherry tomatoes in greenhouses: Leveraging optimal growth data for precision irrigation,19,171
+Scopus,2026,From Tiny Machine Learning to Tiny Deep Learning: A Survey,10,190
+Scopus,2026,Tiny Deep Learning Models With Hybrid Compression Techniques for Gesture-Based Air Handwriting Recognition of English Alphabets on Edge Device,9,259
+Scopus,2026,Attention augmented recurrent architectures for solar energy production forecasting,5,232
+Scopus,2026,A Review of the Transition from Industry 4.0 to Industry 5.0: Unlocking the Potential of TinyML in Industrial IoT Systems,4,226
+Scopus,2026,"Bioinspired Asymmetric Porous Natural Rubber Films: Wearables for Electromagnetic Shielding, Fetal Monitoring, and Personal Thermal Management",4,233
+Scopus,2026,Paradigm Shift Toward Distributed Learning in IoT Intelligence: A Comprehensive Survey of Opportunities and Challenges,4,254
+Scopus,2026,A Comprehensive Survey of TinyML-Based Biometric Recognition for IoT Edge Devices,3,218
+Scopus,2026,A horizon scan of biological conservation issues for 2026,3,219
+Scopus,2026,Cuffless Monitoring of Blood Pressure Using Photoplethysmography Signal: A Comprehensive Review of Artificial Intelligence and Edge Computing Solutions,3,237
+Scopus,2026,Embedded strategy for battery module states estimation using tiny machine learning models,3,244
+Scopus,2026,Introducing the short-time fourier Kolmogorov Arnold network: A dynamic graph CNN approach for tree species classification in 3D point clouds,3,251
+Scopus,2026,On-device training and pruning for energy saving and continuous learning in resource-constrained MCUs,3,253
+Scopus,2026,Real-time hydrogen monitoring via Pd/g-C3N4 functionalized HEMT sensor with IoT connectivity and machine learning forecasting,3,255
+Scopus,2026,Tiny deep learning models for real-time and efficient embedded driver state detection,3,258
+Scopus,2026,Tiny Machine Learning Techniques for Constrained Devices,3,260
+Scopus,2026,"TinyTNAS: Time-Bound, GPU-Independent Hardware-Aware Neural Architecture Search for TinyML Time-Series Classification",3,265
+Scopus,2026,A Multicore and Edge TPU-Accelerated Multimodal TinyML System for Livestock Behavior Recognition,2,222
+Scopus,2026,CNN-based prediction of multi-variables for lithium-ion batteries optimized with TinyML and deployed on edge devices,2,234
+Scopus,2026,Deep Learning Models to Develop V-Doped SnO2Nanofilms to Distinguish between CO and H2for Applications as Sensors,2,239
+Scopus,2026,EdgeTrust-Shard: Hierarchical blockchain architecture for federated learning in cross-chain IoT ecosystems,2,242
+IEEE Xplore,2021,TinyOL: TinyML with Online-Learning on Microcontrollers,148,39
+IEEE Xplore,2021,"sCrop: A Novel Device for Sustainable Automatic Disease Prediction, Crop Selection, and Irrigation in Internet-of-Agro-Things for Smart Agriculture",121,31
+IEEE Xplore,2021,"TinyML: Current Progress, Research Challenges, and Future Roadmap",113,37
+IEEE Xplore,2021,DeepEdgeBench: Benchmarking Deep Neural Networks on Edge Devices,104,18
+IEEE Xplore,2021,Online Fall Detection Using Recurrent Neural Networks on Smart Wearable Devices,85,28
+IEEE Xplore,2021,A TinyML Platform for On-Device Continual Learning With Quantized Latent Replays,84,5
+IEEE Xplore,2021,Arnold: An eFPGA-Augmented RISC-V SoC for Flexible and Low-Power IoT End Nodes,58,14
+IEEE Xplore,2021,A Lightweight Framework for Human Activity Recognition on Wearable Devices,53,1
+IEEE Xplore,2021,Leaky Nets: Recovering Embedded Neural Network Models and Inputs Through Simple Power and Timing Side-Channels—Attacks and Defenses,49,22
+IEEE Xplore,2021,An Ensemble of Hyperdimensional Classifiers: Hardware-Friendly Short-Latency Seizure Detection With Automatic iEEG Electrode Selection,48,8
+IEEE Xplore,2021,TinyML Benchmark: Executing Fully Connected Neural Networks on Commodity Microcontrollers,46,36
+IEEE Xplore,2021,Towards Energy-Efficient and Secure Edge AI: A Cross-Layer Framework ICCAD Special Session Paper,46,40
+IEEE Xplore,2021,An Unsupervised TinyML Approach Applied for Pavement Anomalies Detection Under the Internet of Intelligent Vehicles,41,12
+IEEE Xplore,2021,IoT Based Smart Wheelchair for Disabled People,35,21
+IEEE Xplore,2021,Deep Learning for Eye Blink Detection Implemented at the Edge,32,17
+IEEE Xplore,2021,IoT and Biosensors: A Smart Portable Potentiostat With Advanced Cloud-Enabled Features,31,19
+IEEE Xplore,2021,A Microcontroller is All You Need: Enabling Transformer Execution on Low-Power IoT Endnodes,30,2
+IEEE Xplore,2021,sEMG-based Regression of Hand Kinematics with Temporal Convolutional Networks on a Low-Power Edge Microcontroller,29,32
+IEEE Xplore,2021,An Energy-Autonomous Chemical Oxygen Demand Sensor Using a Microbial Fuel Cell and Embedded Machine Learning,28,7
+IEEE Xplore,2021,IoT based Smart Shoe for the Blind,28,20
+IEEE Xplore,2022,Machine Learning for Microcontroller-Class Hardware: A Review,214,65
+IEEE Xplore,2022,Vega: A Ten-Core SoC for IoT Endnodes With DNN Acceleration and Cognitive Wake-Up From MRAM-Based State-Retentive Sleep Mode,103,82
+IEEE Xplore,2022,Unlocking Edge Intelligence Through Tiny Machine Learning (TinyML),88,81
+IEEE Xplore,2022,TinyML: A Systematic Review and Synthesis of Existing Research,85,75
+IEEE Xplore,2022,Artificial Intelligence in the IoT Era: A Review of Edge AI Hardware and Software,77,52
+IEEE Xplore,2022,Embedded Machine Learning Using Microcontrollers in Wearable and Ambulatory Systems for Health and Care Applications: A Review,70,59
+IEEE Xplore,2022,Design and Performance Evaluation of an Ultralow-Power Smart IoT Device With Embedded TinyML for Asset Activity Monitoring,63,58
+IEEE Xplore,2022,ULECGNet: An Ultra-Lightweight End-to-End ECG Classification Neural Network,63,80
+IEEE Xplore,2022,Trimming Feature Extraction and Inference for MCU-Based Edge NILM: A Systematic Approach,59,79
+IEEE Xplore,2022,A Wearable Smart Glove and Its Application of Pose and Gesture Detection to Sign Language Classification,52,47
+IEEE Xplore,2022,TinyFedTL: Federated Transfer Learning on Ubiquitous Tiny IoT Devices,52,74
+IEEE Xplore,2022,COMB-MCM: Computing-on-Memory-Boundary NN Processor with Bipolar Bitwise Sparsity Optimization for Scalable Multi-Chiplet-Module Edge Machine Learning,50,54
+IEEE Xplore,2022,A Real-Time CNN-Based Lightweight Mobile Masked Face Recognition System,45,44
+IEEE Xplore,2022,Custom Hardware Inference Accelerator for TensorFlow Lite for Microcontrollers,44,56
+IEEE Xplore,2022,Tiny Machine Learning (Tiny-ML) for Efficient Channel Estimation and Signal Detection,43,73
+IEEE Xplore,2022,TinyML Smart Sensor for Energy Saving in Internet of Things Precision Agriculture platform,39,78
+IEEE Xplore,2022,A Heterogeneous In-Memory Computing Cluster for Flexible End-to-End Inference of Real-World Deep Neural Networks,35,42
+IEEE Xplore,2022,ML-MCU: A Framework to Train ML Classifiers on MCU-Based IoT Edge Devices,32,68
+IEEE Xplore,2022,Cough Detection System using TinyML,31,55
+IEEE Xplore,2022,ML-HW Co-Design of Noise-Robust TinyML Models and Always-On Analog Compute-in-Memory Edge Accelerator,30,67
+IEEE Xplore,2023,A Comprehensive Survey on TinyML,290,85
+IEEE Xplore,2023,Tiny Machine Learning: Progress and Futures,151,114
+IEEE Xplore,2023,WiFi Sensing on the Edge: Signal Processing Techniques and Challenges for Real-World Systems,124,83
+IEEE Xplore,2023,Wireless Sensor Networks for Water Quality Monitoring: A Comprehensive Review,67,124
+IEEE Xplore,2023,7.6 A 70.85-86.27TOPS/W PVT-Insensitive 8b Word-Wise ACIM with Post-Processing Relaxation,59,84
+IEEE Xplore,2023,IoT Controlled Device to Manage the EMG Signals of the Patient and Alert in Real Time,51,104
+IEEE Xplore,2023,Tiny Machine Learning for High Accuracy Product Quality Inspection,44,113
+IEEE Xplore,2023,TinyVers: A Tiny Versatile System-on-Chip With State-Retentive eMRAM for ML Inference at the Extreme Edge,43,120
+IEEE Xplore,2023,CFU Playground: Full-Stack Open-Source Framework for Tiny Machine Learning (TinyML) Acceleration on FPGAs,38,94
+IEEE Xplore,2023,Behind-the-Ear EEG-Based Wearable Driver Drowsiness Detection System Using Embedded Tiny Neural Networks,36,93
+IEEE Xplore,2023,Leveraging Acoustic Emission and Machine Learning for Concrete Materials Damage Classification on Embedded Devices,36,106
+IEEE Xplore,2023,TinyReptile: TinyML with Federated Meta-Learning,36,119
+IEEE Xplore,2023,REDRESS: Generating Compressed Models for Edge Inference Using Tsetlin Machines,33,111
+IEEE Xplore,2023,"TinyissimoYOLO: A Quantized, Low-Memory Footprint, TinyML Object Detection Network for Low Power Microcontrollers",32,115
+IEEE Xplore,2023,Microcontroller Unit Chip Temperature Fingerprint Informed Machine Learning for IIoT Intrusion Detection,31,107
+IEEE Xplore,2023,"Cheshire: A Lightweight, Linux-Capable RISC-V Host Platform for Domain-Specific Accelerator Plug-In",30,95
+IEEE Xplore,2023,An Ultra-Low Power TinyML System for Real-Time Visual Processing at Edge,27,92
+IEEE Xplore,2023,Enhanced Visible Light Localization Based on Machine Learning and Optimized Fingerprinting in Wireless Sensor Networks,27,100
+IEEE Xplore,2023,An Ultrafast Variable Forgetting Factor Recursive Least Square Method for Determining the State-of-Health of Li-Ion Batteries,23,91
+IEEE Xplore,2023,Real-Time On-Chip Machine-Learning-Based Wearable Behind-The-Ear Electroencephalogram Device for Emotion Recognition,23,110
+IEEE Xplore,2024,Analysis of Electromyography Signals for Control of Mechanical Prosthesis using Machine Learning Techniques,129,135
+IEEE Xplore,2024,A Machine Learning-Oriented Survey on Tiny Machine Learning,121,127
+IEEE Xplore,2024,A Lightweight Reinforcement-Learning-Based Real-Time Path-Planning Method for Unmanned Aerial Vehicles,90,126
+IEEE Xplore,2024,MI-BMInet: An Efficient Convolutional Neural Network for Motor Imagery Brain–Machine Interfaces With EEG Channel Selection,49,149
+IEEE Xplore,2024,A Novel Embedded System for Real-Time Fault Diagnosis of Photovoltaic Modules,44,128
+IEEE Xplore,2024,Energy Consumption Optimization of UAV-Assisted Traffic Monitoring Scheme With Tiny Reinforcement Learning,44,139
+IEEE Xplore,2024,Joint Optimization Risk Factor and Energy Consumption in IoT Networks With TinyML-Enabled Internet of UAVs,43,146
+IEEE Xplore,2024,MHCNLS-HAR: Multiheaded CNN-LSTM-Based Human Activity Recognition Leveraging a Novel Wearable Edge Device for Elderly Health Care,43,148
+IEEE Xplore,2024,An Energy Harvesting Algorithm for UAV-Assisted TinyML Consumer Electronic in Low-Power IoT Networks,42,134
+IEEE Xplore,2024,Edge AI in Sustainable Farming: Deep Learning-Driven IoT Framework to Safeguard Crops From Wildlife Threats,42,138
+IEEE Xplore,2024,AIfES: A Next-Generation Edge AI Framework,41,133
+IEEE Xplore,2024,On TinyML and Cybersecurity: Electric Vehicle Charging Infrastructure Use Case,40,151
+IEEE Xplore,2024,Smart and Selective Gas Sensor System Empowered With Machine Learning Over IoT Platform,39,156
+IEEE Xplore,2024,Intelligent Solar Forecasts: Modern Machine Learning Models and TinyML Role for Improved Solar Energy Yield Predictions,37,142
+IEEE Xplore,2024,TinyAD: Memory-Efficient Anomaly Detection for Time-Series Data in Industrial IoT,36,159
+IEEE Xplore,2024,Tiny Multiagent DRL for Twins Migration in UAV Metaverses: A Multileader Multifollower Stackelberg Game Approach,35,158
+IEEE Xplore,2024,TinyPillarNet: Tiny Pillar-Based Network for 3D Point Cloud Object Detection at Edge,33,166
+IEEE Xplore,2024,Intrusion Detection for Unmanned Aerial Vehicles Security: A Tiny Machine Learning Model,32,145
+IEEE Xplore,2024,A TinyDL Model for Gesture-Based Air Handwriting Arabic Numbers and Simple Arabic Letters Recognition,31,131
+IEEE Xplore,2024,DroneSSL: Self-Supervised Multimodal Anomaly Detection in Internet of Drone Things,31,137
+IEEE Xplore,2025,A Tiny Transformer for Low-Power Arrhythmia Classification on Microcontrollers,42,177
+IEEE Xplore,2025,A Comprehensive Survey on Tiny Machine Learning for Human Behavior Analysis,40,168
+IEEE Xplore,2025,A NAS-Based TinyML for Secure Authentication Detection on SAGVN-Enabled Consumer Edge Devices,27,172
+IEEE Xplore,2025,Knowledge Generation and Distillation for Road Segmentation in Intelligent Transportation Systems,23,194
+IEEE Xplore,2025,Optimizing the Deployment of Tiny Transformers on Low-Power MCUs,23,203
+IEEE Xplore,2025,Survey of Quantization Techniques for On-Device Vision-based Crack Detection,18,210
+IEEE Xplore,2025,Tiny Federated Learning for Constrained Sensors: A Systematic Literature Review,18,211
+IEEE Xplore,2025,An AI-Assisted All-in-One Integrated Coronary Artery Disease Diagnosis System Using a Portable Heart Sound Sensor With an On-Board Executable Lightweight Model,16,179
+IEEE Xplore,2025,IoT-Enabled Adaptive Watering System With ARIMA-Based Soil Moisture Prediction for Smart Agriculture,16,193
+IEEE Xplore,2025,A Real-Time Intelligent System Based on Machine-Learning Methods for Improving Communication in Sign Language,15,173
+IEEE Xplore,2025,Obstacle Detection and Warning System for Visually Impaired Using IoT Sensors,15,199
+IEEE Xplore,2025,A Survey of Model Compression Techniques for TinyML Applications,14,175
+IEEE Xplore,2025,On-Device Crack Segmentation for Edge Structural Health Monitoring,14,200
+IEEE Xplore,2025,Photovoltaic Farm Production Forecasting: Modified Metaheuristic Optimized Long Short-Term Memory-Based Networks Approach,14,205
+IEEE Xplore,2025,TinyML-Based Intrusion Detection System for In-Vehicle Network Using Convolutional Neural Network on Embedded Devices,14,215
+IEEE Xplore,2025,Zero-Energy Devices for 6G: Technical Enablers at a Glance,14,216
+IEEE Xplore,2025,"A Systematic Review of State-of-the-Art TinyML Applications in Healthcare, Education, and Transportation",11,176
+IEEE Xplore,2025,An Explainable Tiny-Fast Kolmogorov–Arnold Network for Gesture-Based Air Handwriting Recognition of Tifinagh Letters in Resource-Constrained IoT Device,11,180
+IEEE Xplore,2025,Low-Cost Driver Monitoring System Using Deep Learning,11,195
+IEEE Xplore,2025,LSNN Model: A Lightweight Spiking Neural Network-Based Depression Classification Model for Wearable EEG Sensors,11,196
+IEEE Xplore,2026,Tiny Deep Learning Models With Hybrid Compression Techniques for Gesture-Based Air Handwriting Recognition of English Alphabets on Edge Device,9,259
+IEEE Xplore,2026,A Comprehensive Survey of TinyML-Based Biometric Recognition for IoT Edge Devices,4,218
+IEEE Xplore,2026,Integration of TinyML and LargeML: A Survey of 6G and Beyond,4,249
+IEEE Xplore,2026,Paradigm Shift Toward Distributed Learning in IoT Intelligence: A Comprehensive Survey of Opportunities and Challenges,4,254
+IEEE Xplore,2026,"TinyTNAS: Time-Bound, GPU-Independent Hardware-Aware Neural Architecture Search for TinyML Time-Series Classification",4,265
+IEEE Xplore,2026,A Novel FastKAN With Few-Shot Learning for Real-Time Driver Distraction Detection on TinyML Microcontrollers,3,223
+IEEE Xplore,2026,TinyML-Enabled IoT Edge Framework with Knowledge Distillation for Weed Classification,3,263
+IEEE Xplore,2026,Deep Learning and the Internet of Things,2,238
+IEEE Xplore,2026,Toward On-Device Distributed Photovoltaic Power Forecasting: A Tiny Online Learning Framework,2,266
+IEEE Xplore,2026,"A Lightweight, Real-Time Human Detection and Tracking System for Privacy-Preserving Occupancy Monitoring Using Low-Resolution Thermal Sensors",1,220
+IEEE Xplore,2026,A Memory Representation of Random Forests Optimized for Resource-Limited Embedded Devices,1,221
+IEEE Xplore,2026,A Multicore and Edge TPU-Accelerated Multimodal TinyML System for Livestock Behavior Recognition,1,222
+IEEE Xplore,2026,Affordable ECG Sensing: A Machine Learning-Enhanced Framework for Scalable Human–Machine Interaction in Telehealth,1,227
+IEEE Xplore,2026,An IoT and ML Based Decision Support System for Efficient Crop Recommendation and Disease Monitoring,1,230
+IEEE Xplore,2026,An IoT-Based Real-Time Elevator Health Monitoring System Using LSTM Autoencoder,1,231
+IEEE Xplore,2026,Compressed Learning for Real-Time ECG Signals Classification,1,235
+IEEE Xplore,2026,Design and Performance Evaluation of a Smart Helmet System for Human Activity Recognition in Worker Safety Applications,1,240
+IEEE Xplore,2026,Endurance-Oriented STT-MRAM Implementation in Normally-off Microcontroller Unit,1,245
+IEEE Xplore,2026,Evaluating Convolutional Autoencoders for Anomaly Detection on Space-Filling Curve-Transformed Control Flow Data,1,246
+IEEE Xplore,2026,From Sensor to Server: Deployable Lightweight ML for IoT Intrusion Detection Across Network Layers,1,247

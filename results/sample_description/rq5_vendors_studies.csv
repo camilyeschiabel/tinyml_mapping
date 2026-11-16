@@ -1,0 +1,12 @@
+﻿Platform (pattern-based; check manually),Count (studies),Total,Percent
+STM32 (STMicroelectronics),40,118,33.9
+Arduino boards,35,118,29.7
+ESP32/ESP8266 (Espressif),26,118,22.0
+nRF52/nRF53 (Nordic),18,118,15.3
+Microchip SAMD/PIC/AVR,8,118,6.8
+Raspberry Pi RP2040/RP2350,8,118,6.8
+GreenWaves GAP8/GAP9,5,118,4.2
+Ambiq Apollo,3,118,2.5
+FPGA,2,118,1.7
+Analog Devices MAX78000/2,1,118,0.8
+Sony Spresense,1,118,0.8
