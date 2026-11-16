@@ -49,7 +49,7 @@
 86,B7_discard_evidence,"We deploy the most accurate model to Google Cloud, where it can predict water quality values in real time.",FOUND,1.00
 87,B7_discard_evidence,"The ML model is assumed to run on the gateway. [...] In this case, a Raspberry Pi is utilized.",FOUND,1.00
 88,B7_discard_evidence,"in the subsequent research, a multi-sensor system will be developed to collect the dataset and directly embed the lightweight machine learning algorithms",FOUND,1.00
-91,B7_discard_evidence,The proposed VFFRLS method is designed based on a least square method with forgetting factors to determine the electrical parameters of a simple electrical model.,NOT_FOUND,0.85
+91,B7_discard_evidence,[...] designed based on a least square method with forgetting factors to determine the electrical parameters of a simple electrical model.,FOUND,1.00
 94,C1_evidence,CFU Playground comes packaged with the MLPerf Tiny [2] deep learning workloads for benchmarking purposes.,FOUND,1.00
 94,C2_evidence,accelerate the MLPerf Tiny KWS quantized (int8) model by 75× with model-specific optimizations and a custom CFU.,FOUND,1.00
 95,B7_discard_evidence,We configure Cheshire without DSA ports as we do not integrate any accelerator in this demonstrator.,FOUND,1.00

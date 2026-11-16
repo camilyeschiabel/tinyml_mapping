@@ -335,12 +335,16 @@ def main():
     # ---------------- RQ7: workload ideas ----------------
     impl = {(d, dm) for w in workloads for d in w["dtypes"] for dm in w["domains"]}
     ideas = Counter()
+    unspecified = 0
     for r in included:
         if r["_type"] in APPLIED:
             continue
         for item in split(r["H2_workload_ideas"]):
             parts = [x.strip() for x in item.split("|")]
             if len(parts) >= 3:
+                if parts[1] == "UNSPECIFIED":
+                    unspecified += 1
+                    continue
                 ideas[(parts[1], (parts[1], parts[2]) in impl)] += 1
     order = sorted({d for d, _ in ideas}, key=lambda d: -(ideas[(d, True)] + ideas[(d, False)]))
     fig, ax = plt.subplots(figsize=(WIDTH, 0.3 * len(order) + 0.8))
@@ -355,7 +359,8 @@ def main():
     ax.set_yticks(list(y))
     ax.set_yticklabels([DT_LABEL.get(d, d) for d in order])
     ax.invert_yaxis()
-    ax.set_xlabel(f"Workload ideas (n = {sum(ideas.values())})")
+    ax.set_xlabel(f"Workload ideas with a stated data type (n = {sum(ideas.values())}; "
+                  f"{unspecified} unspecified not shown)")
     ax.legend(frameon=False, loc="lower right")
     save(fig, folder, "fig_ideas")
 

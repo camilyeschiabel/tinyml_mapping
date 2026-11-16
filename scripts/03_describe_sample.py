@@ -333,6 +333,10 @@ def main():
                 continue
             app, dtype, domain = parts[0], parts[1], parts[2]
             idea_pairs[(dtype, domain)] += 1
+            if dtype == "UNSPECIFIED":
+                # the study does not state the data type: not compared with RQ3
+                idea_rows.append([r["ID"], app, dtype, domain, "NOT COMPARED", "NOT COMPARED"])
+                continue
             idea_rows.append([r["ID"], app, dtype, domain,
                               "YES" if (dtype, domain) in impl_pairs else "NO",
                               "YES" if dtype in impl_dtypes else "NO"])
@@ -342,11 +346,14 @@ def main():
                                 "Data type among implemented workloads"], idea_rows)
     out.table("rq7_ideas_by_datatype_domain.csv",
               ["Data type", "Domain", "Ideas", "Among implemented workloads (RQ3)"],
-              [[d, dm, v, "YES" if (d, dm) in impl_pairs else "NO"]
+              [[d, dm, v, "NOT COMPARED" if d == "UNSPECIFIED" else ("YES" if (d, dm) in impl_pairs else "NO")]
                for (d, dm), v in idea_pairs.most_common()])
     absent = sum(1 for x in idea_rows if x[4] == "NO")
+    unspec = sum(1 for x in idea_rows if x[4] == "NOT COMPARED")
+    compared = ni - unspec
     report.append(f"[RQ7] Ideas: {ni} from {len({x[0] for x in idea_rows})} studies; "
-                  f"{absent} ({pct(absent, ni)}%) have a data type and domain pair that does not "
+                  f"{unspec} with unspecified data type (not compared); of the {compared} compared, "
+                  f"{absent} ({pct(absent, compared)}%) have a data type and domain pair that does not "
                   f"appear among the implemented workloads")
 
     # ============================ report ============================
