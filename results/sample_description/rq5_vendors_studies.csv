@@ -1,4 +1,4 @@
-﻿Platform (pattern-based; check manually),Count (studies),Total,Percent
+﻿Vendor (pattern-based),Count (studies),Total,Percent
 STM32 (STMicroelectronics),40,118,33.9
 Arduino boards,35,118,29.7
 ESP32/ESP8266 (Espressif),26,118,22.0

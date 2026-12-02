@@ -18,7 +18,9 @@ Dimensions
    pairs matches.
 2. Dataset (per study, because datasets are recorded per study, not per
    workload): which MLPerf Tiny datasets the study uses, and whether it uses
-   any dataset outside the suite.
+   any dataset outside the suite. Dataset names are made canonical with the
+   rules in canonical.py (variants and derived subsets count under the parent
+   dataset; datasets used only for pre-training are not counted).
 3. Architecture family (per study): CNN, MLP_DNN, and AUTOENCODER are the
    families used in the suite; every other family is outside it.
 4. Learning paradigm (per study): OFFLINE_INFERENCE is the paradigm of the
@@ -56,14 +58,9 @@ MLPERF_PAIRS = {
     ("AUDIO", "BINARY_CLASSIF"): "STRM",
 }
 
-# Datasets of MLPerf Tiny v1.3 (regular expressions on the F2 field).
-MLPERF_DATASETS = {
-    "Google Speech Commands": r"speech\s*commands",
-    "Visual Wake Words": r"visual\s*wake\s*words|\bvww\b",
-    "CIFAR-10": r"cifar[\s-]?10(?!0)",
-    "ToyADMOS": r"toy\s*admos",
-    "MUSAN": r"\bmusan\b",
-}
+# Datasets of MLPerf Tiny v1.3 and the canonical dataset names are defined in
+# canonical.py, shared with 03_describe_sample.py.
+from canonical import MLPERF_DATASETS, is_own, is_pretraining_only, split_entries, study_datasets
 
 SUITE_FAMILIES = {"CNN", "MLP_DNN", "AUTOENCODER"}
 SUITE_PARADIGMS = {"OFFLINE_INFERENCE"}
@@ -130,11 +127,11 @@ def main():
                 ])
 
         # ---- 2. datasets, per study ----
-        datasets = split(r["F2_datasets"])
-        text = " | ".join(datasets).lower()
-        in_suite = [name for name, rx in MLPERF_DATASETS.items() if re.search(rx, text)]
+        datasets = [d for d in split_entries(r["F2_datasets"]) if not is_pretraining_only(d)]
+        canon = study_datasets(datasets)
+        in_suite = [name for name in MLPERF_DATASETS if name in canon]
         outside = [d for d in datasets
-                   if not any(re.search(rx, d.lower()) for rx in MLPERF_DATASETS.values())]
+                   if is_own(d) or not study_datasets([d]) <= set(MLPERF_DATASETS)]
 
         # ---- 3. architecture families, per study ----
         fams = split(r["E1_architecture_family"])
@@ -180,6 +177,25 @@ def main():
     for name, cnt in Counter(m for x in workload_rows if x[6] != "-"
                              for m in x[6].split("; ")).most_common():
         add("Data type and task", f"Matches {name}", cnt, nw, "workloads")
+
+    # Coverage by study type: framework or hardware studies evaluate their
+    # contributions on standard tasks, while empirical studies solve applications.
+    type_of = {x[0]: x[1] for x in study_rows}
+    type_label = {"EMPIRICAL": "empirical", "FRAMEWORK_HW": "framework or hardware"}
+    for stype, label in type_label.items():
+        wl = [x for x in workload_rows if type_of[x[0]] == stype]
+        wl_in = [x for x in wl if x[5] == "YES"]
+        add("Data type and task, by study type", f"Pair in MLPerf Tiny ({label} studies)",
+            len(wl_in), len(wl), "workloads")
+        for name, cnt in Counter(m for x in wl_in for m in x[6].split("; ")).most_common():
+            add("Data type and task, by study type", f"Matches {name} ({label} studies)",
+                cnt, len(wl), "workloads")
+        st = {x[0] for x in study_rows if x[1] == stype and x[2] > 0}
+        st_in = {x[0] for x in wl_in}
+        add("Data type and task, by study type",
+            f"Studies with at least one pair in MLPerf Tiny ({label})",
+            len(st_in), len(st), "studies")
+
     new = sum(1 for x in workload_rows if x[7] == "YES")
     add("Workload catalog", "New code (outside the catalog)", new, nw, "workloads")
 

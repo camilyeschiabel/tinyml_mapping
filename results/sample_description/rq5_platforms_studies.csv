@@ -1,0 +1,23 @@
+﻿Platform,Count (studies),Total,Percent
+nRF52840 (incl. Arduino Nano 33 BLE),29,118,24.6
+"ESP32 (original, Xtensa LX6)",23,118,19.5
+"STM32H7 (incl. OpenMV H7, Portenta H7)",22,118,18.6
+STM32L4,12,118,10.2
+STM32F4,10,118,8.5
+RP2040 (incl. Raspberry Pi Pico),7,118,5.9
+"SAMD21 (incl. Arduino Nano 33 IoT, MKR1010)",6,118,5.1
+STM32F7,6,118,5.1
+GAP8/GAP9,5,118,4.2
+"Other PULP SoCs (Vega, Mr. Wolf, Quentin, TinyVers)",5,118,4.2
+ATmega (incl. Arduino Uno),5,118,4.2
+Ambiq Apollo,3,118,2.5
+Custom ASIC,3,118,2.5
+FPGA,3,118,2.5
+ESP32-S3,3,118,2.5
+nRF52832,2,118,1.7
+STM32U5,2,118,1.7
+MAX78000,1,118,0.8
+ESP8266,1,118,0.8
+STM32N6,1,118,0.8
+ESP32-C3,1,118,0.8
+RP2350,1,118,0.8

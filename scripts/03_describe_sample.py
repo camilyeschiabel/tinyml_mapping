@@ -13,8 +13,9 @@ Usage
   python3 03_describe_sample.py extraction.csv study_databases.csv -o sample_description
 
 Every output file states its unit (studies, workloads, or ideas) in its name or
-first column. Counts of hardware platforms use simple text patterns on the
-hardware field and should be checked manually before reporting.
+first column. Dataset names and core classes follow the rules in canonical.py;
+rq5_cores_by_study.csv lists the core classes inferred for each study, for a
+manual check.
 
 Only the Python standard library is needed.
 """
@@ -24,6 +25,8 @@ import csv
 import re
 from collections import Counter, defaultdict
 from pathlib import Path
+
+from canonical import cores_of, is_own, platforms_of, split_entries, study_datasets
 
 EMPTY = {"", "-"}
 YEARS = ["2021", "2022", "2023", "2024", "2025", "2026"]
@@ -46,17 +49,8 @@ PUBLISHERS = {
     "10.1126": "AAAS", "10.32604": "Tech Science Press",
 }
 
-# Patterns on the hardware field (F3). Approximate: check before reporting.
-CORES = {
-    "Arm Cortex-M0/M0+": r"cortex-?m0",
-    "Arm Cortex-M3": r"cortex-?m3(?!3)",
-    "Arm Cortex-M4": r"cortex-?m4",
-    "Arm Cortex-M7": r"cortex-?m7",
-    "Arm Cortex-M33": r"cortex-?m33",
-    "Arm Cortex-M55/M85": r"cortex-?m(55|85)",
-    "RISC-V (incl. PULP, GAP8/9)": r"risc-?v|pulp|gap ?[89]|vega",
-    "ESP32/ESP8266 (Xtensa or RISC-V)": r"esp ?32|esp ?8266",
-}
+# Core classes are inferred from the hardware field (F3) by canonical.cores_of(),
+# from core names, part numbers, or boards. Check rq5_cores_by_study.csv manually.
 VENDORS = {
     "STM32 (STMicroelectronics)": r"stm32|nucleo|discovery",
     "nRF52/nRF53 (Nordic)": r"nrf5",
@@ -206,6 +200,10 @@ def main():
     out.counter("rq3_workload_codes_workloads.csv", "Workload code",
                 Counter("NEW (outside the catalog)" if w["code"].startswith("NEW") else w["code"]
                         for w in workloads), nw, "workloads")
+    out.counter("rq3_workload_codes_studies.csv", "Workload code",
+                Counter(c for r in applied_inc for c in {"NEW (outside the catalog)" if x.startswith("NEW")
+                                                          else x for x in split(r["D0_workload_code"])}),
+                n_ai, "studies")
     out.counter("rq3_domains_workloads.csv", "Domain",
                 Counter(d for w in workloads for d in w["domains"]), nw, "workloads")
     out.counter("rq3_data_types_workloads.csv", "Data type",
@@ -217,36 +215,27 @@ def main():
               [[d] + [dt_year[(d, y)] for y in YEARS] + [sum(dt_year[(d, y)] for y in YEARS)]
                for d in all_dt])
 
-    ds_counter, ds_label = Counter(), {}
+    ds_counter = Counter()
     own = 0
     for r in applied_inc:
-        names = split(r["F2_datasets"])
-        has_own = False
-        seen = set()
-        for name in names:
-            if re.match(r"(own|próprio|proprio)\b", name, re.IGNORECASE):
-                has_own = True
-                continue
-            base = re.sub(r"\s*\(?v(?:ersion)?\s*\d+(\.\d+)?\)?$", "", name, flags=re.IGNORECASE)
-            key = re.sub(r"[^a-z0-9]", "", base.lower())
-            if key and key not in seen:
-                seen.add(key)
-                ds_counter[key] += 1
-                ds_label.setdefault(key, base)
-        own += has_own
+        names = split_entries(r["F2_datasets"])
+        own += any(is_own(n) for n in names)
+        ds_counter.update(study_datasets(names))
     out.table("rq3_datasets_studies.csv", ["Dataset", "Count (studies)", "Total", "Percent"],
-              [[ds_label[k], v, n_ai, pct(v, n_ai)] for k, v in ds_counter.most_common()])
+              [[k, v, n_ai, pct(v, n_ai)] for k, v in ds_counter.most_common()])
     report.append(f"[RQ3] Studies that create their own dataset: {own}/{n_ai} ({pct(own, n_ai)}%)")
 
     # ============================ RQ4 ============================
     models = Counter()
     for r in applied_inc:
+        names = set()  # each study counts once per model, even if listed twice
         for m in split(r["F1_models"]):
             fam, _, name = m.partition(":")
             name = name.strip() or fam.strip()
             if name.lower() in ("custom", "customizada", "customized"):
                 name = f"custom {fam.strip()}"
-            models[name] += 1
+            names.add(name)
+        models.update(names)
     out.table("rq4_models_studies.csv",
               ["Model", "Count (studies)", "Total", "Percent", "MLPerf Tiny reference model"],
               [[m, v, n_ai, pct(v, n_ai), "YES" if m in MLPERF_MODELS else "NO"]
@@ -272,14 +261,26 @@ def main():
                        pct(sum(reported(r, f) for r in applied_inc), n_ai)]
                       for name, f in fields], key=lambda x: -x[1]))
     deployed = [r for r in applied_inc if reported(r, "F3_tiny_hardware")]
-    for fname, patterns in (("rq5_cores_studies.csv", CORES), ("rq5_vendors_studies.csv", VENDORS)):
-        c = Counter()
-        for r in deployed:
-            text = r["F3_tiny_hardware"].lower()
-            for label, rx in patterns.items():
-                if re.search(rx, text):
-                    c[label] += 1
-        out.counter(fname, "Platform (pattern-based; check manually)", c, len(deployed), "studies")
+    cores = Counter()
+    by_study = []
+    for r in deployed:
+        found = cores_of(r["F3_tiny_hardware"])
+        cores.update(found)
+        by_study.append([r["ID"], r["F3_tiny_hardware"], "; ".join(found) or "NOT CLASSIFIED"])
+    out.counter("rq5_cores_studies.csv", "Core class", cores, len(deployed), "studies")
+    platforms = Counter(p for r in deployed for p in platforms_of(r["F3_tiny_hardware"]))
+    out.counter("rq5_platforms_studies.csv", "Platform", platforms, len(deployed), "studies")
+    out.table("rq5_cores_by_study.csv", ["ID", "Tiny hardware (F3)", "Core classes inferred"], by_study)
+    unclassified = [x[0] for x in by_study if x[2] == "NOT CLASSIFIED"]
+    if unclassified:
+        report.append(f"[RQ5] Hardware with no core class inferred: IDs {', '.join(unclassified)}")
+    vendors = Counter()
+    for r in deployed:
+        text = r["F3_tiny_hardware"].lower()
+        for label, rx in VENDORS.items():
+            if re.search(rx, text):
+                vendors[label] += 1
+    out.counter("rq5_vendors_studies.csv", "Vendor (pattern-based)", vendors, len(deployed), "studies")
     out.counter("rq5_numeric_format_studies.csv", "Numeric format",
                 Counter(v for r in applied_inc for v in split(r["G1_numeric_format"])), n_ai, "studies")
     out.counter("rq5_runtime_studies.csv", "Runtime",

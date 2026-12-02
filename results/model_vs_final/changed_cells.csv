@@ -1,0 +1,8 @@
+﻿ID,Field,Model value,Final value
+49,G7_included_in_measurement,NO,-
+54,G1_numeric_format,INT4,OTHER
+56,E1_architecture_family,CNN,AUTOENCODER; CNN
+98,G1_numeric_format,FLOAT32; INT8,MIXED
+159,G1_numeric_format,-,FLOAT32
+224,D0_workload_code,IOT_AD,NEW
+224,G6_runtime,CMSIS_NN; CUSTOM_C; TFLITE_MICRO; X_CUBE_AI,CMSIS_NN; CUSTOM_C; X_CUBE_AI

@@ -1,0 +1,33 @@
+﻿Kind,Name,Studies,Total
+Platform,nRF52840 (incl. Arduino Nano 33 BLE),29,118
+Platform,"ESP32 (original, Xtensa LX6)",23,118
+Platform,"STM32H7 (incl. OpenMV H7, Portenta H7)",22,118
+Platform,STM32L4,12,118
+Platform,STM32F4,10,118
+Platform,RP2040 (incl. Raspberry Pi Pico),7,118
+Platform,"SAMD21 (incl. Arduino Nano 33 IoT, MKR1010)",6,118
+Platform,STM32F7,6,118
+Platform,GAP8/GAP9,5,118
+Platform,"Other PULP SoCs (Vega, Mr. Wolf, Quentin, TinyVers)",5,118
+Platform,ATmega (incl. Arduino Uno),5,118
+Platform,Ambiq Apollo,3,118
+Platform,Custom ASIC,3,118
+Platform,FPGA,3,118
+Platform,ESP32-S3,3,118
+Platform,nRF52832,2,118
+Platform,STM32U5,2,118
+Platform,MAX78000,1,118
+Platform,ESP8266,1,118
+Platform,STM32N6,1,118
+Platform,ESP32-C3,1,118
+Platform,RP2350,1,118
+Core class,Arm Cortex-M4,59,118
+Core class,Arm Cortex-M7,28,118
+Core class,"Xtensa (ESP32, ESP32-S3, ESP8266)",26,118
+Core class,RISC-V,14,118
+Core class,Arm Cortex-M0/M0+,13,118
+Core class,"Accelerator, ASIC, or FPGA",9,118
+Core class,"8-bit (AVR, PIC)",6,118
+Core class,Arm Cortex-M33,3,118
+Core class,Arm Cortex-M3,2,118
+Core class,Arm Cortex-M55/M85,1,118

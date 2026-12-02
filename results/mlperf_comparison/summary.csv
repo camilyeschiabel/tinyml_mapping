@@ -6,8 +6,22 @@ Data type and task,Matches VWW,24,219,workloads,11.0
 Data type and task,Matches KWS,15,219,workloads,6.8
 Data type and task,Matches AD,7,219,workloads,3.2
 Data type and task,Matches STRM,5,219,workloads,2.3
+"Data type and task, by study type",Pair in MLPerf Tiny (empirical studies),27,110,workloads,24.5
+"Data type and task, by study type",Matches VWW (empirical studies),10,110,workloads,9.1
+"Data type and task, by study type",Matches IC (empirical studies),10,110,workloads,9.1
+"Data type and task, by study type",Matches STRM (empirical studies),4,110,workloads,3.6
+"Data type and task, by study type",Matches KWS (empirical studies),2,110,workloads,1.8
+"Data type and task, by study type",Matches AD (empirical studies),1,110,workloads,0.9
+"Data type and task, by study type",Studies with at least one pair in MLPerf Tiny (empirical),22,94,studies,23.4
+"Data type and task, by study type",Pair in MLPerf Tiny (framework or hardware studies),67,109,workloads,61.5
+"Data type and task, by study type",Matches IC (framework or hardware studies),33,109,workloads,30.3
+"Data type and task, by study type",Matches VWW (framework or hardware studies),14,109,workloads,12.8
+"Data type and task, by study type",Matches KWS (framework or hardware studies),13,109,workloads,11.9
+"Data type and task, by study type",Matches AD (framework or hardware studies),6,109,workloads,5.5
+"Data type and task, by study type",Matches STRM (framework or hardware studies),1,109,workloads,0.9
+"Data type and task, by study type",Studies with at least one pair in MLPerf Tiny (framework or hardware),29,39,studies,74.4
 Workload catalog,New code (outside the catalog),18,219,workloads,8.2
-Dataset,Uses at least one MLPerf Tiny dataset,19,133,studies,14.3
+Dataset,Uses at least one MLPerf Tiny dataset,18,133,studies,13.5
 Dataset,Uses only MLPerf Tiny datasets,5,133,studies,3.8
 Dataset,Uses at least one dataset outside the suite,123,133,studies,92.5
 Dataset,Uses CIFAR-10,12,133,studies,9.0
@@ -22,7 +36,7 @@ Architecture,Uses TREES_ENSEMBLE,20,133,studies,15.0
 Architecture,Uses RNN,15,133,studies,11.3
 Architecture,Uses CLASSIC_NON_TREE,12,133,studies,9.0
 Architecture,Uses TRANSFORMER_ATTENTION,8,133,studies,6.0
-Architecture,Uses AUTOENCODER,7,133,studies,5.3
+Architecture,Uses AUTOENCODER,8,133,studies,6.0
 Architecture,Uses CLUSTERING,4,133,studies,3.0
 Architecture,Uses OTHER,4,133,studies,3.0
 Architecture,Uses TCN,3,133,studies,2.3
