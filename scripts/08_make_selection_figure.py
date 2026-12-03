@@ -142,7 +142,7 @@ def main():
     box(ax, mid, rows["all"], wide, hs["all"], "360 records")
     box(ax, mid, rows["unique"], wide, hs["unique"],
         f"{n_studies} unique studies after removing duplicates",
-        "187 in one database \u00b7 65 in two \u00b7 14 in all three")
+        "187 in one database \u00b7 65 in two \u00b7 14 in all three \u00b7 1 repeated within Scopus")
     box(ax, mid, rows["elig"], wide, hs["elig"], "Eligibility assessment based on the full text",
         "language model (Claude Opus 5.5) with manual verification of every record")
     for a, b in (("all", "unique"), ("unique", "elig")):

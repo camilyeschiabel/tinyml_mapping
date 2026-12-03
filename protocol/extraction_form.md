@@ -10,7 +10,7 @@ Block D is filled once per workload, with up to six workloads per study, and the
 | | Source database(s); venue; publisher; peer-reviewed or not (from the search records) | RQ1 |
 | **B. Type and eligibility** | Study type: empirical; framework or hardware; survey; theoretical | RQ1, RQ2 |
 | | Develops or evaluates an ML model; model is tiny (empirical and framework or hardware) | RQ2 |
-| | Presents a workload idea (surveys and theoretical studies) | RQ2 |
+| | Presents a workload idea (surveys and theoretical studies) | RQ7 |
 | | Excluded or not; exclusion reason (D1–D7); literal evidence | RQ2 |
 | **C. MLPerf Tiny** | Mentions the benchmark, with literal evidence | RQ6 |
 | | Uses its workloads (KWS; VWW; IC; AD; STRM), with literal evidence | RQ6 |
