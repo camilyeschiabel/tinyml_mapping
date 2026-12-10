@@ -120,7 +120,7 @@ def main():
     for it in ITEMS:
         wls = [w for w in workloads if w["code"] in it["codes"]
                and (not it.get("task") or any(it["task"] in t for t in w["tasks"]))]
-        ids = sorted({w["id"] for w in wls}, key=int)
+        ids = sorted({w["id"] for w in wls}, key=lambda s: int(s.lstrip("S")))
         studies = [by_id[i] for i in ids]
         lvl_a = [r for r in studies if r["F5_tiny_evidence_level"].strip() == "A"]
         fams, pars, dsets, plats = Counter(), Counter(), Counter(), Counter()
@@ -163,9 +163,9 @@ def main():
         ])
         summary.append(f"[{it['id']}] {it['name']}: {len(wls)} workloads in {len(studies)} studies "
                        f"({len(lvl_a)} deployed); reference pair in {len(pair)} studies "
-                       f"({', '.join('S' + x for x in pair) or '-'}); "
+                       f"({', '.join(pair) or '-'}); "
                        + (f"with a proposed dataset in {len(pair_ds)} "
-                          f"({', '.join('S' + x for x in pair_ds) or '-'})" if it.get("datasets")
+                          f"({', '.join(pair_ds) or '-'})" if it.get("datasets")
                           else "no dataset proposed"))
 
     with open(out / "items.csv", "w", encoding="utf-8-sig", newline="") as f:
@@ -200,7 +200,7 @@ def main():
 
     # ---------------- preprocessing rule ----------------
     td_ids = sorted({w["id"] for w in workloads
-                     if any(d in ("AUDIO", "TIME_SERIES") for d in w["dtypes"])}, key=int)
+                     if any(d in ("AUDIO", "TIME_SERIES") for d in w["dtypes"])}, key=lambda s: int(s.lstrip("S")))
     td = [by_id[i] for i in td_ids]
     rep = [r for r in td if r["G7_on_device_preproc"].strip() not in EMPTY
            and r["G7_on_device_preproc"].strip() != "NONE"]

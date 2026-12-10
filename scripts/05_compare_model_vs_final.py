@@ -102,6 +102,8 @@ def load(model_csv, final_csv):
             continue
         row = dict(zip(header, raw))
         sid = raw[0].strip()
+        if sid.isdigit():                  # the model records use plain numbers; IDs are S1 to S266
+            sid = f"S{sid}"
         # repair IDs that do not match the title (e.g., a repeated ID in the last row)
         if sid in model or (sid in final and title_key(final[sid]["A2_title"]) != title_key(row["A2_titulo"])):
             match = by_title.get(title_key(row["A2_titulo"]))

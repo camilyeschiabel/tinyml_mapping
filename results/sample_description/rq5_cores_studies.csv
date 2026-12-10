@@ -4,7 +4,7 @@ Arm Cortex-M7,28,118,23.7
 "Xtensa (ESP32, ESP32-S3, ESP8266)",26,118,22.0
 RISC-V,14,118,11.9
 Arm Cortex-M0/M0+,13,118,11.0
-"Accelerator, ASIC, or FPGA",9,118,7.6
+"Accelerator, ASIC, or FPGA",10,118,8.5
 "8-bit (AVR, PIC)",6,118,5.1
 Arm Cortex-M33,3,118,2.5
 Arm Cortex-M3,2,118,1.7

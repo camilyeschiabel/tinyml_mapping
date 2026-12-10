@@ -1,119 +1,119 @@
 ﻿ID,Tiny hardware (F3),Core classes inferred
-1,"STM32F411VE (Cortex-M4, kit 32F411EDISCOVERY)",Arm Cortex-M4
-2,GAP8; STM32H7 (Cortex-M7); STM32L4 (Cortex-M4),Arm Cortex-M4; Arm Cortex-M7; RISC-V
-4,"STM32H743VI (Cortex-M7 480 MHz, board OpenMV Cam H7)",Arm Cortex-M7
-5,"VEGA (22 nm PULP SoC, 9-core RISC-V cluster with shared FPUs); STM32L476RG (NUCLEO-64 board)",Arm Cortex-M4; RISC-V
-7,PIC18LF46K22,"8-bit (AVR, PIC)"
-8,"Quentin (SoC PULPissimo RISC-V, 22nm FDX)",RISC-V
-10,Arduino Uno (board; MCU not specified in the text),"8-bit (AVR, PIC)"
-12,Arduino Nano 33 IoT (board; MCU not specified in the text),Arm Cortex-M0/M0+
-17,"STM32L451 (Cortex-M4 at 40 MHz, STM32L451xx family, Ellcie-Healthy connected glasses)",Arm Cortex-M4
-18,"nRF52840 (Cortex-M4 at 64 MHz, board Arduino Nano 33 BLE)",Arm Cortex-M4
-22,"ATmega328P (Arduino Uno); ATSAMD21G18 (Cortex-M0+, Adafruit Metro M0 Express); RISC-V RV32IM (chip customizado)","Arm Cortex-M0/M0+; RISC-V; 8-bit (AVR, PIC)"
-23,STM32F412 (Cortex-M4); STM32F746 (Cortex-M7); STM32H743 (Cortex-M7),Arm Cortex-M4; Arm Cortex-M7
-24,STM32F446RE (Cortex-M4); STM32F746ZG (Cortex-M7); STM32F767ZI (Cortex-M7),Arm Cortex-M4; Arm Cortex-M7
-25,NUCLEO-L4R5ZI (board),Arm Cortex-M4
-28,"SensorTile (STEVAL-STLCS01V1; Cortex-M4 at 80 MHz, 128 KB RAM)",Arm Cortex-M4
-29,"STM32L452RE (Cortex-M4F, Nucleo-L452RE-P); Ambiq Apollo3 (Cortex-M4F, SparkFun Edge)",Arm Cortex-M4
-32,GAP8,RISC-V
-34,"Ambiq Apollo3 (Cortex-M4, SparkFun Edge); Xtensa HiFi Mini DSP (Cadence Tensilica)",Arm Cortex-M4
-36,Teensy 4.0 (Cortex-M7); STM32 Nucleo H7 (Cortex-M7); Arduino Portenta (Cortex-M7+M4); Feather M4 Express (Cortex-M4); ESP32 genérico (Xtensa LX6); Arduino Nano 33 (Cortex-M4); Raspberry Pi Pico (Cortex-M0+),"Arm Cortex-M0/M0+; Arm Cortex-M4; Arm Cortex-M7; Xtensa (ESP32, ESP32-S3, ESP8266)"
-39,"Arduino Nano 33 BLE Sense (Cortex-M4, 64 MHz, 256 KB SRAM)",Arm Cortex-M4
-46,Freematics ONE+ Model A (Espressif ESP32),"Xtensa (ESP32, ESP32-S3, ESP8266)"
-47,STM32H7,Arm Cortex-M7
-48,OpenMV4 H7 Plus,Arm Cortex-M7
-49,Arduino Nano 33 BLE Sense,Arm Cortex-M4
-54,"COMB NN processor (65 nm prototype, 4 chiplets in an InFO 2.5D package); COMB NN processor (28 nm prototype)","Accelerator, ASIC, or FPGA"
-55,"nRF52840 (Cortex-M4, 64 MHz) - Arduino Nano 33 BLE Sense",Arm Cortex-M4
-56,"MicroBlaze soft-core + custom NPU on a Xilinx FPGA (Ultra96 board, 100 MHz)","Accelerator, ASIC, or FPGA"
-58,"nRF52832 (Cortex-M4, 64 MHz)",Arm Cortex-M4
-61,nRF52840 (Arduino Nano 33 BLE Sense),Arm Cortex-M4
-68,"nRF52840 (Adafruit Feather, 64 MHz, 256 kB SRAM, 1 MB flash); STM32F103C8 (Blue Pill, 72 MHz, 20 kB SRAM, 128 kB flash, no FPU); ESP32 (generic board, 240 MHz, 520 kB SRAM, 4 MB flash); ATSAMD21G18 (Adafruit METRO, 48 MHz, 32 kB SRAM, 256 kB flash, no FPU)","Arm Cortex-M0/M0+; Arm Cortex-M3; Arm Cortex-M4; Xtensa (ESP32, ESP32-S3, ESP8266)"
-69,Arduino Nano 33 BLE Sense (3 placas),Arm Cortex-M4
-74,Arduino Nano 33 BLE Sense,Arm Cortex-M4
-78,Arduino Portenta H7 (with LoRa Vision Shield),Arm Cortex-M7
-79,"STM32F4 (Cortex-M4, 84 MHz, 512 kB flash, 96 kB SRAM; Smart Measurement Node)",Arm Cortex-M4
-80,MSP432P401R (TI MSP-EXP432P401R LaunchPad),Arm Cortex-M4
-81,ESP32 (Heltec LoRa Wireless Stick),"Xtensa (ESP32, ESP32-S3, ESP8266)"
-82,"Vega SoC (PULP, 10 RISC-V, 22 nm FD-SOI, 1.6 MB SRAM L2 + 128 kB L1, 4 MB MRAM)",RISC-V
-83,ESP32 (with and without external PSRAM),"Xtensa (ESP32, ESP32-S3, ESP8266)"
-84,"MediaTek 8b word-wise ACIM ASIC in 12 nm FinFET (prototype, 128 kb SRAM macro)","Accelerator, ASIC, or FPGA"
-89,"ESP32 (ESP32_WROVER_IE board, with 4 MB external SPIRAM and 4 MB flash)","Xtensa (ESP32, ESP32-S3, ESP8266)"
-92,"STM32L4R9 (120 MHz) + NCP (custom ASIC, TSMC 65 nm LP, 992 KB SRAM, 250 MHz)","Arm Cortex-M4; Accelerator, ASIC, or FPGA"
-93,"nRF52840 (Cortex-M4F, 64 MHz, 256 kB RAM, 1 MB flash)",Arm Cortex-M4
-94,"Fomu (iCE40UP5k, VexRiscv + CFU, 128 kB RAM, 2 MB flash, 12 MHz); Arty A7-35T (XC7A35T, VexRiscv + CFU, 256 MB DDR3 externa, 100 MHz)","RISC-V; Accelerator, ASIC, or FPGA"
-98,"Arduino Nano 33 BLE Sense (Arm Cortex-M4, 64 MHz); ESP-EYE (ESP32, Tensilica LX6, 160 MHz); Raspberry Pi Pico (RP2040, Arm Cortex-M0+, 133 MHz)","Arm Cortex-M0/M0+; Arm Cortex-M4; Xtensa (ESP32, ESP32-S3, ESP8266)"
-99,"Azure IoT Kit (STMicroelectronics STM32F412, 256 KB RAM)",Arm Cortex-M4
-100,STM32L476RGT6 (Arm Cortex-M4),Arm Cortex-M4
-101,"STM32H47 (dual-core Arm Cortex-M7 + Cortex-M4, grafia conforme o texto)",Arm Cortex-M4; Arm Cortex-M7
-106,"nRF52840 (Arm Cortex-M4, 64 MHz) on the Arduino Nano 33 BLE board",Arm Cortex-M4
-109,"ESP32 (Tensilica Xtensa LX6 dual-core, 240 MHz, 320 KB SRAM; ESP32-DevKit board); STM32H743 (Arm Cortex-M7, 400 MHz, 1 MB SRAM; STM32H743-Nucleo board)","Arm Cortex-M7; Xtensa (ESP32, ESP32-S3, ESP8266)"
-110,"STM32H747XI (dual-core Arm Cortex-M7 480 MHz + Cortex-M4 240 MHz, 2 MB flash, 1 MB SRAM) on the Arduino Portenta H7 module",Arm Cortex-M4; Arm Cortex-M7
-111,"STM32F746G-DISCO (Arm Cortex-M7, 1 MB flash, 340 KB RAM)",Arm Cortex-M7
-113,OpenMV Cam H7 Plus (board; processor not stated in the text),Arm Cortex-M7
-115,MAX78000 (CNN accelerator; board MAX78000FTHR); STM32H7A3 (Arm Cortex-M7); STM32L4R9 (Arm Cortex-M4F); Apollo4b (Arm Cortex-M4F),"Arm Cortex-M4; Arm Cortex-M7; Accelerator, ASIC, or FPGA"
-116,Arduino Nano 33 BLE Sense (Arm Cortex-M4),Arm Cortex-M4
-117,"ESP32 (Tensilica Xtensa LX6 dual-core; board ESP32 DevKit V1, 4 MB flash, 520 kB SRAM)","Xtensa (ESP32, ESP32-S3, ESP8266)"
-118,Arduino Nano 33 BLE Sense (Arm Cortex-M4),Arm Cortex-M4
-119,"Arduino Nano 33 BLE Sense (Arm Cortex-M4, 64 MHz, 256 KB RAM, 1 MB flash)",Arm Cortex-M4
-120,"TinyVers SoC (RISC-V host PULPissimo + FlexML accelerator, 512 kB L2 SRAM, 512 kB eMRAM; GlobalFoundries 22FDX)","RISC-V; Accelerator, ASIC, or FPGA"
-121,"nRF52840 (Arm Cortex-M4, 64 MHz; board Arduino Nano 33 BLE)",Arm Cortex-M4
-128,"Arduino Nano 33 BLE Sense (ARM Cortex-M4, 64 MHz)",Arm Cortex-M4
-131,"Arduino Nano 33 BLE Sense (Cortex-M4, 64 MHz)",Arm Cortex-M4
-133,"Nordic nRF52840 (nRF52840 DK, ARM Cortex-M4, 64 MHz)",Arm Cortex-M4
-135,ESP32,"Xtensa (ESP32, ESP32-S3, ESP8266)"
-138,ESP32-CAM (AI-CAM),"Xtensa (ESP32, ESP32-S3, ESP8266)"
-140,"ESP8266 (Tensilica LX106); ESP32 (Tensilica LX6); Arduino MKR1010 (SAMD21 Cortex-M0+); Arduino WiFi Rev2 (ATmega4809, failed for lack of memory)","Arm Cortex-M0/M0+; Xtensa (ESP32, ESP32-S3, ESP8266); 8-bit (AVR, PIC)"
-141,ESP32,"Xtensa (ESP32, ESP32-S3, ESP8266)"
-142,"ESP32-S3 (Xtensa LX7 dual-core, 240 MHz, 512 KB SRAM)","Xtensa (ESP32, ESP32-S3, ESP8266)"
-148,"Arduino Nano 33 BLE Sense (Nordic nRF52840, Cortex-M4)",Arm Cortex-M4
-149,"Mr. Wolf (PULP, RISC-V); Vega (PULP, RISC-V)",RISC-V
-150,Arduino Nano 33 BLE Sense (Cortex-M4),Arm Cortex-M4
-151,"ESP32 (Xtensa Dual-Core, 240 MHz)","Xtensa (ESP32, ESP32-S3, ESP8266)"
-154,"NUCLEO-F401RE (Cortex-M4 @ 84 MHz, 512 kB Flash, 96 kB RAM)",Arm Cortex-M4
-155,Arduino Nano 33 BLE (nRF52840),Arm Cortex-M4
-157,ESP32,"Xtensa (ESP32, ESP32-S3, ESP8266)"
-160,"nRF52840 (Cortex-M4, 64 MHz; board nRF52840 DK)",Arm Cortex-M4
-162,ESP32-S3,"Xtensa (ESP32, ESP32-S3, ESP8266)"
-163,Arduino Nano 33 BLE Sense,Arm Cortex-M4
-165,"STM32F446RE; STM32L476RG; STM32F746ZG; STM32L4R5ZI-P; STM32F407VET6; ST ISPU (STRED, 10 MHz, in LSM6DSOIS/ISM330IS)",Arm Cortex-M4; Arm Cortex-M7
-177,GAP9,RISC-V
-179,STM32U595RJT6,Arm Cortex-M33
-180,nRF52840 (Arduino Nano 33 BLE Sense),Arm Cortex-M4
-183,"STM32N6 (Cortex-M55 + NPU, kit STM32N6570-DK)","Arm Cortex-M55/M85; Accelerator, ASIC, or FPGA"
-184,"RP2040 (Raspberry Pi Pico, dual Cortex-M0+)",Arm Cortex-M0/M0+
-185,ESP32 (módulo AI Thinker ESP32-CAM),"Xtensa (ESP32, ESP32-S3, ESP8266)"
-188,Arduino Nano 33 BLE Sense Rev2,Arm Cortex-M4
-189,"RP2040 (Raspberry Pi Pico W, dual Cortex-M0+)",Arm Cortex-M0/M0+
-192,ESP32-S3 (Seeed XIAO ESP32S3 Sense),"Xtensa (ESP32, ESP32-S3, ESP8266)"
-196,STM32U535CET6; GAP8,Arm Cortex-M33; RISC-V
-198,STM32H743IIT6,Arm Cortex-M7
-200,STM32H743II (OpenMV Cam H7 Plus),Arm Cortex-M7
-201,"nRF52840 (Arduino Nano 33 BLE, Cortex-M4)",Arm Cortex-M4
-203,"GAP9; STM32H743 (NUCLEO-H743ZI2, Cortex-M7); STM32L4 (Cortex-M4)",Arm Cortex-M4; Arm Cortex-M7; RISC-V
-205,ESP32,"Xtensa (ESP32, ESP32-S3, ESP8266)"
-206,STM32H743IIT6; STM32H750VBT6,Arm Cortex-M7
-208,STM32L072CZ; ATSAMR30G18A; ATSAMD21G18; RP2040; CC2538SF53; STM32F103REY; STM32WL55JC; nRF52840; STM32L475VG; STM32F746NG; ESP32-D0WDQ6; ESP32-C3FN4; GD32VF103CBT6; SiFive FE310-G002,"Arm Cortex-M0/M0+; Arm Cortex-M3; Arm Cortex-M4; Arm Cortex-M7; RISC-V; Xtensa (ESP32, ESP32-S3, ESP8266)"
-210,"STM32H7B3LIH6Q (Cortex-M7, 280 MHz; board STM32H7B3I-DK)",Arm Cortex-M7
-213,ATmega328P (Arduino Nano),"8-bit (AVR, PIC)"
-215,"nRF52840 (Cortex-M4F, 64 MHz; Arduino Nano 33 BLE Sense)",Arm Cortex-M4
-217,RP2040 (Arduino Nano RP2040 Connect),Arm Cortex-M0/M0+
-221,"Microchip ATSAMD21 (Cortex-M0+, 48 MHz); Microchip ATSAMD51 (Cortex-M4F, 120 MHz); Raspberry Pi RP2350 (Cortex-M33, 150 MHz, single-core); Raspberry Pi RP2350 (RISC-V RV32IMAC, 150 MHz, single-core)",Arm Cortex-M0/M0+; Arm Cortex-M4; Arm Cortex-M33; RISC-V
-222,Google Coral Dev Board Micro (Cortex-M7); Google Coral Dev Board Micro (Cortex-M4),Arm Cortex-M4; Arm Cortex-M7
-223,"Cortex-M4F @ 100 MHz, 192 kB SRAM (STM32F4 series in a footnote); Cortex-M7 @ 216 MHz, 512 kB SRAM (STM32F7 series in a footnote)",Arm Cortex-M4; Arm Cortex-M7
-224,"STM32H7 (Cortex-M7, 480 MHz, 2 MB Flash, 1 MB SRAM)",Arm Cortex-M7
-228,ESP32 (ESP32-WROOM-32),"Xtensa (ESP32, ESP32-S3, ESP8266)"
-240,nRF52832 (Arduino Nicla Sense ME),Arm Cortex-M4
-241,ESP32,"Xtensa (ESP32, ESP32-S3, ESP8266)"
-242,RP2040 (Raspberry Pi Pico),Arm Cortex-M0/M0+
-247,"Sony Spresense (6-core Arm Cortex-M4F, 156 MHz, 1.5 MB SRAM, 8 MB flash)",Arm Cortex-M4
-248,"ATmega328 (Arduino Uno); Cortex-M0+ (NXP FRDM-KL25Z); Artix-7 (Basys 3, FPGA accelerator; borderline)","Arm Cortex-M0/M0+; 8-bit (AVR, PIC); Accelerator, ASIC, or FPGA"
-253,"ESP32 (Xtensa LX6 dual-core, 240 MHz); STM32F401RE (Cortex-M4F, NUCLEO-F401RE)","Arm Cortex-M4; Xtensa (ESP32, ESP32-S3, ESP8266)"
-256,"STM32H7B3LIH6Q (Cortex-M7, board STM32H7B3I-EVAL)",Arm Cortex-M7
-257,"STM32H7 (série; Cortex-M7, 480 MHz)",Arm Cortex-M7
-259,"nRF52840 (Cortex-M4, 64 MHz; Arduino Nano 33 BLE Sense)",Arm Cortex-M4
-262,"STM32H743II (Cortex-M7, 480 MHz; OpenMV Cam H7 Plus)",Arm Cortex-M7
-263,STM32H743II (Cortex-M7; OpenMV Cam H7 Plus),Arm Cortex-M7
-264,ESP32,"Xtensa (ESP32, ESP32-S3, ESP8266)"
-265,ESP32,"Xtensa (ESP32, ESP32-S3, ESP8266)"
-266,"STM32F429 (Cortex-M4, 180 MHz, 256 KB SRAM, 1 MB flash)",Arm Cortex-M4
+S1,"STM32F411VE (Cortex-M4, kit 32F411EDISCOVERY)",Arm Cortex-M4
+S2,GAP8; STM32H7 (Cortex-M7); STM32L4 (Cortex-M4),Arm Cortex-M4; Arm Cortex-M7; RISC-V
+S4,"STM32H743VI (Cortex-M7 480 MHz, board OpenMV Cam H7)",Arm Cortex-M7
+S5,"VEGA (22 nm PULP SoC, 9-core RISC-V cluster with shared FPUs); STM32L476RG (NUCLEO-64 board)",Arm Cortex-M4; RISC-V
+S7,PIC18LF46K22,"8-bit (AVR, PIC)"
+S8,"Quentin (SoC PULPissimo RISC-V, 22nm FDX)",RISC-V
+S10,Arduino Uno (board; MCU not specified in the text),"8-bit (AVR, PIC)"
+S12,Arduino Nano 33 IoT (board; MCU not specified in the text),Arm Cortex-M0/M0+
+S17,"STM32L451 (Cortex-M4 at 40 MHz, STM32L451xx family, Ellcie-Healthy connected glasses)",Arm Cortex-M4
+S18,"nRF52840 (Cortex-M4 at 64 MHz, board Arduino Nano 33 BLE)",Arm Cortex-M4
+S22,"ATmega328P (Arduino Uno); ATSAMD21G18 (Cortex-M0+, Adafruit Metro M0 Express); RISC-V RV32IM (chip customizado)","Arm Cortex-M0/M0+; RISC-V; 8-bit (AVR, PIC)"
+S23,STM32F412 (Cortex-M4); STM32F746 (Cortex-M7); STM32H743 (Cortex-M7),Arm Cortex-M4; Arm Cortex-M7
+S24,STM32F446RE (Cortex-M4); STM32F746ZG (Cortex-M7); STM32F767ZI (Cortex-M7),Arm Cortex-M4; Arm Cortex-M7
+S25,NUCLEO-L4R5ZI (board),Arm Cortex-M4
+S28,"SensorTile (STEVAL-STLCS01V1; Cortex-M4 at 80 MHz, 128 KB RAM)",Arm Cortex-M4
+S29,"STM32L452RE (Cortex-M4F, Nucleo-L452RE-P); Ambiq Apollo3 (Cortex-M4F, SparkFun Edge)",Arm Cortex-M4
+S32,GAP8,RISC-V
+S34,"Ambiq Apollo3 (Cortex-M4, SparkFun Edge); Xtensa HiFi Mini DSP (Cadence Tensilica)",Arm Cortex-M4
+S36,Teensy 4.0 (Cortex-M7); STM32 Nucleo H7 (Cortex-M7); Arduino Portenta (Cortex-M7+M4); Feather M4 Express (Cortex-M4); ESP32 genérico (Xtensa LX6); Arduino Nano 33 (Cortex-M4); Raspberry Pi Pico (Cortex-M0+),"Arm Cortex-M0/M0+; Arm Cortex-M4; Arm Cortex-M7; Xtensa (ESP32, ESP32-S3, ESP8266)"
+S39,"Arduino Nano 33 BLE Sense (Cortex-M4, 64 MHz, 256 KB SRAM)",Arm Cortex-M4
+S46,Freematics ONE+ Model A (Espressif ESP32),"Xtensa (ESP32, ESP32-S3, ESP8266)"
+S47,STM32H7,Arm Cortex-M7
+S48,OpenMV4 H7 Plus,Arm Cortex-M7
+S49,Arduino Nano 33 BLE Sense,Arm Cortex-M4
+S54,"COMB NN processor (65 nm prototype, 4 chiplets in an InFO 2.5D package); COMB NN processor (28 nm prototype)","Accelerator, ASIC, or FPGA"
+S55,"nRF52840 (Cortex-M4, 64 MHz) - Arduino Nano 33 BLE Sense",Arm Cortex-M4
+S56,"MicroBlaze soft-core + custom NPU on a Xilinx FPGA (Ultra96 board, 100 MHz)","Accelerator, ASIC, or FPGA"
+S58,"nRF52832 (Cortex-M4, 64 MHz)",Arm Cortex-M4
+S61,nRF52840 (Arduino Nano 33 BLE Sense),Arm Cortex-M4
+S68,"nRF52840 (Adafruit Feather, 64 MHz, 256 kB SRAM, 1 MB flash); STM32F103C8 (Blue Pill, 72 MHz, 20 kB SRAM, 128 kB flash, no FPU); ESP32 (generic board, 240 MHz, 520 kB SRAM, 4 MB flash); ATSAMD21G18 (Adafruit METRO, 48 MHz, 32 kB SRAM, 256 kB flash, no FPU)","Arm Cortex-M0/M0+; Arm Cortex-M3; Arm Cortex-M4; Xtensa (ESP32, ESP32-S3, ESP8266)"
+S69,Arduino Nano 33 BLE Sense (3 placas),Arm Cortex-M4
+S74,Arduino Nano 33 BLE Sense,Arm Cortex-M4
+S78,Arduino Portenta H7 (with LoRa Vision Shield),Arm Cortex-M7
+S79,"STM32F4 (Cortex-M4, 84 MHz, 512 kB flash, 96 kB SRAM; Smart Measurement Node)",Arm Cortex-M4
+S80,MSP432P401R (TI MSP-EXP432P401R LaunchPad),Arm Cortex-M4
+S81,ESP32 (Heltec LoRa Wireless Stick),"Xtensa (ESP32, ESP32-S3, ESP8266)"
+S82,"Vega SoC (PULP, 10 RISC-V cores + HWCE convolution accelerator, 22 nm FD-SOI, 1.6 MB SRAM L2 + 128 kB L1, 4 MB MRAM)","RISC-V; Accelerator, ASIC, or FPGA"
+S83,ESP32 (with and without external PSRAM),"Xtensa (ESP32, ESP32-S3, ESP8266)"
+S84,"MediaTek 8b word-wise ACIM ASIC in 12 nm FinFET (prototype, 128 kb SRAM macro)","Accelerator, ASIC, or FPGA"
+S89,"ESP32 (ESP32_WROVER_IE board, with 4 MB external SPIRAM and 4 MB flash)","Xtensa (ESP32, ESP32-S3, ESP8266)"
+S92,"STM32L4R9 (120 MHz) + NCP (custom ASIC, TSMC 65 nm LP, 992 KB SRAM, 250 MHz)","Arm Cortex-M4; Accelerator, ASIC, or FPGA"
+S93,"nRF52840 (Cortex-M4F, 64 MHz, 256 kB RAM, 1 MB flash)",Arm Cortex-M4
+S94,"Fomu (iCE40UP5k, VexRiscv + CFU, 128 kB RAM, 2 MB flash, 12 MHz); Arty A7-35T (XC7A35T, VexRiscv + CFU, 256 MB DDR3 externa, 100 MHz)","RISC-V; Accelerator, ASIC, or FPGA"
+S98,"Arduino Nano 33 BLE Sense (Arm Cortex-M4, 64 MHz); ESP-EYE (ESP32, Tensilica LX6, 160 MHz); Raspberry Pi Pico (RP2040, Arm Cortex-M0+, 133 MHz)","Arm Cortex-M0/M0+; Arm Cortex-M4; Xtensa (ESP32, ESP32-S3, ESP8266)"
+S99,"Azure IoT Kit (STMicroelectronics STM32F412, 256 KB RAM)",Arm Cortex-M4
+S100,STM32L476RGT6 (Arm Cortex-M4),Arm Cortex-M4
+S101,"STM32H47 (dual-core Arm Cortex-M7 + Cortex-M4, grafia conforme o texto)",Arm Cortex-M4; Arm Cortex-M7
+S106,"nRF52840 (Arm Cortex-M4, 64 MHz) on the Arduino Nano 33 BLE board",Arm Cortex-M4
+S109,"ESP32 (Tensilica Xtensa LX6 dual-core, 240 MHz, 320 KB SRAM; ESP32-DevKit board); STM32H743 (Arm Cortex-M7, 400 MHz, 1 MB SRAM; STM32H743-Nucleo board)","Arm Cortex-M7; Xtensa (ESP32, ESP32-S3, ESP8266)"
+S110,"STM32H747XI (dual-core Arm Cortex-M7 480 MHz + Cortex-M4 240 MHz, 2 MB flash, 1 MB SRAM) on the Arduino Portenta H7 module",Arm Cortex-M4; Arm Cortex-M7
+S111,"STM32F746G-DISCO (Arm Cortex-M7, 1 MB flash, 340 KB RAM)",Arm Cortex-M7
+S113,OpenMV Cam H7 Plus (board; processor not stated in the text),Arm Cortex-M7
+S115,MAX78000 (CNN accelerator; board MAX78000FTHR); STM32H7A3 (Arm Cortex-M7); STM32L4R9 (Arm Cortex-M4F); Apollo4b (Arm Cortex-M4F),"Arm Cortex-M4; Arm Cortex-M7; Accelerator, ASIC, or FPGA"
+S116,Arduino Nano 33 BLE Sense (Arm Cortex-M4),Arm Cortex-M4
+S117,"ESP32 (Tensilica Xtensa LX6 dual-core; board ESP32 DevKit V1, 4 MB flash, 520 kB SRAM)","Xtensa (ESP32, ESP32-S3, ESP8266)"
+S118,Arduino Nano 33 BLE Sense (Arm Cortex-M4),Arm Cortex-M4
+S119,"Arduino Nano 33 BLE Sense (Arm Cortex-M4, 64 MHz, 256 KB RAM, 1 MB flash)",Arm Cortex-M4
+S120,"TinyVers SoC (RISC-V host PULPissimo + FlexML accelerator, 512 kB L2 SRAM, 512 kB eMRAM; GlobalFoundries 22FDX)","RISC-V; Accelerator, ASIC, or FPGA"
+S121,"nRF52840 (Arm Cortex-M4, 64 MHz; board Arduino Nano 33 BLE)",Arm Cortex-M4
+S128,"Arduino Nano 33 BLE Sense (ARM Cortex-M4, 64 MHz)",Arm Cortex-M4
+S131,"Arduino Nano 33 BLE Sense (Cortex-M4, 64 MHz)",Arm Cortex-M4
+S133,"Nordic nRF52840 (nRF52840 DK, ARM Cortex-M4, 64 MHz)",Arm Cortex-M4
+S135,ESP32,"Xtensa (ESP32, ESP32-S3, ESP8266)"
+S138,ESP32-CAM (AI-CAM),"Xtensa (ESP32, ESP32-S3, ESP8266)"
+S140,"ESP8266 (Tensilica LX106); ESP32 (Tensilica LX6); Arduino MKR1010 (SAMD21 Cortex-M0+); Arduino WiFi Rev2 (ATmega4809, failed for lack of memory)","Arm Cortex-M0/M0+; Xtensa (ESP32, ESP32-S3, ESP8266); 8-bit (AVR, PIC)"
+S141,ESP32,"Xtensa (ESP32, ESP32-S3, ESP8266)"
+S142,"ESP32-S3 (Xtensa LX7 dual-core, 240 MHz, 512 KB SRAM)","Xtensa (ESP32, ESP32-S3, ESP8266)"
+S148,"Arduino Nano 33 BLE Sense (Nordic nRF52840, Cortex-M4)",Arm Cortex-M4
+S149,"Mr. Wolf (PULP, RISC-V); Vega (PULP, RISC-V)",RISC-V
+S150,Arduino Nano 33 BLE Sense (Cortex-M4),Arm Cortex-M4
+S151,"ESP32 (Xtensa Dual-Core, 240 MHz)","Xtensa (ESP32, ESP32-S3, ESP8266)"
+S154,"NUCLEO-F401RE (Cortex-M4 @ 84 MHz, 512 kB Flash, 96 kB RAM)",Arm Cortex-M4
+S155,Arduino Nano 33 BLE (nRF52840),Arm Cortex-M4
+S157,ESP32,"Xtensa (ESP32, ESP32-S3, ESP8266)"
+S160,"nRF52840 (Cortex-M4, 64 MHz; board nRF52840 DK)",Arm Cortex-M4
+S162,ESP32-S3,"Xtensa (ESP32, ESP32-S3, ESP8266)"
+S163,Arduino Nano 33 BLE Sense,Arm Cortex-M4
+S165,"STM32F446RE; STM32L476RG; STM32F746ZG; STM32L4R5ZI-P; STM32F407VET6; ST ISPU (STRED, 10 MHz, in LSM6DSOIS/ISM330IS)",Arm Cortex-M4; Arm Cortex-M7
+S177,GAP9,RISC-V
+S179,STM32U595RJT6,Arm Cortex-M33
+S180,nRF52840 (Arduino Nano 33 BLE Sense),Arm Cortex-M4
+S183,"STM32N6 (Cortex-M55 + NPU, kit STM32N6570-DK)","Arm Cortex-M55/M85; Accelerator, ASIC, or FPGA"
+S184,"RP2040 (Raspberry Pi Pico, dual Cortex-M0+)",Arm Cortex-M0/M0+
+S185,ESP32 (módulo AI Thinker ESP32-CAM),"Xtensa (ESP32, ESP32-S3, ESP8266)"
+S188,Arduino Nano 33 BLE Sense Rev2,Arm Cortex-M4
+S189,"RP2040 (Raspberry Pi Pico W, dual Cortex-M0+)",Arm Cortex-M0/M0+
+S192,ESP32-S3 (Seeed XIAO ESP32S3 Sense),"Xtensa (ESP32, ESP32-S3, ESP8266)"
+S196,STM32U535CET6; GAP8,Arm Cortex-M33; RISC-V
+S198,STM32H743IIT6,Arm Cortex-M7
+S200,STM32H743II (OpenMV Cam H7 Plus),Arm Cortex-M7
+S201,"nRF52840 (Arduino Nano 33 BLE, Cortex-M4)",Arm Cortex-M4
+S203,"GAP9; STM32H743 (NUCLEO-H743ZI2, Cortex-M7); STM32L4 (Cortex-M4)",Arm Cortex-M4; Arm Cortex-M7; RISC-V
+S205,ESP32,"Xtensa (ESP32, ESP32-S3, ESP8266)"
+S206,STM32H743IIT6; STM32H750VBT6,Arm Cortex-M7
+S208,STM32L072CZ; ATSAMR30G18A; ATSAMD21G18; RP2040; CC2538SF53; STM32F103REY; STM32WL55JC; nRF52840; STM32L475VG; STM32F746NG; ESP32-D0WDQ6; ESP32-C3FN4; GD32VF103CBT6; SiFive FE310-G002,"Arm Cortex-M0/M0+; Arm Cortex-M3; Arm Cortex-M4; Arm Cortex-M7; RISC-V; Xtensa (ESP32, ESP32-S3, ESP8266)"
+S210,"STM32H7B3LIH6Q (Cortex-M7, 280 MHz; board STM32H7B3I-DK)",Arm Cortex-M7
+S213,ATmega328P (Arduino Nano),"8-bit (AVR, PIC)"
+S215,"nRF52840 (Cortex-M4F, 64 MHz; Arduino Nano 33 BLE Sense)",Arm Cortex-M4
+S217,RP2040 (Arduino Nano RP2040 Connect),Arm Cortex-M0/M0+
+S221,"Microchip ATSAMD21 (Cortex-M0+, 48 MHz); Microchip ATSAMD51 (Cortex-M4F, 120 MHz); Raspberry Pi RP2350 (Cortex-M33, 150 MHz, single-core); Raspberry Pi RP2350 (RISC-V RV32IMAC, 150 MHz, single-core)",Arm Cortex-M0/M0+; Arm Cortex-M4; Arm Cortex-M33; RISC-V
+S222,Google Coral Dev Board Micro (Cortex-M7); Google Coral Dev Board Micro (Cortex-M4),Arm Cortex-M4; Arm Cortex-M7
+S223,"Cortex-M4F @ 100 MHz, 192 kB SRAM (STM32F4 series in a footnote); Cortex-M7 @ 216 MHz, 512 kB SRAM (STM32F7 series in a footnote)",Arm Cortex-M4; Arm Cortex-M7
+S224,"STM32H7 (Cortex-M7, 480 MHz, 2 MB Flash, 1 MB SRAM)",Arm Cortex-M7
+S228,ESP32 (ESP32-WROOM-32),"Xtensa (ESP32, ESP32-S3, ESP8266)"
+S240,nRF52832 (Arduino Nicla Sense ME),Arm Cortex-M4
+S241,ESP32,"Xtensa (ESP32, ESP32-S3, ESP8266)"
+S242,RP2040 (Raspberry Pi Pico),Arm Cortex-M0/M0+
+S247,"Sony Spresense (6-core Arm Cortex-M4F, 156 MHz, 1.5 MB SRAM, 8 MB flash)",Arm Cortex-M4
+S248,"ATmega328 (Arduino Uno); Cortex-M0+ (NXP FRDM-KL25Z); Artix-7 (Basys 3, FPGA accelerator; borderline)","Arm Cortex-M0/M0+; 8-bit (AVR, PIC); Accelerator, ASIC, or FPGA"
+S253,"ESP32 (Xtensa LX6 dual-core, 240 MHz); STM32F401RE (Cortex-M4F, NUCLEO-F401RE)","Arm Cortex-M4; Xtensa (ESP32, ESP32-S3, ESP8266)"
+S256,"STM32H7B3LIH6Q (Cortex-M7, board STM32H7B3I-EVAL)",Arm Cortex-M7
+S257,"STM32H7 (série; Cortex-M7, 480 MHz)",Arm Cortex-M7
+S259,"nRF52840 (Cortex-M4, 64 MHz; Arduino Nano 33 BLE Sense)",Arm Cortex-M4
+S262,"STM32H743II (Cortex-M7, 480 MHz; OpenMV Cam H7 Plus)",Arm Cortex-M7
+S263,STM32H743II (Cortex-M7; OpenMV Cam H7 Plus),Arm Cortex-M7
+S264,ESP32,"Xtensa (ESP32, ESP32-S3, ESP8266)"
+S265,ESP32,"Xtensa (ESP32, ESP32-S3, ESP8266)"
+S266,"STM32F429 (Cortex-M4, 180 MHz, 256 KB SRAM, 1 MB flash)",Arm Cortex-M4

@@ -59,7 +59,7 @@ This repository contains the data, protocol, and scripts of a systematic mapping
 
 `data/extraction.csv` has one row per study. Columns follow the blocks of the protocol: A (identification), B (study type and eligibility), C (relation to MLPerf Tiny), D (workload), E (architecture and paradigm), F (models, datasets, and hardware), G (hardware characterization), and H (relevance). Multiple values in a field are separated by `;`. A `-` means that the information is not reported by the study or does not apply. For excluded studies, only blocks A and B are filled. Corrections made after the review are documented in the `obs` column of each record.
 
-The study IDs are the same in `extraction.csv`, `sample.csv`, `top20_by_database.csv`, and all result tables.
+Each study is identified by S followed by a number, from S1 to S266, the same identifiers used to cite the studies in the paper. The IDs are the same in `extraction.csv`, `sample.csv`, `top20_by_database.csv`, and all result tables. The original records of the model (`data/model_output/`) and the search spreadsheet (`search_and_deduplication.xlsx`) keep the plain numbers of the original files (145 for S145).
 
 ## Reproducing the results
 
@@ -78,9 +78,9 @@ python scripts/05_compare_model_vs_final.py data/model_output/round2_claude/clau
 python scripts/06_suite_evidence.py data/extraction.csv -o results/suite_evidence
 ```
 
-Run the commands from the root of the repository, since the paths are relative to it. `canonical.py` must stay in `scripts/`, since `02`, `03`, and `06` import it. Script `05` reports one repaired ID (`265->266`): the original records of the model contain a repeated ID in the last row, which the script matches by title.
+Run the commands from the root of the repository, since the paths are relative to it. `canonical.py` must stay in `scripts/`, since `02`, `03`, and `06` import it. Script `05` reports one repaired ID (`S265->S266`): the original records of the model contain a repeated ID in the last row, which the script matches by title.
 
-The PDFs of the studies are not included in this repository, because they are protected by copyright. To run `01_verify_excerpts.py`, obtain them separately and name each file with the study ID followed by `_` (for example, `145_Intrusion_Detection_for_UAVs.pdf`). The other scripts do not need the PDFs.
+The PDFs of the studies are not included in this repository, because they are protected by copyright. To run `01_verify_excerpts.py`, obtain them separately and name each file with the number of the study ID followed by `_` (for example, `145_Intrusion_Detection_for_UAVs.pdf` for S145). The other scripts do not need the PDFs.
 
 ### Typeface of the figures
 

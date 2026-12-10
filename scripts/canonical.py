@@ -140,7 +140,7 @@ CORE_RULES = {
     "Xtensa (ESP32, ESP32-S3, ESP8266)": r"esp ?32(?!-?c\d)|esp ?8266|esp-eye",
     "8-bit (AVR, PIC)": r"atmega|pic18|arduino uno",
     "Accelerator, ASIC, or FPGA": r"fpga|ice40|arty|asic|npu|max7800|acim|\bncp\b|comb nn"
-                                  r"|accelerator",
+                                  r"|accelerator|hwce",
 }
 
 

@@ -29,23 +29,23 @@ SDNET2018,2,133,1.5
 State Farm Distracted Driver,2,133,1.5
 DeepWeeds,2,133,1.5
 MHEALTH,1,133,0.8
-Face Mask 12K Images Dataset,1,133,0.8
 Face Mask Classification,1,133,0.8
+Face Mask 12K Images Dataset,1,133,0.8
 CORe50,1,133,0.8
 SWEC-ETHZ iEEG Database (short-term),1,133,0.8
 Chars74K (English subset),1,133,0.8
-GTSRB,1,133,0.8
 Spoken MNIST,1,133,0.8
+GTSRB,1,133,0.8
 NinaPro DB8,1,133,0.8
-Texture,1,133,0.8
-Anuran Calls,1,133,0.8
-Silhouettes,1,133,0.8
 Drive Diagnosis,1,133,0.8
-Human Activity,1,133,0.8
 Vowel,1,133,0.8
+Silhouettes,1,133,0.8
+Human Activity,1,133,0.8
+Anuran Calls,1,133,0.8
+Texture,1,133,0.8
 Kaggle (dataset not named),1,133,0.8
-Heart Disease (UCI),1,133,0.8
 Australian Sign Language signs (High Quality),1,133,0.8
+Heart Disease (UCI),1,133,0.8
 Domestic Appliance Dataset (DAD),1,133,0.8
 CIFAR-100,1,133,0.8
 Closed Eyes in the Wild (CEW),1,133,0.8
@@ -67,36 +67,36 @@ BCI Competition IV-2a,1,133,0.8
 D1NAMO ECG Glucose Data,1,133,0.8
 "Soil Temperature, Soil Moisture, Air Temperature and Relative Humidity for Vegetation at Siksik Creek, North West Territories, Canada (Street & Wookey, UKCEH)",1,133,0.8
 "SWaT (Secure Water Treatment) - FIT 401, LIT 101, LIT 301",1,133,0.8
-Yahoo Webscope S5 (A1 benchmark),1,133,0.8
 SKAB (Skoltech Anomaly Benchmark),1,133,0.8
+Yahoo Webscope S5 (A1 benchmark),1,133,0.8
 Google AudioSet,1,133,0.8
-Macaulay Library,1,133,0.8
 Xeno-canto,1,133,0.8
+Macaulay Library,1,133,0.8
 MotionSense,1,133,0.8
-Kaggle (not specified),1,133,0.8
-Mendeley Data (Geetharamani & Pandian),1,133,0.8
 CCMT (Mendeley Data),1,133,0.8
+Mendeley Data (Geetharamani & Pandian),1,133,0.8
+Kaggle (not specified),1,133,0.8
 The Nelson Mandela African Institution of Science and Technology Maize Dataset (Harvard Dataverse),1,133,0.8
-MOT17,1,133,0.8
-Auritus,1,133,0.8
-RoNIN,1,133,0.8
-AQUALOC,1,133,0.8
-GunDog,1,133,0.8
-EuRoC MAV,1,133,0.8
 OxIOD,1,133,0.8
+GunDog,1,133,0.8
+RoNIN,1,133,0.8
+EuRoC MAV,1,133,0.8
+Auritus,1,133,0.8
+AQUALOC,1,133,0.8
+MOT17,1,133,0.8
 AgroBot,1,133,0.8
 Zhang et al. (2020) EIS of LiCoO2/graphite coin cells (Nature Communications),1,133,0.8
 MIT-BIH Noise Stress Test,1,133,0.8
 "A Multimodal Sensor Dataset for Continuous Stress Detection of Nurses in a Hospital (Nurse Stress Prediction Wearable Sensors, Kaggle/Dryad)",1,133,0.8
 Epileptic Seizure Recognition Dataset (Kaggle),1,133,0.8
-MUST dataset (University of Science and Technology of Mazandaran),1,133,0.8
 VitalDB,1,133,0.8
-CFD,1,133,0.8
-AEL,1,133,0.8
-GAPs384,1,133,0.8
-Crack500,1,133,0.8
-DeepCrack,1,133,0.8
+MUST dataset (University of Science and Technology of Mazandaran),1,133,0.8
 CrackTree,1,133,0.8
+GAPs384,1,133,0.8
+CFD,1,133,0.8
+DeepCrack,1,133,0.8
+AEL,1,133,0.8
+Crack500,1,133,0.8
 Carbon-fibre panel acoustic-emission dataset from a previous study (Cardiff University; 207 samples),1,133,0.8
 "In-Home Localisation dataset (BLE RSSI, 4 casas)",1,133,0.8
 UJIIndoorLoc,1,133,0.8
@@ -104,12 +104,12 @@ UJIIndoorLoc,1,133,0.8
 WESAD,1,133,0.8
 "Crop recommendation dataset without an official name in the paper (2,200 instances, 22 crops with 100 instances each; attributed to a private agricultural research centre in Andhra Pradesh [15])",1,133,0.8
 Car-Hacking Dataset (HCRL),1,133,0.8
-Airfoil Self Noise,1,133,0.8
 Bike Sharing,1,133,0.8
+Airfoil Self Noise,1,133,0.8
 Japanese Black Beef Cow Behavior Classification Dataset,1,133,0.8
 mini-ImageNet,1,133,0.8
-AUC Distracted Driver,1,133,0.8
 Drive&Act (subconjunto RGB),1,133,0.8
+AUC Distracted Driver,1,133,0.8
 PoliMi-TUB dataset - LG 18650HE4 Li-ion battery,1,133,0.8
 RT-IoT2022,1,133,0.8
 CAMS (Copernicus Atmosphere Monitoring Service),1,133,0.8

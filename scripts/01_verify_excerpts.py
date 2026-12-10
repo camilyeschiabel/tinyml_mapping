@@ -66,8 +66,11 @@ def pdf_text(path: Path) -> str:
 
 
 def find_pdf(folder: Path, study_id: str):
-    """Find '<ID>_*.pdf' in the folder or any subfolder (e.g., one per year)."""
-    matches = sorted(p for p in folder.rglob(f"{study_id}_*")
+    """Find '<number>_*.pdf' in the folder or any subfolder (e.g., one per year).
+
+    Study IDs are written as S1 to S266; the PDFs are named with the number only."""
+    number = study_id.lstrip("Ss")
+    matches = sorted(p for p in folder.rglob(f"{number}_*")
                      if p.suffix.lower() == ".pdf")
     return matches[0] if matches else None
 
@@ -133,7 +136,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__,
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("csv", help="extraction sheet (CSV, UTF-8)")
-    parser.add_argument("pdfs", help="folder with the PDFs named '<ID>_*.pdf'")
+    parser.add_argument("pdfs", help="folder with the PDFs named '<number>_*.pdf' (for example, 145_*.pdf for S145)")
     parser.add_argument("-o", "--output", default="excerpt_check_report.csv")
     parser.add_argument("--fuzzy-threshold", type=float, default=0.90)
     parser.add_argument("--min-chars", type=int, default=2000,

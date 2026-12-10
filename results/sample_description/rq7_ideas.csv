@@ -1,282 +1,282 @@
 ﻿ID,Application,Data type,Domain,Data type and domain among implemented workloads,Data type among implemented workloads
-3,"breathing and vital-sign assessment (temperature, respiratory pattern, SpO2) on a wrist wearable for COVID-19 triage with an on-device neural network",TIME_SERIES,HEALTH,YES,YES
-3,"neural speech enhancement for hearing aids on MCU with a quantized, pruned RNN (TinyLSTMs)",AUDIO,HEALTH,YES,YES
-3,fall prediction and detection for elderly people with a leg-worn sensor,TIME_SERIES,HEALTH,YES,YES
-3,EEG classification for brain-computer interfaces and prosthesis control,TIME_SERIES,HEALTH,YES,YES
-3,"stroke prediction from wearable pressure, heart-rate and glucose sensors",MULTIMODAL,HEALTH,NO,YES
-11,IoT sensor data analysis (smart stove and water circulation) with GMM on FRDM-K64F (Cortex-M4F) in fixed point,TIME_SERIES,INDUSTRY,YES,YES
-11,resident physical-activity monitoring on a wearable (nRF51822 SoC) with embedded IMA feature and SVM to extend battery life,TIME_SERIES,HUMAN_WEARABLE,YES,YES
-11,"voice, image and activity recognition with a fully connected 16-bit fixed-point DNN on an ultra-low-power IoT SoC accelerator",MULTIMODAL,GENERIC,NO,YES
-11,image classification with compressed k-NN (ProtoNN) on Arduino UNO,IMAGE,GENERIC,YES,YES
-11,stress detection with SVM and logistic regression on Arduino UNO,UNSPECIFIED,HEALTH,NOT COMPARED,NOT COMPARED
-37,"real-time vital-sign monitoring (heart rate, blood oxygenation, activity) on smartwatches/wearables",TIME_SERIES,HEALTH,YES,YES
-37,smart cameras to monitor patients at home and notify caregivers,IMAGE,HEALTH,YES,YES
-37,"always-on wake modules triggered by voice, motion and activity",MULTIMODAL,HUMAN_WEARABLE,NO,YES
-37,real-time diagnosis of assembly-line machines and quality assurance,UNSPECIFIED,INDUSTRY,NOT COMPARED,NOT COMPARED
-37,water-leak detection in a home water-monitoring device,TIME_SERIES,OTHER,YES,YES
-38,environmental forecasting (atmospheric pressure) with an LSTM deployed on an STM32 MCU via X-CUBE-AI,TIME_SERIES,AGRI_ENVIRONMENT,YES,YES
-38,"autonomous mini-vehicle navigation with a LeNet-5 CNN on GAP8, STM32L476 and NXP K64F",IMAGE,TRANSPORT,YES,YES
-38,alcohol concentration detection with an nRF52-based wearable sensor,TIME_SERIES,HEALTH,YES,YES
-38,portable tea-aroma estimation system from 4 gas sensors,TIME_SERIES,AGRI_ENVIRONMENT,YES,YES
-38,early ALS and myopathy detection from EMG signals on a microcontroller-based system,TIME_SERIES,HEALTH,YES,YES
-40,gesture recognition with an event camera (DVS) using an SNN on neuromorphic hardware,OTHER,HUMAN_WEARABLE,YES,YES
-40,"car classification with event-based vision (N-CARS) for autonomous vehicles, CarSNN on Loihi at 315 mW",OTHER,TRANSPORT,NO,YES
-40,"image classification (MNIST, CIFAR-10) robust to adversarial attacks and bit flips",IMAGE,SECURITY,YES,YES
-41,"custom keyword spotting in a native language (e.g., Navajo ‘yá’át’ééh’), model of about 16 KB on an MCU with less than 256 KB of RAM",AUDIO,GENERIC,YES,YES
-41,"visual wake words for security, smart lighting and wildlife conservation",IMAGE,GENERIC,YES,YES
-41,anomaly detection in vibration or temperature for preventive maintenance,TIME_SERIES,INDUSTRY,YES,YES
-41,accelerometer gesture ‘magic wand’ deployed by students on a microcontroller,TIME_SERIES,HUMAN_WEARABLE,YES,YES
-41,always-on environmental monitoring on battery-powered devices,UNSPECIFIED,AGRI_ENVIRONMENT,NOT COMPARED,NOT COMPARED
-45,"limited-vocabulary speech recognition with attention condensers (TinySpeech), MFCC input, 507x fewer parameters and 2028x less memory, evaluated on Google Speech Commands",AUDIO,GENERIC,YES,YES
-45,"American Sign Language fingerspelling prediction on an ARM Cortex-M7 with 496 KB footprint, 185 KB model after quantization at 20 frames/s",IMAGE,HUMAN_WEARABLE,NO,YES
-45,"hand-gesture recognition by capacitive sensing on a wristband, ARM Cortex-M4 with 1 MB flash and 256 KB RAM, 29.6 KB float32 model, 12 ms and 26.4 mW",TIME_SERIES,HUMAN_WEARABLE,YES,YES
-45,"respiratory-symptom detection from cough (Tiny RespNet) on a Xilinx Artix-7 FPGA at 245 mW, ESC-50, FSDKaggle2018 and CoughVid datasets",AUDIO,HEALTH,YES,YES
-45,"numerical weather prediction with a tiny neural network (DTNN) on STM32 via X-CUBE-AI, 45.5 KB flash and 480 bytes RAM",TIME_SERIES,AGRI_ENVIRONMENT,YES,YES
-52,respiratory disease recognition from exhaled-breath signatures (electronic nose),TIME_SERIES,HEALTH,YES,YES
-52,fall detection in a LoRa-based health monitoring system with LSTM and fog computing,TIME_SERIES,HEALTH,YES,YES
-52,"real-time apple detection, counting and size estimation with embedded accelerators",IMAGE,AGRI_ENVIRONMENT,YES,YES
-52,embedded acoustic classification for autonomous vehicles with a fast gated recurrent approach,AUDIO,TRANSPORT,NO,YES
-52,anomaly detection in advanced energy metering infrastructure,TIME_SERIES,ENERGY,YES,YES
-59,freezing of gait in Parkinson’s disease from accelerometers,TIME_SERIES,HEALTH,YES,YES
-59,blood-glucose prediction from CGM,TIME_SERIES,HEALTH,YES,YES
-59,heart rate from PPG + accelerometer,MULTIMODAL,HEALTH,NO,YES
-59,hand kinematics from sEMG for prostheses,TIME_SERIES,HEALTH,YES,YES
-59,object classification with a tactile sensor glove,OTHER,HEALTH,NO,YES
-60,ImageNet on MCU (MCUNet/TinyNAS/TinyEngine),IMAGE,GENERIC,YES,YES
-60,on-device transfer learning with little memory (TinyTL),IMAGE,GENERIC,YES,YES
-60,online video on a smart camera (TSM),IMAGE,SECURITY,YES,YES
-60,LiDAR segmentation for autonomous driving,POINT_CLOUD_3D,TRANSPORT,NO,NO
-60,keyboard suggestion with federated learning,TEXT,COMMUNICATION,NO,NO
-62,malware detection from hardware performance counters (HPC),TIME_SERIES,SECURITY,YES,YES
-62,malware detection on ARM IoT devices from opcodes with LSTM,OTHER,SECURITY,NO,YES
-62,NIDS/DDoS detection with DT/RF,TABULAR,SECURITY,YES,YES
-62,condition monitoring with on-device learning on STM32L4R9ZI (FP-AI-NANOEDG1),TIME_SERIES,INDUSTRY,YES,YES
-62,DoS jamming vs. transient errors in a wireless NoC,TABULAR,SECURITY,YES,YES
-65,inertial odometry (TinyOdom),TIME_SERIES,GENERIC,YES,YES
-65,nano-drone/mini-vehicle navigation on GAP8,IMAGE,TRANSPORT,YES,YES
-65,eating and cough detection from a microphone,AUDIO,HEALTH,YES,YES
-65,sleep apnea from ECG with a 1D-CNN,TIME_SERIES,HEALTH,YES,YES
-65,"gestures from capacitive sensors, cane or wristband",TIME_SERIES,HUMAN_WEARABLE,YES,YES
-66,activity/presence detection from PIR in a WSN (HHMM),TIME_SERIES,ENERGY,YES,YES
-66,hand gestures from smartwatch IMU (SVM),TIME_SERIES,HUMAN_WEARABLE,YES,YES
-66,anomalies in faulty occupancy sensors,TIME_SERIES,ENERGY,YES,YES
-66,ANN control with light/motion/PIR sensors,TIME_SERIES,ENERGY,YES,YES
-66,elderly activity from inertial sensors (SVM-HMM),TIME_SERIES,HEALTH,YES,YES
-72,COVID-19 screening from PPG on an ESP8266EX wearable,TIME_SERIES,HEALTH,YES,YES
-72,"predictive maintenance with on-device learning (NanoEdge, Cortex-M4, 4 kB RAM)",TIME_SERIES,INDUSTRY,YES,YES
-72,vehicle emission soft sensor,TIME_SERIES,TRANSPORT,YES,YES
-72,"MLP wearable with inertial sensor, GPS and LoRaWAN (< 2 kB SRAM)",TIME_SERIES,HUMAN_WEARABLE,YES,YES
-75,anomalies in audio/temperature/IMU for failure alerts,TIME_SERIES,INDUSTRY,YES,YES
-75,hand gestures with a wearable sensor (CNN+LSTM),TIME_SERIES,HUMAN_WEARABLE,YES,YES
-75,motor control with CNN+LSTM,TIME_SERIES,GENERIC,YES,YES
-75,semantic segmentation (CamVid),IMAGE,GENERIC,YES,YES
-75,face recognition and object detection,IMAGE,SECURITY,YES,YES
-76,ASL alphabet with an INT8 CNN on OpenMV H7,IMAGE,HUMAN_WEARABLE,NO,YES
-76,"medical face mask detection, 138 KB CNN, OpenMV H7",IMAGE,HEALTH,YES,YES
-76,digit gestures 0–9 with an accelerometer ring and nRF52,TIME_SERIES,HUMAN_WEARABLE,YES,YES
-76,"foot gestures/activity with force sensors, ESP32 and LoRa",TIME_SERIES,SECURITY,YES,YES
-76,autonomous mini-vehicles (LeNet-5/VNN INT8) on GAP8/STM32L476/K64F,IMAGE,TRANSPORT,YES,YES
-77,"mechanical anomaly in a washing machine (ANN/AE/VAE, Nano 33 BLE Sense)",TIME_SERIES,INDUSTRY,YES,YES
-77,"weather forecasting with a DTNN on STM32 (480 B RAM, 45.5 KB flash)",TIME_SERIES,AGRI_ENVIRONMENT,YES,YES
-77,adaptive traffic light with RF on Arduino Uno and piezo sensors,TIME_SERIES,TRANSPORT,YES,YES
-77,"wrist capacitive-sensor gestures on Cortex-M4 (29.6 KB, 12 ms, 26.4 mW)",TIME_SERIES,HUMAN_WEARABLE,YES,YES
-77,tongue lesions with an INT8 MobileNetV2 on OpenMV H7 Plus,IMAGE,HEALTH,YES,YES
-85,earthquake detection with MEMS accelerometers on Cortex-M4,TIME_SERIES,AGRI_ENVIRONMENT,YES,YES
-85,fishVWW for battery-free underwater cameras (STM32L476RG),IMAGE,AGRI_ENVIRONMENT,YES,YES
-85,mosquito species from wingbeat sound (Arduino Nano 33 BLE Sense),AUDIO,HEALTH,YES,YES
-85,soundscape classification with CNN+MFCC on nRF52840,AUDIO,AGRI_ENVIRONMENT,YES,YES
-85,vibration anomalies in rotating machines with an autoencoder trained on the MCU (STM32H743),TIME_SERIES,INDUSTRY,YES,YES
-90,arrhythmia classification from single-lead wearable ECG,TIME_SERIES,HEALTH,YES,YES
-90,ventricular arrhythmia prediction on a 2.78 µW 65 nm ASIC,TIME_SERIES,HEALTH,YES,YES
-90,ECG-ViT for energy-constrained wearables,TIME_SERIES,HEALTH,YES,YES
-90,cardiac events on an ultra-low-power Cortex-M4 wearable,TIME_SERIES,HEALTH,YES,YES
-90,atrial fibrillation detection from 30 s single-lead ECG,TIME_SERIES,HEALTH,YES,YES
-103,predictive maintenance/anomaly detection in industrial machines by signal classification with online/federated learning,TIME_SERIES,INDUSTRY,YES,YES
-103,personalization of a wearable activity/heart-rate monitor via incremental learning,TIME_SERIES,HUMAN_WEARABLE,YES,YES
-103,image classification for wildlife conservation (human-wildlife conflict) with incremental adaptation to non-stationarity,IMAGE,AGRI_ENVIRONMENT,YES,YES
-103,visual wake words to switch lighting by person presence,IMAGE,ENERGY,YES,YES
-103,wristband capacitive gesture recognition personalized with online learning for AR/VR,TIME_SERIES,HUMAN_WEARABLE,YES,YES
-105,"mosquito species classification from wingbeat sound (prototyped in Edge Impulse, 88.3% accuracy)",AUDIO,HEALTH,YES,YES
-105,pig cough monitoring with microphones over pens to flag respiratory problems,AUDIO,AGRI_ENVIRONMENT,YES,YES
-105,whale detection with a TinyML model on hydrophones to alert ships,AUDIO,AGRI_ENVIRONMENT,YES,YES
-105,elephant detection on an edge camera for human-elephant conflict (WildEyes),IMAGE,AGRI_ENVIRONMENT,YES,YES
-105,lighting/HVAC control from occupancy and light intensity in buildings,TIME_SERIES,ENERGY,YES,YES
-112,"recommendation of the most suitable crop for a region with simple classifiers (DT, KNN, RF, NB, SVM) runnable at the edge",TABULAR,AGRI_ENVIRONMENT,YES,YES
-112,plant disease and weed-area detection by CNN on plant images,IMAGE,AGRI_ENVIRONMENT,YES,YES
-112,detection of animal intrusion in crops by CNN,IMAGE,AGRI_ENVIRONMENT,YES,YES
-112,prediction of soil and atmospheric parameters with neural networks,TIME_SERIES,AGRI_ENVIRONMENT,YES,YES
-112,ANN-based controller to optimize irrigation,TIME_SERIES,AGRI_ENVIRONMENT,YES,YES
-114,"continuous activity and oxygen-saturation monitoring on a smartwatch, and pose estimation for the elderly",TIME_SERIES,HUMAN_WEARABLE,YES,YES
-114,"keyword spotting, automatic speech recognition and speaker verification on wearables",AUDIO,HUMAN_WEARABLE,NO,YES
-114,"object detection, image recognition and face detection for smart homes and hospitals",IMAGE,GENERIC,YES,YES
-114,object and lane detection with cloud-free decisions in vehicles,IMAGE,TRANSPORT,YES,YES
-114,ecological and agricultural applications such as species conservation and weather forecasting,TIME_SERIES,AGRI_ENVIRONMENT,YES,YES
-122,"strawberry leaf disease detection (healthy vs. leaf scorch) with an INT8 CNN on an MCU, CMOS camera and BLE upload",IMAGE,AGRI_ENVIRONMENT,YES,YES
-122,retraining the same model for tomato and potato diseases,IMAGE,AGRI_ENVIRONMENT,YES,YES
-123,epileptic seizure detection from EEG,TIME_SERIES,HEALTH,YES,YES
-123,EEG pathology/abnormality detection (TUH EEG Abnormal Corpus),TIME_SERIES,HEALTH,YES,YES
-123,human activity prediction from wearable sensors via RNN,TIME_SERIES,HUMAN_WEARABLE,YES,YES
-123,heart disease prediction (UCI Heart Disease dataset),TABULAR,HEALTH,YES,YES
-123,"vital-sign monitoring with WBAN sensors (glucose, ECG, EEG, blood pressure, oxygen, temperature) with light on-device TinyML analysis",TIME_SERIES,HEALTH,YES,YES
-124,"water-quality prediction from sensor parameters (pH, temperature, dissolved oxygen, turbidity, conductivity) with GBDT and LSTM",TIME_SERIES,AGRI_ENVIRONMENT,YES,YES
-124,fish disease detection from water-quality parameters with gradient boosting,TABULAR,AGRI_ENVIRONMENT,YES,YES
-124,real-time contaminant/anomaly detection and parameter assessment against safe ranges,TIME_SERIES,AGRI_ENVIRONMENT,YES,YES
-124,neural prediction of harvestable energy to adapt the MAC duty cycle on the node,TIME_SERIES,ENERGY,YES,YES
-124,"classification of connected/disconnected nodes and route prediction with decision trees, ANN and random forest",TABULAR,COMMUNICATION,NO,YES
-125,anomaly detection in industrial machine sounds,AUDIO,INDUSTRY,YES,YES
-125,RUL estimation of turbofan engines,TIME_SERIES,TRANSPORT,YES,YES
-125,contextual anomalies in industrial machine temperature readings,TIME_SERIES,INDUSTRY,YES,YES
-125,"automotive PdM (tyres, air-pressure systems)",TIME_SERIES,TRANSPORT,YES,YES
-125,PdM with multimodal datasets,MULTIMODAL,INDUSTRY,NO,YES
-127,mechanical anomalies in industrial washing machines (autoencoder on Arduino Nano),TIME_SERIES,INDUSTRY,YES,YES
-127,pavement/road anomalies with TEDA,TIME_SERIES,TRANSPORT,YES,YES
-127,accelerometer gestures with continual learning on MCU,TIME_SERIES,HUMAN_WEARABLE,YES,YES
-127,vehicle CO2 emission soft sensor,TIME_SERIES,AGRI_ENVIRONMENT,YES,YES
-127,tilting-maze control by DRL with a tiny ConvNet on MCU,UNSPECIFIED,OTHER,NOT COMPARED,NOT COMPARED
-129,hand gestures on a wearable with accelerometer and EMG,TIME_SERIES,HUMAN_WEARABLE,YES,YES
-129,face detection on a battery-free camera with Cortex-M4F and LoRa,IMAGE,INDUSTRY,YES,YES
-129,vehicle type and speed from a pavement sensor with an RNN,TIME_SERIES,TRANSPORT,YES,YES
-129,patient-ventilator asynchrony (A-Vent),TIME_SERIES,HEALTH,YES,YES
-129,environmental condition forecasting with tiny DNNs on STM32,TIME_SERIES,AGRI_ENVIRONMENT,YES,YES
-130,epileptic seizures from EEG with logistic regression on MSP432 (XGBoost on the smartphone),TIME_SERIES,HEALTH,YES,YES
-130,speech recognition on Arduino Nano 33 BLE Sense,AUDIO,GENERIC,YES,YES
-130,quantized CNN for EEG,TIME_SERIES,HEALTH,YES,YES
-130,potholes and speed bumps from accelerometer and gyroscope (RF),TIME_SERIES,TRANSPORT,YES,YES
-130,elderly falls from IMU (BDT),TIME_SERIES,HEALTH,YES,YES
-132,"industrial condition and vibration monitoring on STWIN (Cortex-M4, 640 KB SRAM)",TIME_SERIES,INDUSTRY,YES,YES
-132,vital signs with anomaly detection on wearables,TIME_SERIES,HEALTH,YES,YES
-132,respiratory monitoring and pose estimation,UNSPECIFIED,HEALTH,NOT COMPARED,NOT COMPARED
-132,soil and crop health,TIME_SERIES,AGRI_ENVIRONMENT,YES,YES
-132,forest fires and wildlife,UNSPECIFIED,AGRI_ENVIRONMENT,NOT COMPARED,NOT COMPARED
-136,industrial vibration with an autoencoder and TinyOL on Arduino Nano 33 BLE,TIME_SERIES,INDUSTRY,YES,YES
-136,visual anomalies in plastic parts with a CNN on OpenMV H7 Plus (STM32),IMAGE,INDUSTRY,YES,YES
-136,bearing faults (CWRU) with HyBNN in C on STM32,TIME_SERIES,INDUSTRY,YES,YES
-136,IMU anomalies with an autoencoder on Arduino (TF Lite),TIME_SERIES,HEALTH,YES,YES
-136,network traffic with a compact CNN on Wio Terminal (USTC-TFC2016),TABULAR,SECURITY,YES,YES
-143,detection of irregularities/medical alarms from biometric sensors on MCU wearables,TIME_SERIES,HEALTH,YES,YES
-143,continuous multi-variable machine monitoring for fault identification and preventive maintenance (Industry 4.0),TIME_SERIES,INDUSTRY,YES,YES
-143,product and package classification with simple computer vision on an MCU for factory sorting,IMAGE,INDUSTRY,YES,YES
-143,pollution and air-quality monitoring with sensors processed on an MCU,TIME_SERIES,AGRI_ENVIRONMENT,YES,YES
-143,unsupervised (TEDA) vehicle/pavement anomaly detection from IMU on Arduino Nano 33,TIME_SERIES,TRANSPORT,YES,YES
-144,"irrigation scheduling/decision support by regression (PLSR, ANFIS, linear regression, RF, SVR) from temperature, relative humidity, wind, rain, dew point and vapour-pressure deficit",TABULAR,AGRI_ENVIRONMENT,YES,YES
-144,"automatic irrigation/climate actuation in a smart greenhouse from soil moisture, temperature, air humidity and light",TIME_SERIES,AGRI_ENVIRONMENT,YES,YES
-144,"weed vs. rice discrimination from shape features in visual sensor-node images (SVM, RF)",IMAGE,AGRI_ENVIRONMENT,YES,YES
-144,plant disease detection (potato late blight) from RGB images,IMAGE,AGRI_ENVIRONMENT,YES,YES
-144,nutrient regulation/optimization in aquaponic irrigation with ML classifiers trained on small datasets,TABULAR,AGRI_ENVIRONMENT,YES,YES
-147,face detection and verification with lensless cameras (FlatCam dataset) using hardware-efficient shift/add networks,IMAGE,SECURITY,YES,YES
-147,head-pose estimation from a top-view sensor (Head Pose/UET-Headpose dataset),UNSPECIFIED,GENERIC,NOT COMPARED,NOT COMPARED
-147,Visual Wake Words (person detection) on microcontrollers,IMAGE,GENERIC,YES,YES
-147,keyword spotting with Google Speech Commands on microcontrollers,AUDIO,GENERIC,YES,YES
-147,anomaly detection on microcontrollers (TinyMLperf task),AUDIO,GENERIC,YES,YES
-153,fault diagnosis in rotating machines from vibration with LSTM/GRU,TIME_SERIES,INDUSTRY,YES,YES
-153,intrusion detection in IIoT networks with CNN-LSTM and GRU with multi-head attention (MAGRU-IDS),TABULAR,SECURITY,YES,YES
-153,fault and anomaly detection in industrial equipment with autoencoders on vibration at the edge,TIME_SERIES,INDUSTRY,YES,YES
-153,Li-ion battery parameter estimation with tiny neural networks on an STM32 MCU,TIME_SERIES,ENERGY,YES,YES
-153,gesture recognition from electromyography with deeply quantized networks on a smart sensor (ISPU),TIME_SERIES,HUMAN_WEARABLE,YES,YES
-164,"speech enhancement with TinyLSTM for hearing aids on STM32F746VE, 2.39 ms",AUDIO,HEALTH,YES,YES
-164,"ASL alphabet with a quantized CNN on OpenMV H7 (Cortex-M7), 185 KB, 20 fps",IMAGE,HUMAN_WEARABLE,NO,YES
-164,"medical face mask with a CNN on Cortex-M7 (TFLite), 138 KB, 30 fps",IMAGE,HEALTH,YES,YES
-164,autonomous mini-vehicle driving with TinyCNN on GAP8/STM32L4/NXP k64f,IMAGE,TRANSPORT,YES,YES
-164,"environmental forecasting with a deep tiny NN on STM32 (X-CUBE-AI), 45.5 KB flash, 480 B RAM",TIME_SERIES,AGRI_ENVIRONMENT,YES,YES
-168,"ventricular arrhythmia detection from ECG for ICDs on MCUs (Nucleo-32, NUCLEO-L432KC, STM32)",TIME_SERIES,HEALTH,YES,YES
-168,Arabic character gestures/air-writing with IMU on Arduino Nano 33 BLE Sense (31–32 KB models),TIME_SERIES,HUMAN_WEARABLE,YES,YES
-168,cough recognition (COVID-19) from a microphone on Arduino Nano 33 BLE Sense,AUDIO,HEALTH,YES,YES
-168,driver drowsiness from behind-the-ear EEG on an nRF52840 MCU,TIME_SERIES,TRANSPORT,YES,YES
-168,aggressive door-slamming detection (domestic violence) with audio and accelerometer on Arduino Nano 33 BLE Sense,MULTIMODAL,SECURITY,NO,YES
-170,maize leaf diseases with a CNN on Arduino Nano 33 BLE Sense (Edge Impulse),IMAGE,AGRI_ENVIRONMENT,YES,YES
-170,PV module defects from IR images with a TinyCNN on an MCU,IMAGE,ENERGY,YES,YES
-170,"machine faults from vibration with CNN + transfer learning, inference on ESP32",TIME_SERIES,INDUSTRY,YES,YES
-170,screw defects with FOMO on Arduino Nicla Vision (climbing robot),IMAGE,INDUSTRY,YES,YES
-170,power-tool use from an accelerometer with an INT8 CNN on nRF52832,TIME_SERIES,INDUSTRY,YES,YES
-174,AI tracker control predicting irradiance from environmental variables,TIME_SERIES,ENERGY,YES,YES
-174,DNN calibration of analog sun sensors against albedo error (10° to 0.5°),TABULAR,ENERGY,YES,YES
-174,irradiance and cloud motion from sky images (vision transformer),IMAGE,ENERGY,YES,YES
-174,overcast-sky detection for horizontal positioning (hybrid strategy) with irradiance persistence forecasting,TIME_SERIES,ENERGY,YES,YES
-175,"vital signs (ECG, EEG, blood pressure) on wearables with pruned models",TIME_SERIES,HEALTH,YES,YES
-175,crop disease and nutrient deficiency from images with pruned CNNs,IMAGE,AGRI_ENVIRONMENT,YES,YES
-175,machine anomalies for predictive maintenance with pruned models,TIME_SERIES,INDUSTRY,YES,YES
-175,"air quality, temperature and humidity on edge sensors with quantized models",TIME_SERIES,AGRI_ENVIRONMENT,YES,YES
-175,gestures/air-writing and voice on consumer devices with quantized models,TIME_SERIES,HUMAN_WEARABLE,YES,YES
-176,"atrial fibrillation from single-lead ECG with a quantized 1D CNN on ESP32 (5.3 KB RAM, 69.4 KB flash, <10 ms)",TIME_SERIES,HEALTH,YES,YES
-176,"ventricular arrhythmias from IEGM for ICDs with a 1D CNN (17.33 KiB, 11.51K MACs) on STM32F303K8",TIME_SERIES,HEALTH,YES,YES
-176,"cough from MFCC-CNN on Arduino Nano 33 BLE Sense (96.9%, 217 ms, 17 KB RAM)",AUDIO,HEALTH,YES,YES
-176,"driver distraction with an INT8 CNN on Arduino Portenta H7 (164 KB RAM, 52.7 KB flash, 72 ms)",IMAGE,TRANSPORT,YES,YES
-176,anomaly-based vehicle telemetry compression (TAC) on Arduino Nano 33 BLE Sense (CR 85.71%),TIME_SERIES,TRANSPORT,YES,YES
-178,wake-word detection/keyword spotting,AUDIO,GENERIC,YES,YES
-178,machine anomaly detection from vibration/acoustic signals (predictive maintenance),TIME_SERIES,INDUSTRY,YES,YES
-178,"continuous vital-sign monitoring on wearables (cardiac arrhythmia, diabetes)",TIME_SERIES,HEALTH,YES,YES
-178,"agricultural monitoring (soil moisture, temperature, crop vigour, pests)",MULTIMODAL,AGRI_ENVIRONMENT,YES,YES
-178,"environmental monitoring (pollution peaks, illegal deforestation, animal populations)",MULTIMODAL,AGRI_ENVIRONMENT,YES,YES
-181,"water quality/potability classification (safe/unsafe) from pH, turbidity, DO, conductivity and temperature measured by IoT sensors",TABULAR,AGRI_ENVIRONMENT,YES,YES
-181,water quality index (WQI) prediction by regression over physicochemical parameters,TABULAR,AGRI_ENVIRONMENT,YES,YES
-181,offline cholera prediction in rural community tap water with edge inference,TABULAR,HEALTH,YES,YES
-181,BOD and COD quantification from few input parameters,TABULAR,AGRI_ENVIRONMENT,YES,YES
-181,Escherichia coli concentration prediction via an IoT sensor network,TABULAR,AGRI_ENVIRONMENT,YES,YES
-186,multi-object detection on MCU on PASCAL VOC,IMAGE,GENERIC,YES,YES
-186,OD on smart glasses with TinyissimoYOLO on GAP9,IMAGE,HUMAN_WEARABLE,NO,YES
-186,in-sensor gaze estimation (TinyTracker),IMAGE,HUMAN_WEARABLE,NO,YES
-186,infrared human detection with a BNN,IMAGE,SECURITY,YES,YES
-186,OD for UAVs and smart agriculture,IMAGE,AGRI_ENVIRONMENT,YES,YES
-187,"road potholes from images (FOMO on Nano 33 BLE/Portenta H7, 21–88 ms)",IMAGE,TRANSPORT,YES,YES
-187,"people counting from thermal images (compressed U-Net on ESP32/STM32, 38–52 ms)",IMAGE,SECURITY,YES,YES
-187,"waste in aerial images (quantized Faster R-CNN on Portenta H7/ESP-EYE/Nicla Vision, 44–1043 ms)",IMAGE,AGRI_ENVIRONMENT,YES,YES
-187,urban noise and sound events (STM32H7 + LoRa),AUDIO,SECURITY,NO,YES
-187,water potability,TABULAR,AGRI_ENVIRONMENT,YES,YES
-190,small objects in traffic (YoLite+),IMAGE,TRANSPORT,YES,YES
-190,bird songs (TinyChirp),AUDIO,AGRI_ENVIRONMENT,YES,YES
-190,ECG and respiratory signals on MCU,TIME_SERIES,HEALTH,YES,YES
-190,"HAR and emotion with wearables (PPG, EEG, mmWave)",MULTIMODAL,HUMAN_WEARABLE,NO,YES
-190,"predictive maintenance with audio, vibration and thermal data",MULTIMODAL,INDUSTRY,NO,YES
-211,"keyword spotting with federated training on MCUs over a LoRa mesh network (3-layer MLP, on Arduino Nano 33 BLE Sense and Arduino Portenta H7)",AUDIO,GENERIC,YES,YES
-211,water-pump anomaly detection with a federated MLP,TIME_SERIES,AGRI_ENVIRONMENT,YES,YES
-211,"gesture recognition with FL training, communication and aggregation fully on MCU",TIME_SERIES,HUMAN_WEARABLE,YES,YES
-211,"light digit recognition on smart meters with a custom CNN, NB-IoT and FL on ESP32 DevKitC",IMAGE,ENERGY,YES,YES
-211,length-of-stay prediction with federated linear regression on Arduino Nano 33 BLE Sense,TABULAR,HEALTH,YES,YES
-212,"cardiac arrhythmia detection and classification from ECG with a CNN + CMSIS-NN on nRF52 (Cortex-M4): 87% accuracy, 210 KB binary, 95 ms",TIME_SERIES,HEALTH,YES,YES
-212,"lung disease classification (asthma vs. healthy) from respiratory sounds with a custom CNN in TFLM on Arduino Nano: 12 KB RAM, ~250 KB flash, 127 ms",AUDIO,HEALTH,YES,YES
-212,"mosquito identification from wingbeat sound on Arduino Nano: 88.3% accuracy, 9.2 kB RAM, 43.4 kB flash, 337 ms",AUDIO,AGRI_ENVIRONMENT,YES,YES
-212,"offline cholera prediction in community tap water from physicochemical parameters with SVM on Cortex-M4: 94% accuracy, 1.6 KB RAM, 15 KB flash, 1 ms",TABULAR,AGRI_ENVIRONMENT,YES,YES
-212,"grapevine leaf disease (esca) detection with a compressed CNN on OpenMV Cam STM32H7 via STM32CubeAI: 98%, 64.2 ms per image, ~13 kB",IMAGE,AGRI_ENVIRONMENT,YES,YES
-216,forecasting harvested energy and future energy expenditure in ZEDs for proactive energy-aware/neutral operation,TIME_SERIES,ENERGY,YES,YES
-216,autonomous sleep/duty-cycle scheduling by a TinyML model based on energy availability,TIME_SERIES,COMMUNICATION,NO,YES
-216,univariate forecasting and simple anomaly detection with ARIMA and low-order statistics on byte-to-kB memory devices,TIME_SERIES,GENERIC,YES,YES
-218,user recognition by gait from IMU on STM32L4 (91 kB CNN),TIME_SERIES,HUMAN_WEARABLE,YES,YES
-218,"voice/speaker recognition on MCU (STM32F4-Discovery, Arduino Nano 33 BLE)",AUDIO,SECURITY,NO,YES
-218,"face recognition/tracking on ESP32-CAM (MobileNetV2, multitask CNN with 103 kB RAM)",IMAGE,SECURITY,YES,YES
-218,IMU fall detection with Random Forest on ESP32,TIME_SERIES,HEALTH,YES,YES
-218,door lock with multimodal fusion (wake word + INT8 periocular CNN + gestures) on ESP32-S3,MULTIMODAL,SECURITY,NO,YES
-219,species-specific acoustic detection in remote field sites,AUDIO,AGRI_ENVIRONMENT,YES,YES
-219,visual crop-disease detection to reduce pesticides,IMAGE,AGRI_ENVIRONMENT,YES,YES
-219,"acoustic detection of illegal activities (logging, poaching)",AUDIO,AGRI_ENVIRONMENT,YES,YES
-219,detection of malaria vector mosquitoes,UNSPECIFIED,HEALTH,NOT COMPARED,NOT COMPARED
-219,soil quality monitoring,UNSPECIFIED,AGRI_ENVIRONMENT,NOT COMPARED,NOT COMPARED
-226,predictive maintenance from vibration with an 8-bit CNN on STM32,TIME_SERIES,INDUSTRY,YES,YES
-226,Li-polymer battery health/RUL with an autoencoder-LSTM on ESP32,TIME_SERIES,ENERGY,YES,YES
-226,visual quality inspection with a light CNN (Edge Impulse) on ESP32 + camera,IMAGE,INDUSTRY,YES,YES
-226,wearable operator safety with a shallow network on nRF52,TIME_SERIES,HUMAN_WEARABLE,YES,YES
-226,intrusion detection from network telemetry on Cortex-M,TABULAR,SECURITY,YES,YES
-237,cuffless systolic/diastolic blood-pressure estimation from PPG on a wearable with an STM32 MCU,TIME_SERIES,HEALTH,YES,YES
-237,"blood-pressure level classification (normal, prehypertension, hypertension stages 1 and 2) from PPG",TIME_SERIES,HEALTH,YES,YES
-237,motion-artefact detection and suppression in PPG with a light segmentation model (Tiny-PPG) on IoT wearables,TIME_SERIES,HEALTH,YES,YES
-237,real-time on-device PPG artefact detection to discard uninformative data before transmission,TIME_SERIES,HEALTH,YES,YES
-237,blood-pressure estimation via pulse transit time (PTT) with simultaneous ECG and PPG,MULTIMODAL,HEALTH,NO,YES
-243,human activity recognition (HAR) and motion detection from accelerometer/gyroscope/magnetometer,TIME_SERIES,HUMAN_WEARABLE,YES,YES
-243,gesture recognition from MEMS IMU,TIME_SERIES,HUMAN_WEARABLE,YES,YES
-243,predictive maintenance from an accelerometer,TIME_SERIES,INDUSTRY,YES,YES
-243,fingerprint detection from a pressure sensor on Cortex-M0+/M4,OTHER,SECURITY,NO,YES
-243,voice detection from an accelerometer,TIME_SERIES,HUMAN_WEARABLE,YES,YES
-249,soil-moisture prediction with DNN-LSTM and TL fine-tuned on a TinyML device (TFLM + quantization),TIME_SERIES,AGRI_ENVIRONMENT,YES,YES
-249,face-mask detection via TL with the Edge Impulse EON Tuner,IMAGE,HEALTH,YES,YES
-249,in-car presence detection and classification with a CNN in TFLM with pruning and quantization,UNSPECIFIED,TRANSPORT,NOT COMPARED,NOT COMPARED
-249,"handwritten-character recognition and smart-building presence detection with personalized federated meta-learning (TinyReptile/TinyMetaFed, Cortex-M4)",MULTIMODAL,GENERIC,NO,YES
-249,emotional-state recognition from EEG on a TinyML wearable,TIME_SERIES,HEALTH,YES,YES
-254,"smoke, heat and pollution detection on IoT sensors and drones with TinyML models trained by FL with distillation from a ViT",MULTIMODAL,AGRI_ENVIRONMENT,YES,YES
-254,local ECG feature extraction on a wearable with shallow layers and partial retraining under concept drift,TIME_SERIES,HEALTH,YES,YES
-254,health diagnosis on wearables with a TinyML (TinyDL) model and EEG/ECG health predictions,TIME_SERIES,HEALTH,YES,YES
-254,speech detection with a low-compute convolutional architecture (TinySpeech),AUDIO,GENERIC,YES,YES
-254,early failure prediction in industrial sensors (predictive maintenance) with FL on local controllers and drift detection,TIME_SERIES,INDUSTRY,YES,YES
-261,respiratory disease classification from lung sounds with TinyML (96% accuracy),AUDIO,HEALTH,YES,YES
-261,stress and sleep-quality monitoring from heart-rate variability (HRV),TIME_SERIES,HEALTH,YES,YES
-261,privacy-preserving presence detection with UWB radar,RF_RADAR_SIGNAL,SECURITY,NO,YES
-261,real-time object detection on a microcontroller (TinyissimoYOLO),IMAGE,GENERIC,YES,YES
-261,"precision agriculture with soil moisture, nutrient and weather sensors for irrigation and fertilization",TABULAR,AGRI_ENVIRONMENT,YES,YES
+S3,"breathing and vital-sign assessment (temperature, respiratory pattern, SpO2) on a wrist wearable for COVID-19 triage with an on-device neural network",TIME_SERIES,HEALTH,YES,YES
+S3,"neural speech enhancement for hearing aids on MCU with a quantized, pruned RNN (TinyLSTMs)",AUDIO,HEALTH,YES,YES
+S3,fall prediction and detection for elderly people with a leg-worn sensor,TIME_SERIES,HEALTH,YES,YES
+S3,EEG classification for brain-computer interfaces and prosthesis control,TIME_SERIES,HEALTH,YES,YES
+S3,"stroke prediction from wearable pressure, heart-rate and glucose sensors",MULTIMODAL,HEALTH,NO,YES
+S11,IoT sensor data analysis (smart stove and water circulation) with GMM on FRDM-K64F (Cortex-M4F) in fixed point,TIME_SERIES,INDUSTRY,YES,YES
+S11,resident physical-activity monitoring on a wearable (nRF51822 SoC) with embedded IMA feature and SVM to extend battery life,TIME_SERIES,HUMAN_WEARABLE,YES,YES
+S11,"voice, image and activity recognition with a fully connected 16-bit fixed-point DNN on an ultra-low-power IoT SoC accelerator",MULTIMODAL,GENERIC,NO,YES
+S11,image classification with compressed k-NN (ProtoNN) on Arduino UNO,IMAGE,GENERIC,YES,YES
+S11,stress detection with SVM and logistic regression on Arduino UNO,UNSPECIFIED,HEALTH,NOT COMPARED,NOT COMPARED
+S37,"real-time vital-sign monitoring (heart rate, blood oxygenation, activity) on smartwatches/wearables",TIME_SERIES,HEALTH,YES,YES
+S37,smart cameras to monitor patients at home and notify caregivers,IMAGE,HEALTH,YES,YES
+S37,"always-on wake modules triggered by voice, motion and activity",MULTIMODAL,HUMAN_WEARABLE,NO,YES
+S37,real-time diagnosis of assembly-line machines and quality assurance,UNSPECIFIED,INDUSTRY,NOT COMPARED,NOT COMPARED
+S37,water-leak detection in a home water-monitoring device,TIME_SERIES,OTHER,YES,YES
+S38,environmental forecasting (atmospheric pressure) with an LSTM deployed on an STM32 MCU via X-CUBE-AI,TIME_SERIES,AGRI_ENVIRONMENT,YES,YES
+S38,"autonomous mini-vehicle navigation with a LeNet-5 CNN on GAP8, STM32L476 and NXP K64F",IMAGE,TRANSPORT,YES,YES
+S38,alcohol concentration detection with an nRF52-based wearable sensor,TIME_SERIES,HEALTH,YES,YES
+S38,portable tea-aroma estimation system from 4 gas sensors,TIME_SERIES,AGRI_ENVIRONMENT,YES,YES
+S38,early ALS and myopathy detection from EMG signals on a microcontroller-based system,TIME_SERIES,HEALTH,YES,YES
+S40,gesture recognition with an event camera (DVS) using an SNN on neuromorphic hardware,OTHER,HUMAN_WEARABLE,YES,YES
+S40,"car classification with event-based vision (N-CARS) for autonomous vehicles, CarSNN on Loihi at 315 mW",OTHER,TRANSPORT,NO,YES
+S40,"image classification (MNIST, CIFAR-10) robust to adversarial attacks and bit flips",IMAGE,SECURITY,YES,YES
+S41,"custom keyword spotting in a native language (e.g., Navajo ‘yá’át’ééh’), model of about 16 KB on an MCU with less than 256 KB of RAM",AUDIO,GENERIC,YES,YES
+S41,"visual wake words for security, smart lighting and wildlife conservation",IMAGE,GENERIC,YES,YES
+S41,anomaly detection in vibration or temperature for preventive maintenance,TIME_SERIES,INDUSTRY,YES,YES
+S41,accelerometer gesture ‘magic wand’ deployed by students on a microcontroller,TIME_SERIES,HUMAN_WEARABLE,YES,YES
+S41,always-on environmental monitoring on battery-powered devices,UNSPECIFIED,AGRI_ENVIRONMENT,NOT COMPARED,NOT COMPARED
+S45,"limited-vocabulary speech recognition with attention condensers (TinySpeech), MFCC input, 507x fewer parameters and 2028x less memory, evaluated on Google Speech Commands",AUDIO,GENERIC,YES,YES
+S45,"American Sign Language fingerspelling prediction on an ARM Cortex-M7 with 496 KB footprint, 185 KB model after quantization at 20 frames/s",IMAGE,HUMAN_WEARABLE,NO,YES
+S45,"hand-gesture recognition by capacitive sensing on a wristband, ARM Cortex-M4 with 1 MB flash and 256 KB RAM, 29.6 KB float32 model, 12 ms and 26.4 mW",TIME_SERIES,HUMAN_WEARABLE,YES,YES
+S45,"respiratory-symptom detection from cough (Tiny RespNet) on a Xilinx Artix-7 FPGA at 245 mW, ESC-50, FSDKaggle2018 and CoughVid datasets",AUDIO,HEALTH,YES,YES
+S45,"numerical weather prediction with a tiny neural network (DTNN) on STM32 via X-CUBE-AI, 45.5 KB flash and 480 bytes RAM",TIME_SERIES,AGRI_ENVIRONMENT,YES,YES
+S52,respiratory disease recognition from exhaled-breath signatures (electronic nose),TIME_SERIES,HEALTH,YES,YES
+S52,fall detection in a LoRa-based health monitoring system with LSTM and fog computing,TIME_SERIES,HEALTH,YES,YES
+S52,"real-time apple detection, counting and size estimation with embedded accelerators",IMAGE,AGRI_ENVIRONMENT,YES,YES
+S52,embedded acoustic classification for autonomous vehicles with a fast gated recurrent approach,AUDIO,TRANSPORT,NO,YES
+S52,anomaly detection in advanced energy metering infrastructure,TIME_SERIES,ENERGY,YES,YES
+S59,freezing of gait in Parkinson’s disease from accelerometers,TIME_SERIES,HEALTH,YES,YES
+S59,blood-glucose prediction from CGM,TIME_SERIES,HEALTH,YES,YES
+S59,heart rate from PPG + accelerometer,MULTIMODAL,HEALTH,NO,YES
+S59,hand kinematics from sEMG for prostheses,TIME_SERIES,HEALTH,YES,YES
+S59,object classification with a tactile sensor glove,OTHER,HEALTH,NO,YES
+S60,ImageNet on MCU (MCUNet/TinyNAS/TinyEngine),IMAGE,GENERIC,YES,YES
+S60,on-device transfer learning with little memory (TinyTL),IMAGE,GENERIC,YES,YES
+S60,online video on a smart camera (TSM),IMAGE,SECURITY,YES,YES
+S60,LiDAR segmentation for autonomous driving,POINT_CLOUD_3D,TRANSPORT,NO,NO
+S60,keyboard suggestion with federated learning,TEXT,COMMUNICATION,NO,NO
+S62,malware detection from hardware performance counters (HPC),TIME_SERIES,SECURITY,YES,YES
+S62,malware detection on ARM IoT devices from opcodes with LSTM,OTHER,SECURITY,NO,YES
+S62,NIDS/DDoS detection with DT/RF,TABULAR,SECURITY,YES,YES
+S62,condition monitoring with on-device learning on STM32L4R9ZI (FP-AI-NANOEDG1),TIME_SERIES,INDUSTRY,YES,YES
+S62,DoS jamming vs. transient errors in a wireless NoC,TABULAR,SECURITY,YES,YES
+S65,inertial odometry (TinyOdom),TIME_SERIES,GENERIC,YES,YES
+S65,nano-drone/mini-vehicle navigation on GAP8,IMAGE,TRANSPORT,YES,YES
+S65,eating and cough detection from a microphone,AUDIO,HEALTH,YES,YES
+S65,sleep apnea from ECG with a 1D-CNN,TIME_SERIES,HEALTH,YES,YES
+S65,"gestures from capacitive sensors, cane or wristband",TIME_SERIES,HUMAN_WEARABLE,YES,YES
+S66,activity/presence detection from PIR in a WSN (HHMM),TIME_SERIES,ENERGY,YES,YES
+S66,hand gestures from smartwatch IMU (SVM),TIME_SERIES,HUMAN_WEARABLE,YES,YES
+S66,anomalies in faulty occupancy sensors,TIME_SERIES,ENERGY,YES,YES
+S66,ANN control with light/motion/PIR sensors,TIME_SERIES,ENERGY,YES,YES
+S66,elderly activity from inertial sensors (SVM-HMM),TIME_SERIES,HEALTH,YES,YES
+S72,COVID-19 screening from PPG on an ESP8266EX wearable,TIME_SERIES,HEALTH,YES,YES
+S72,"predictive maintenance with on-device learning (NanoEdge, Cortex-M4, 4 kB RAM)",TIME_SERIES,INDUSTRY,YES,YES
+S72,vehicle emission soft sensor,TIME_SERIES,TRANSPORT,YES,YES
+S72,"MLP wearable with inertial sensor, GPS and LoRaWAN (< 2 kB SRAM)",TIME_SERIES,HUMAN_WEARABLE,YES,YES
+S75,anomalies in audio/temperature/IMU for failure alerts,TIME_SERIES,INDUSTRY,YES,YES
+S75,hand gestures with a wearable sensor (CNN+LSTM),TIME_SERIES,HUMAN_WEARABLE,YES,YES
+S75,motor control with CNN+LSTM,TIME_SERIES,GENERIC,YES,YES
+S75,semantic segmentation (CamVid),IMAGE,GENERIC,YES,YES
+S75,face recognition and object detection,IMAGE,SECURITY,YES,YES
+S76,ASL alphabet with an INT8 CNN on OpenMV H7,IMAGE,HUMAN_WEARABLE,NO,YES
+S76,"medical face mask detection, 138 KB CNN, OpenMV H7",IMAGE,HEALTH,YES,YES
+S76,digit gestures 0–9 with an accelerometer ring and nRF52,TIME_SERIES,HUMAN_WEARABLE,YES,YES
+S76,"foot gestures/activity with force sensors, ESP32 and LoRa",TIME_SERIES,SECURITY,YES,YES
+S76,autonomous mini-vehicles (LeNet-5/VNN INT8) on GAP8/STM32L476/K64F,IMAGE,TRANSPORT,YES,YES
+S77,"mechanical anomaly in a washing machine (ANN/AE/VAE, Nano 33 BLE Sense)",TIME_SERIES,INDUSTRY,YES,YES
+S77,"weather forecasting with a DTNN on STM32 (480 B RAM, 45.5 KB flash)",TIME_SERIES,AGRI_ENVIRONMENT,YES,YES
+S77,adaptive traffic light with RF on Arduino Uno and piezo sensors,TIME_SERIES,TRANSPORT,YES,YES
+S77,"wrist capacitive-sensor gestures on Cortex-M4 (29.6 KB, 12 ms, 26.4 mW)",TIME_SERIES,HUMAN_WEARABLE,YES,YES
+S77,tongue lesions with an INT8 MobileNetV2 on OpenMV H7 Plus,IMAGE,HEALTH,YES,YES
+S85,earthquake detection with MEMS accelerometers on Cortex-M4,TIME_SERIES,AGRI_ENVIRONMENT,YES,YES
+S85,fishVWW for battery-free underwater cameras (STM32L476RG),IMAGE,AGRI_ENVIRONMENT,YES,YES
+S85,mosquito species from wingbeat sound (Arduino Nano 33 BLE Sense),AUDIO,HEALTH,YES,YES
+S85,soundscape classification with CNN+MFCC on nRF52840,AUDIO,AGRI_ENVIRONMENT,YES,YES
+S85,vibration anomalies in rotating machines with an autoencoder trained on the MCU (STM32H743),TIME_SERIES,INDUSTRY,YES,YES
+S90,arrhythmia classification from single-lead wearable ECG,TIME_SERIES,HEALTH,YES,YES
+S90,ventricular arrhythmia prediction on a 2.78 µW 65 nm ASIC,TIME_SERIES,HEALTH,YES,YES
+S90,ECG-ViT for energy-constrained wearables,TIME_SERIES,HEALTH,YES,YES
+S90,cardiac events on an ultra-low-power Cortex-M4 wearable,TIME_SERIES,HEALTH,YES,YES
+S90,atrial fibrillation detection from 30 s single-lead ECG,TIME_SERIES,HEALTH,YES,YES
+S103,predictive maintenance/anomaly detection in industrial machines by signal classification with online/federated learning,TIME_SERIES,INDUSTRY,YES,YES
+S103,personalization of a wearable activity/heart-rate monitor via incremental learning,TIME_SERIES,HUMAN_WEARABLE,YES,YES
+S103,image classification for wildlife conservation (human-wildlife conflict) with incremental adaptation to non-stationarity,IMAGE,AGRI_ENVIRONMENT,YES,YES
+S103,visual wake words to switch lighting by person presence,IMAGE,ENERGY,YES,YES
+S103,wristband capacitive gesture recognition personalized with online learning for AR/VR,TIME_SERIES,HUMAN_WEARABLE,YES,YES
+S105,"mosquito species classification from wingbeat sound (prototyped in Edge Impulse, 88.3% accuracy)",AUDIO,HEALTH,YES,YES
+S105,pig cough monitoring with microphones over pens to flag respiratory problems,AUDIO,AGRI_ENVIRONMENT,YES,YES
+S105,whale detection with a TinyML model on hydrophones to alert ships,AUDIO,AGRI_ENVIRONMENT,YES,YES
+S105,elephant detection on an edge camera for human-elephant conflict (WildEyes),IMAGE,AGRI_ENVIRONMENT,YES,YES
+S105,lighting/HVAC control from occupancy and light intensity in buildings,TIME_SERIES,ENERGY,YES,YES
+S112,"recommendation of the most suitable crop for a region with simple classifiers (DT, KNN, RF, NB, SVM) runnable at the edge",TABULAR,AGRI_ENVIRONMENT,YES,YES
+S112,plant disease and weed-area detection by CNN on plant images,IMAGE,AGRI_ENVIRONMENT,YES,YES
+S112,detection of animal intrusion in crops by CNN,IMAGE,AGRI_ENVIRONMENT,YES,YES
+S112,prediction of soil and atmospheric parameters with neural networks,TIME_SERIES,AGRI_ENVIRONMENT,YES,YES
+S112,ANN-based controller to optimize irrigation,TIME_SERIES,AGRI_ENVIRONMENT,YES,YES
+S114,"continuous activity and oxygen-saturation monitoring on a smartwatch, and pose estimation for the elderly",TIME_SERIES,HUMAN_WEARABLE,YES,YES
+S114,"keyword spotting, automatic speech recognition and speaker verification on wearables",AUDIO,HUMAN_WEARABLE,NO,YES
+S114,"object detection, image recognition and face detection for smart homes and hospitals",IMAGE,GENERIC,YES,YES
+S114,object and lane detection with cloud-free decisions in vehicles,IMAGE,TRANSPORT,YES,YES
+S114,ecological and agricultural applications such as species conservation and weather forecasting,TIME_SERIES,AGRI_ENVIRONMENT,YES,YES
+S122,"strawberry leaf disease detection (healthy vs. leaf scorch) with an INT8 CNN on an MCU, CMOS camera and BLE upload",IMAGE,AGRI_ENVIRONMENT,YES,YES
+S122,retraining the same model for tomato and potato diseases,IMAGE,AGRI_ENVIRONMENT,YES,YES
+S123,epileptic seizure detection from EEG,TIME_SERIES,HEALTH,YES,YES
+S123,EEG pathology/abnormality detection (TUH EEG Abnormal Corpus),TIME_SERIES,HEALTH,YES,YES
+S123,human activity prediction from wearable sensors via RNN,TIME_SERIES,HUMAN_WEARABLE,YES,YES
+S123,heart disease prediction (UCI Heart Disease dataset),TABULAR,HEALTH,YES,YES
+S123,"vital-sign monitoring with WBAN sensors (glucose, ECG, EEG, blood pressure, oxygen, temperature) with light on-device TinyML analysis",TIME_SERIES,HEALTH,YES,YES
+S124,"water-quality prediction from sensor parameters (pH, temperature, dissolved oxygen, turbidity, conductivity) with GBDT and LSTM",TIME_SERIES,AGRI_ENVIRONMENT,YES,YES
+S124,fish disease detection from water-quality parameters with gradient boosting,TABULAR,AGRI_ENVIRONMENT,YES,YES
+S124,real-time contaminant/anomaly detection and parameter assessment against safe ranges,TIME_SERIES,AGRI_ENVIRONMENT,YES,YES
+S124,neural prediction of harvestable energy to adapt the MAC duty cycle on the node,TIME_SERIES,ENERGY,YES,YES
+S124,"classification of connected/disconnected nodes and route prediction with decision trees, ANN and random forest",TABULAR,COMMUNICATION,NO,YES
+S125,anomaly detection in industrial machine sounds,AUDIO,INDUSTRY,YES,YES
+S125,RUL estimation of turbofan engines,TIME_SERIES,TRANSPORT,YES,YES
+S125,contextual anomalies in industrial machine temperature readings,TIME_SERIES,INDUSTRY,YES,YES
+S125,"automotive PdM (tyres, air-pressure systems)",TIME_SERIES,TRANSPORT,YES,YES
+S125,PdM with multimodal datasets,MULTIMODAL,INDUSTRY,NO,YES
+S127,mechanical anomalies in industrial washing machines (autoencoder on Arduino Nano),TIME_SERIES,INDUSTRY,YES,YES
+S127,pavement/road anomalies with TEDA,TIME_SERIES,TRANSPORT,YES,YES
+S127,accelerometer gestures with continual learning on MCU,TIME_SERIES,HUMAN_WEARABLE,YES,YES
+S127,vehicle CO2 emission soft sensor,TIME_SERIES,AGRI_ENVIRONMENT,YES,YES
+S127,tilting-maze control by DRL with a tiny ConvNet on MCU,UNSPECIFIED,OTHER,NOT COMPARED,NOT COMPARED
+S129,hand gestures on a wearable with accelerometer and EMG,TIME_SERIES,HUMAN_WEARABLE,YES,YES
+S129,face detection on a battery-free camera with Cortex-M4F and LoRa,IMAGE,INDUSTRY,YES,YES
+S129,vehicle type and speed from a pavement sensor with an RNN,TIME_SERIES,TRANSPORT,YES,YES
+S129,patient-ventilator asynchrony (A-Vent),TIME_SERIES,HEALTH,YES,YES
+S129,environmental condition forecasting with tiny DNNs on STM32,TIME_SERIES,AGRI_ENVIRONMENT,YES,YES
+S130,epileptic seizures from EEG with logistic regression on MSP432 (XGBoost on the smartphone),TIME_SERIES,HEALTH,YES,YES
+S130,speech recognition on Arduino Nano 33 BLE Sense,AUDIO,GENERIC,YES,YES
+S130,quantized CNN for EEG,TIME_SERIES,HEALTH,YES,YES
+S130,potholes and speed bumps from accelerometer and gyroscope (RF),TIME_SERIES,TRANSPORT,YES,YES
+S130,elderly falls from IMU (BDT),TIME_SERIES,HEALTH,YES,YES
+S132,"industrial condition and vibration monitoring on STWIN (Cortex-M4, 640 KB SRAM)",TIME_SERIES,INDUSTRY,YES,YES
+S132,vital signs with anomaly detection on wearables,TIME_SERIES,HEALTH,YES,YES
+S132,respiratory monitoring and pose estimation,UNSPECIFIED,HEALTH,NOT COMPARED,NOT COMPARED
+S132,soil and crop health,TIME_SERIES,AGRI_ENVIRONMENT,YES,YES
+S132,forest fires and wildlife,UNSPECIFIED,AGRI_ENVIRONMENT,NOT COMPARED,NOT COMPARED
+S136,industrial vibration with an autoencoder and TinyOL on Arduino Nano 33 BLE,TIME_SERIES,INDUSTRY,YES,YES
+S136,visual anomalies in plastic parts with a CNN on OpenMV H7 Plus (STM32),IMAGE,INDUSTRY,YES,YES
+S136,bearing faults (CWRU) with HyBNN in C on STM32,TIME_SERIES,INDUSTRY,YES,YES
+S136,IMU anomalies with an autoencoder on Arduino (TF Lite),TIME_SERIES,HEALTH,YES,YES
+S136,network traffic with a compact CNN on Wio Terminal (USTC-TFC2016),TABULAR,SECURITY,YES,YES
+S143,detection of irregularities/medical alarms from biometric sensors on MCU wearables,TIME_SERIES,HEALTH,YES,YES
+S143,continuous multi-variable machine monitoring for fault identification and preventive maintenance (Industry 4.0),TIME_SERIES,INDUSTRY,YES,YES
+S143,product and package classification with simple computer vision on an MCU for factory sorting,IMAGE,INDUSTRY,YES,YES
+S143,pollution and air-quality monitoring with sensors processed on an MCU,TIME_SERIES,AGRI_ENVIRONMENT,YES,YES
+S143,unsupervised (TEDA) vehicle/pavement anomaly detection from IMU on Arduino Nano 33,TIME_SERIES,TRANSPORT,YES,YES
+S144,"irrigation scheduling/decision support by regression (PLSR, ANFIS, linear regression, RF, SVR) from temperature, relative humidity, wind, rain, dew point and vapour-pressure deficit",TABULAR,AGRI_ENVIRONMENT,YES,YES
+S144,"automatic irrigation/climate actuation in a smart greenhouse from soil moisture, temperature, air humidity and light",TIME_SERIES,AGRI_ENVIRONMENT,YES,YES
+S144,"weed vs. rice discrimination from shape features in visual sensor-node images (SVM, RF)",IMAGE,AGRI_ENVIRONMENT,YES,YES
+S144,plant disease detection (potato late blight) from RGB images,IMAGE,AGRI_ENVIRONMENT,YES,YES
+S144,nutrient regulation/optimization in aquaponic irrigation with ML classifiers trained on small datasets,TABULAR,AGRI_ENVIRONMENT,YES,YES
+S147,face detection and verification with lensless cameras (FlatCam dataset) using hardware-efficient shift/add networks,IMAGE,SECURITY,YES,YES
+S147,head-pose estimation from a top-view sensor (Head Pose/UET-Headpose dataset),UNSPECIFIED,GENERIC,NOT COMPARED,NOT COMPARED
+S147,Visual Wake Words (person detection) on microcontrollers,IMAGE,GENERIC,YES,YES
+S147,keyword spotting with Google Speech Commands on microcontrollers,AUDIO,GENERIC,YES,YES
+S147,anomaly detection on microcontrollers (TinyMLperf task),AUDIO,GENERIC,YES,YES
+S153,fault diagnosis in rotating machines from vibration with LSTM/GRU,TIME_SERIES,INDUSTRY,YES,YES
+S153,intrusion detection in IIoT networks with CNN-LSTM and GRU with multi-head attention (MAGRU-IDS),TABULAR,SECURITY,YES,YES
+S153,fault and anomaly detection in industrial equipment with autoencoders on vibration at the edge,TIME_SERIES,INDUSTRY,YES,YES
+S153,Li-ion battery parameter estimation with tiny neural networks on an STM32 MCU,TIME_SERIES,ENERGY,YES,YES
+S153,gesture recognition from electromyography with deeply quantized networks on a smart sensor (ISPU),TIME_SERIES,HUMAN_WEARABLE,YES,YES
+S164,"speech enhancement with TinyLSTM for hearing aids on STM32F746VE, 2.39 ms",AUDIO,HEALTH,YES,YES
+S164,"ASL alphabet with a quantized CNN on OpenMV H7 (Cortex-M7), 185 KB, 20 fps",IMAGE,HUMAN_WEARABLE,NO,YES
+S164,"medical face mask with a CNN on Cortex-M7 (TFLite), 138 KB, 30 fps",IMAGE,HEALTH,YES,YES
+S164,autonomous mini-vehicle driving with TinyCNN on GAP8/STM32L4/NXP k64f,IMAGE,TRANSPORT,YES,YES
+S164,"environmental forecasting with a deep tiny NN on STM32 (X-CUBE-AI), 45.5 KB flash, 480 B RAM",TIME_SERIES,AGRI_ENVIRONMENT,YES,YES
+S168,"ventricular arrhythmia detection from ECG for ICDs on MCUs (Nucleo-32, NUCLEO-L432KC, STM32)",TIME_SERIES,HEALTH,YES,YES
+S168,Arabic character gestures/air-writing with IMU on Arduino Nano 33 BLE Sense (31–32 KB models),TIME_SERIES,HUMAN_WEARABLE,YES,YES
+S168,cough recognition (COVID-19) from a microphone on Arduino Nano 33 BLE Sense,AUDIO,HEALTH,YES,YES
+S168,driver drowsiness from behind-the-ear EEG on an nRF52840 MCU,TIME_SERIES,TRANSPORT,YES,YES
+S168,aggressive door-slamming detection (domestic violence) with audio and accelerometer on Arduino Nano 33 BLE Sense,MULTIMODAL,SECURITY,NO,YES
+S170,maize leaf diseases with a CNN on Arduino Nano 33 BLE Sense (Edge Impulse),IMAGE,AGRI_ENVIRONMENT,YES,YES
+S170,PV module defects from IR images with a TinyCNN on an MCU,IMAGE,ENERGY,YES,YES
+S170,"machine faults from vibration with CNN + transfer learning, inference on ESP32",TIME_SERIES,INDUSTRY,YES,YES
+S170,screw defects with FOMO on Arduino Nicla Vision (climbing robot),IMAGE,INDUSTRY,YES,YES
+S170,power-tool use from an accelerometer with an INT8 CNN on nRF52832,TIME_SERIES,INDUSTRY,YES,YES
+S174,AI tracker control predicting irradiance from environmental variables,TIME_SERIES,ENERGY,YES,YES
+S174,DNN calibration of analog sun sensors against albedo error (10° to 0.5°),TABULAR,ENERGY,YES,YES
+S174,irradiance and cloud motion from sky images (vision transformer),IMAGE,ENERGY,YES,YES
+S174,overcast-sky detection for horizontal positioning (hybrid strategy) with irradiance persistence forecasting,TIME_SERIES,ENERGY,YES,YES
+S175,"vital signs (ECG, EEG, blood pressure) on wearables with pruned models",TIME_SERIES,HEALTH,YES,YES
+S175,crop disease and nutrient deficiency from images with pruned CNNs,IMAGE,AGRI_ENVIRONMENT,YES,YES
+S175,machine anomalies for predictive maintenance with pruned models,TIME_SERIES,INDUSTRY,YES,YES
+S175,"air quality, temperature and humidity on edge sensors with quantized models",TIME_SERIES,AGRI_ENVIRONMENT,YES,YES
+S175,gestures/air-writing and voice on consumer devices with quantized models,TIME_SERIES,HUMAN_WEARABLE,YES,YES
+S176,"atrial fibrillation from single-lead ECG with a quantized 1D CNN on ESP32 (5.3 KB RAM, 69.4 KB flash, <10 ms)",TIME_SERIES,HEALTH,YES,YES
+S176,"ventricular arrhythmias from IEGM for ICDs with a 1D CNN (17.33 KiB, 11.51K MACs) on STM32F303K8",TIME_SERIES,HEALTH,YES,YES
+S176,"cough from MFCC-CNN on Arduino Nano 33 BLE Sense (96.9%, 217 ms, 17 KB RAM)",AUDIO,HEALTH,YES,YES
+S176,"driver distraction with an INT8 CNN on Arduino Portenta H7 (164 KB RAM, 52.7 KB flash, 72 ms)",IMAGE,TRANSPORT,YES,YES
+S176,anomaly-based vehicle telemetry compression (TAC) on Arduino Nano 33 BLE Sense (CR 85.71%),TIME_SERIES,TRANSPORT,YES,YES
+S178,wake-word detection/keyword spotting,AUDIO,GENERIC,YES,YES
+S178,machine anomaly detection from vibration/acoustic signals (predictive maintenance),TIME_SERIES,INDUSTRY,YES,YES
+S178,"continuous vital-sign monitoring on wearables (cardiac arrhythmia, diabetes)",TIME_SERIES,HEALTH,YES,YES
+S178,"agricultural monitoring (soil moisture, temperature, crop vigour, pests)",MULTIMODAL,AGRI_ENVIRONMENT,YES,YES
+S178,"environmental monitoring (pollution peaks, illegal deforestation, animal populations)",MULTIMODAL,AGRI_ENVIRONMENT,YES,YES
+S181,"water quality/potability classification (safe/unsafe) from pH, turbidity, DO, conductivity and temperature measured by IoT sensors",TABULAR,AGRI_ENVIRONMENT,YES,YES
+S181,water quality index (WQI) prediction by regression over physicochemical parameters,TABULAR,AGRI_ENVIRONMENT,YES,YES
+S181,offline cholera prediction in rural community tap water with edge inference,TABULAR,HEALTH,YES,YES
+S181,BOD and COD quantification from few input parameters,TABULAR,AGRI_ENVIRONMENT,YES,YES
+S181,Escherichia coli concentration prediction via an IoT sensor network,TABULAR,AGRI_ENVIRONMENT,YES,YES
+S186,multi-object detection on MCU on PASCAL VOC,IMAGE,GENERIC,YES,YES
+S186,OD on smart glasses with TinyissimoYOLO on GAP9,IMAGE,HUMAN_WEARABLE,NO,YES
+S186,in-sensor gaze estimation (TinyTracker),IMAGE,HUMAN_WEARABLE,NO,YES
+S186,infrared human detection with a BNN,IMAGE,SECURITY,YES,YES
+S186,OD for UAVs and smart agriculture,IMAGE,AGRI_ENVIRONMENT,YES,YES
+S187,"road potholes from images (FOMO on Nano 33 BLE/Portenta H7, 21–88 ms)",IMAGE,TRANSPORT,YES,YES
+S187,"people counting from thermal images (compressed U-Net on ESP32/STM32, 38–52 ms)",IMAGE,SECURITY,YES,YES
+S187,"waste in aerial images (quantized Faster R-CNN on Portenta H7/ESP-EYE/Nicla Vision, 44–1043 ms)",IMAGE,AGRI_ENVIRONMENT,YES,YES
+S187,urban noise and sound events (STM32H7 + LoRa),AUDIO,SECURITY,NO,YES
+S187,water potability,TABULAR,AGRI_ENVIRONMENT,YES,YES
+S190,small objects in traffic (YoLite+),IMAGE,TRANSPORT,YES,YES
+S190,bird songs (TinyChirp),AUDIO,AGRI_ENVIRONMENT,YES,YES
+S190,ECG and respiratory signals on MCU,TIME_SERIES,HEALTH,YES,YES
+S190,"HAR and emotion with wearables (PPG, EEG, mmWave)",MULTIMODAL,HUMAN_WEARABLE,NO,YES
+S190,"predictive maintenance with audio, vibration and thermal data",MULTIMODAL,INDUSTRY,NO,YES
+S211,"keyword spotting with federated training on MCUs over a LoRa mesh network (3-layer MLP, on Arduino Nano 33 BLE Sense and Arduino Portenta H7)",AUDIO,GENERIC,YES,YES
+S211,water-pump anomaly detection with a federated MLP,TIME_SERIES,AGRI_ENVIRONMENT,YES,YES
+S211,"gesture recognition with FL training, communication and aggregation fully on MCU",TIME_SERIES,HUMAN_WEARABLE,YES,YES
+S211,"light digit recognition on smart meters with a custom CNN, NB-IoT and FL on ESP32 DevKitC",IMAGE,ENERGY,YES,YES
+S211,length-of-stay prediction with federated linear regression on Arduino Nano 33 BLE Sense,TABULAR,HEALTH,YES,YES
+S212,"cardiac arrhythmia detection and classification from ECG with a CNN + CMSIS-NN on nRF52 (Cortex-M4): 87% accuracy, 210 KB binary, 95 ms",TIME_SERIES,HEALTH,YES,YES
+S212,"lung disease classification (asthma vs. healthy) from respiratory sounds with a custom CNN in TFLM on Arduino Nano: 12 KB RAM, ~250 KB flash, 127 ms",AUDIO,HEALTH,YES,YES
+S212,"mosquito identification from wingbeat sound on Arduino Nano: 88.3% accuracy, 9.2 kB RAM, 43.4 kB flash, 337 ms",AUDIO,AGRI_ENVIRONMENT,YES,YES
+S212,"offline cholera prediction in community tap water from physicochemical parameters with SVM on Cortex-M4: 94% accuracy, 1.6 KB RAM, 15 KB flash, 1 ms",TABULAR,AGRI_ENVIRONMENT,YES,YES
+S212,"grapevine leaf disease (esca) detection with a compressed CNN on OpenMV Cam STM32H7 via STM32CubeAI: 98%, 64.2 ms per image, ~13 kB",IMAGE,AGRI_ENVIRONMENT,YES,YES
+S216,forecasting harvested energy and future energy expenditure in ZEDs for proactive energy-aware/neutral operation,TIME_SERIES,ENERGY,YES,YES
+S216,autonomous sleep/duty-cycle scheduling by a TinyML model based on energy availability,TIME_SERIES,COMMUNICATION,NO,YES
+S216,univariate forecasting and simple anomaly detection with ARIMA and low-order statistics on byte-to-kB memory devices,TIME_SERIES,GENERIC,YES,YES
+S218,user recognition by gait from IMU on STM32L4 (91 kB CNN),TIME_SERIES,HUMAN_WEARABLE,YES,YES
+S218,"voice/speaker recognition on MCU (STM32F4-Discovery, Arduino Nano 33 BLE)",AUDIO,SECURITY,NO,YES
+S218,"face recognition/tracking on ESP32-CAM (MobileNetV2, multitask CNN with 103 kB RAM)",IMAGE,SECURITY,YES,YES
+S218,IMU fall detection with Random Forest on ESP32,TIME_SERIES,HEALTH,YES,YES
+S218,door lock with multimodal fusion (wake word + INT8 periocular CNN + gestures) on ESP32-S3,MULTIMODAL,SECURITY,NO,YES
+S219,species-specific acoustic detection in remote field sites,AUDIO,AGRI_ENVIRONMENT,YES,YES
+S219,visual crop-disease detection to reduce pesticides,IMAGE,AGRI_ENVIRONMENT,YES,YES
+S219,"acoustic detection of illegal activities (logging, poaching)",AUDIO,AGRI_ENVIRONMENT,YES,YES
+S219,detection of malaria vector mosquitoes,UNSPECIFIED,HEALTH,NOT COMPARED,NOT COMPARED
+S219,soil quality monitoring,UNSPECIFIED,AGRI_ENVIRONMENT,NOT COMPARED,NOT COMPARED
+S226,predictive maintenance from vibration with an 8-bit CNN on STM32,TIME_SERIES,INDUSTRY,YES,YES
+S226,Li-polymer battery health/RUL with an autoencoder-LSTM on ESP32,TIME_SERIES,ENERGY,YES,YES
+S226,visual quality inspection with a light CNN (Edge Impulse) on ESP32 + camera,IMAGE,INDUSTRY,YES,YES
+S226,wearable operator safety with a shallow network on nRF52,TIME_SERIES,HUMAN_WEARABLE,YES,YES
+S226,intrusion detection from network telemetry on Cortex-M,TABULAR,SECURITY,YES,YES
+S237,cuffless systolic/diastolic blood-pressure estimation from PPG on a wearable with an STM32 MCU,TIME_SERIES,HEALTH,YES,YES
+S237,"blood-pressure level classification (normal, prehypertension, hypertension stages 1 and 2) from PPG",TIME_SERIES,HEALTH,YES,YES
+S237,motion-artefact detection and suppression in PPG with a light segmentation model (Tiny-PPG) on IoT wearables,TIME_SERIES,HEALTH,YES,YES
+S237,real-time on-device PPG artefact detection to discard uninformative data before transmission,TIME_SERIES,HEALTH,YES,YES
+S237,blood-pressure estimation via pulse transit time (PTT) with simultaneous ECG and PPG,MULTIMODAL,HEALTH,NO,YES
+S243,human activity recognition (HAR) and motion detection from accelerometer/gyroscope/magnetometer,TIME_SERIES,HUMAN_WEARABLE,YES,YES
+S243,gesture recognition from MEMS IMU,TIME_SERIES,HUMAN_WEARABLE,YES,YES
+S243,predictive maintenance from an accelerometer,TIME_SERIES,INDUSTRY,YES,YES
+S243,fingerprint detection from a pressure sensor on Cortex-M0+/M4,OTHER,SECURITY,NO,YES
+S243,voice detection from an accelerometer,TIME_SERIES,HUMAN_WEARABLE,YES,YES
+S249,soil-moisture prediction with DNN-LSTM and TL fine-tuned on a TinyML device (TFLM + quantization),TIME_SERIES,AGRI_ENVIRONMENT,YES,YES
+S249,face-mask detection via TL with the Edge Impulse EON Tuner,IMAGE,HEALTH,YES,YES
+S249,in-car presence detection and classification with a CNN in TFLM with pruning and quantization,UNSPECIFIED,TRANSPORT,NOT COMPARED,NOT COMPARED
+S249,"handwritten-character recognition and smart-building presence detection with personalized federated meta-learning (TinyReptile/TinyMetaFed, Cortex-M4)",MULTIMODAL,GENERIC,NO,YES
+S249,emotional-state recognition from EEG on a TinyML wearable,TIME_SERIES,HEALTH,YES,YES
+S254,"smoke, heat and pollution detection on IoT sensors and drones with TinyML models trained by FL with distillation from a ViT",MULTIMODAL,AGRI_ENVIRONMENT,YES,YES
+S254,local ECG feature extraction on a wearable with shallow layers and partial retraining under concept drift,TIME_SERIES,HEALTH,YES,YES
+S254,health diagnosis on wearables with a TinyML (TinyDL) model and EEG/ECG health predictions,TIME_SERIES,HEALTH,YES,YES
+S254,speech detection with a low-compute convolutional architecture (TinySpeech),AUDIO,GENERIC,YES,YES
+S254,early failure prediction in industrial sensors (predictive maintenance) with FL on local controllers and drift detection,TIME_SERIES,INDUSTRY,YES,YES
+S261,respiratory disease classification from lung sounds with TinyML (96% accuracy),AUDIO,HEALTH,YES,YES
+S261,stress and sleep-quality monitoring from heart-rate variability (HRV),TIME_SERIES,HEALTH,YES,YES
+S261,privacy-preserving presence detection with UWB radar,RF_RADAR_SIGNAL,SECURITY,NO,YES
+S261,real-time object detection on a microcontroller (TinyissimoYOLO),IMAGE,GENERIC,YES,YES
+S261,"precision agriculture with soil moisture, nutrient and weather sensors for irrigation and fertilization",TABULAR,AGRI_ENVIRONMENT,YES,YES
